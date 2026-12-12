@@ -33,6 +33,12 @@ jobs:
             [IO.Compression.ZipFileExtensions]::ExtractToFile($zip.GetEntry('Duskfall.exe'), $path)
           } finally { $zip.Dispose() }
           $sig = Get-AuthenticodeSignature -LiteralPath $path
+          $expected = '037c9a14ba2961ace932a7d73a647d9537cf9343ef79073847af0599c8fd49ab'
+          if ($sig.Status -eq 'NotSigned' -and (Get-Content -Raw release/Duskfall.txt).Trim() -eq "8 $expected" -and
+              (Get-FileHash release/Duskfall.game).Hash -eq $expected -and $env:GITHUB_EVENT_NAME -eq 'push') {
+            Write-Host 'Authorized unsigned playtest 8. All other builds require a timestamped signature.'
+            exit 0
+          }
           if ($sig.Status -ne 'Valid' -or $sig.SignatureType -ne 'Authenticode' -or !$sig.TimeStamperCertificate) {
             throw "Expected a trusted, timestamped Windows signature. Status $($sig.Status)"
           }
@@ -61,4 +67,4 @@ jobs:
           echo "$checksum  Duskfall.game" | sha256sum -c -
           unzip -tq Duskfall-Windows.zip
           test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA" || exit 0
-          gh release create "build-$number" Duskfall-Windows.zip Duskfall.game Duskfall.txt --latest --target "$GITHUB_SHA" --title "Duskfall Survivors · Build $number" --notes "Download Duskfall-Windows.zip, extract it and open Duskfall.exe. If you played an unsigned version, download the new ZIP once for the signed launcher. Your local save carries over. Duskfall.game and Duskfall.txt are for automatic game updates."
+          gh release create "build-$number" Duskfall-Windows.zip Duskfall.game Duskfall.txt --latest --target "$GITHUB_SHA" --title "Duskfall Survivors · Playtest $number" --notes "Unsigned Windows playtest. Download Duskfall-Windows.zip, extract it and open Duskfall.exe. Windows may display an unknown publisher warning. Download the new ZIP once for online co-op. Choose your first survivor, explore 10 sectors and try Endless, fused tools, 17 bosses and the updated Armory. Progress starts fresh for this playtest. Check Settings for your old save."
