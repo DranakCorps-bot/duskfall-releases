@@ -5,16 +5,46 @@ on:
     paths: [release/Duskfall.txt]
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: public-release
   cancel-in-progress: false
 jobs:
+  verify:
+    if: github.ref == 'refs/heads/main' && github.repository == 'DranakCorps-bot/duskfall-releases'
+    runs-on: windows-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Verify the packaged Windows signature
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $path = Join-Path $env:RUNNER_TEMP 'Duskfall.exe'
+          $zip = [IO.Compression.ZipFile]::OpenRead((Resolve-Path -LiteralPath 'release/Duskfall-Windows.zip').Path)
+          try {
+            $required = 'Duskfall.exe','WebView2-LICENSE.txt','Play Duskfall.txt'
+            if ($zip.Entries.Count -ne $required.Count) { throw 'Unexpected archive contents' }
+            foreach ($name in $required) {
+              if (-not $zip.GetEntry($name)) { throw "Missing $name" }
+            }
+            [IO.Compression.ZipFileExtensions]::ExtractToFile($zip.GetEntry('Duskfall.exe'), $path)
+          } finally { $zip.Dispose() }
+          $sig = Get-AuthenticodeSignature -LiteralPath $path
+          if ($sig.Status -ne 'Valid' -or $sig.SignatureType -ne 'Authenticode' -or !$sig.TimeStamperCertificate) {
+            throw "Expected a trusted, timestamped Windows signature. Status $($sig.Status)"
+          }
+          Write-Host "Verified $($sig.SignerCertificate.Subject)"
   publish:
+    needs: verify
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
       - name: Verify the package and publish a GitHub release
@@ -31,4 +61,4 @@ jobs:
           echo "$checksum  Duskfall.game" | sha256sum -c -
           unzip -tq Duskfall-Windows.zip
           test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA" || exit 0
-          gh release create "build-$number" Duskfall-Windows.zip Duskfall.game Duskfall.txt --latest --target "$GITHUB_SHA" --title "Duskfall Survivors · Build $number" --notes "Download Duskfall-Windows.zip, extract it and open Duskfall.exe. Returning players receive game updates at startup. Duskfall.game and Duskfall.txt are for the automatic updater."
+          gh release create "build-$number" Duskfall-Windows.zip Duskfall.game Duskfall.txt --latest --target "$GITHUB_SHA" --title "Duskfall Survivors · Build $number" --notes "Download Duskfall-Windows.zip, extract it and open Duskfall.exe. If you played an unsigned version, download the new ZIP once for the signed launcher. Your local save carries over. Duskfall.game and Duskfall.txt are for automatic game updates."
