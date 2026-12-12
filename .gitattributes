@@ -1,0 +1,3 @@
+*.zip binary
+*.game binary
+*.txt text eol=lf
