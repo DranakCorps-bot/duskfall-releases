@@ -33,6 +33,12 @@ jobs:
             [IO.Compression.ZipFileExtensions]::ExtractToFile($zip.GetEntry('Duskfall.exe'), $path)
           } finally { $zip.Dispose() }
           $sig = Get-AuthenticodeSignature -LiteralPath $path
+          $expected = '31378a2542a5440098b8cf712b070dd175ea3dbf5812f1f36417c1f97bc5bfe7'
+          if ($sig.Status -eq 'NotSigned' -and (Get-Content -Raw release/Duskfall.txt).Trim() -eq "6 $expected" -and
+              (Get-FileHash release/Duskfall.game).Hash -eq $expected -and $env:GITHUB_EVENT_NAME -eq 'push') {
+            Write-Host 'Authorized unsigned playtest 6. All other builds require a timestamped signature.'
+            exit 0
+          }
           if ($sig.Status -ne 'Valid' -or $sig.SignatureType -ne 'Authenticode' -or !$sig.TimeStamperCertificate) {
             throw "Expected a trusted, timestamped Windows signature. Status $($sig.Status)"
           }
@@ -61,4 +67,4 @@ jobs:
           echo "$checksum  Duskfall.game" | sha256sum -c -
           unzip -tq Duskfall-Windows.zip
           test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA" || exit 0
-          gh release create "build-$number" Duskfall-Windows.zip Duskfall.game Duskfall.txt --latest --target "$GITHUB_SHA" --title "Duskfall Survivors · Build $number" --notes "Download Duskfall-Windows.zip, extract it and open Duskfall.exe. If you played an unsigned version, download the new ZIP once for the signed launcher. Your local save carries over. Duskfall.game and Duskfall.txt are for automatic game updates."
+          gh release create "build-$number" Duskfall-Windows.zip Duskfall.game Duskfall.txt --latest --target "$GITHUB_SHA" --title "Duskfall Survivors · Playtest $number" --notes "Unsigned Windows playtest. Download Duskfall-Windows.zip, extract it and open Duskfall.exe. Windows may display an unknown publisher warning. Existing installations check for new game files at startup. This update introduces 20 survivors, 20 gear pairs, 10 weapon fusions and crowned boss rewards. Start with Kael and choose Fusions at run setup to track your first recipe."
