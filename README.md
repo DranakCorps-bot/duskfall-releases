@@ -1,10 +1,10 @@
 # Duskfall Survivors
 
-[Download for Windows x64](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest/download/Duskfall-Windows.zip)
+**Already installed?** Close the game and reopen **Duskfall.exe** while online. The launcher checks for the latest build, installs the gameplay update and starts the game. Compare the build number in the window title with the [latest release](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest).
 
-Extract the ZIP and open **Duskfall.exe**. Windows 10 or 11 with the Microsoft Edge WebView2 Runtime and .NET Framework 4.8 is required.
+**New installations** require a Windows launcher. Look for a release with a signed **Duskfall-Windows.zip** package in [Windows releases](https://github.com/DranakCorps-bot/duskfall-releases/releases). Gameplay-only releases contain two files for the updater. They cannot install or replace the launcher.
 
-**Returning players, download the new ZIP once for co-op.** Older launchers can update solo content but lack the online connection support. Build 8 starts a fresh progression profile. Choose **Settings → Old save** from the title screen to review the prior profile if it is available.
+Co-op requires a launcher from Build 8 or newer. For online play, everyone should launch the same game build. Choose **Settings → Old save** from the title screen to review a prior profile if available.
 
 ## Play together
 
@@ -18,12 +18,18 @@ Co-op needs an internet connection and uses PeerJS for connections. The host str
 
 Recruit any one of 20 survivors and unlock the others by completing challenges. The sector picker shows a reward for clearing each of the ten maps. In Classic, defeat the commanders and their merged form after ten minutes. Endless continues without a health refill or a break between cycles.
 
-Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect the blue crystals. The Field guide lists gear pairs, boss tactics and regional creatures.
+Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect XP gems to level up. The Field guide lists gear pairs, boss tactics and regional creatures.
 
-Defeat a rare bounty within 100 seconds to expand your loadout. Rare appearances become more likely as you level. Track one of ten recipes in **Run setup → Fusions**. Evolve both weapons from rank 5 with their matching tools at survivor level 12 or higher. Fuse them to add a new attack and free one weapon slot and one tool slot. All four effects stay active.
+Pick up a randomly placed **Sector Map** to reveal a live minimap for everyone through the rest of the run, including Endless cycles. Click the minimap or press **Tab** or **View / Select** to expand it. It tracks uncollected credits, repairs, gravity wells, discharges, gear caches and elite caches on the ground. XP gems and loot inside buildings stay hidden.
+
+Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonuses, cyan gives 1–9 XP, violet 10–24, pink 25–49 and gold 50. Gems worth 10 XP or more show the exact amount.
+
+Defeat a rare bounty within 100 seconds to expand your loadout. Rare appearances become more likely as you level. Track one of ten recipes in **Run setup → Fusions**. Evolve both weapons from rank 5 with their matching tools at survivor level 12 or higher. Fuse the weapons to gain a special attack and free a weapon slot. Once both paired tools reach rank 3, fuse them to strengthen that attack and free a tool slot. Both rank 3 bonuses stay active.
+
+When only supplies remain, choose **Auto Select this** under a reward to repeat it for this run. New upgrades still prompt you. Each player can stop Auto Select in Pause or the guest party menu.
 
 Progress stays on your computer. Use Settings to export and import a save.
 
-**Windows playtest 8 is unsigned.** Windows may display an unknown publisher warning. This launcher waits for verified game updates before play. If a download fails or times out, you can still play the last installed game.
+The Build 8 launcher is unsigned. Game updates do not change its signature. If Windows blocks a file, keep protection enabled and leave the file quarantined. If an update fails or times out, the launcher can still play the previous installed game.
 
-The ZIP includes the WebView2 license. The game bundle and checksum are for the updater. No GitHub account is needed to download a public build.
+The Windows launcher requires Windows 10 or 11 x64 with the Microsoft Edge WebView2 Runtime and .NET Framework 4.8. No GitHub account is needed for game updates.
