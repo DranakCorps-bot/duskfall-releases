@@ -1,4 +1,4 @@
-name: Publish Windows downloads
+name: Publish Duskfall updates
 on:
   push:
     branches: [main]
@@ -14,11 +14,54 @@ jobs:
     if: github.ref == 'refs/heads/main' && github.repository == 'DranakCorps-bot/duskfall-releases'
     runs-on: windows-latest
     timeout-minutes: 6
+    outputs:
+      package: ${{ steps.bundle.outputs.package }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
+      - name: Verify the manifest and game against launcher limits
+        id: bundle
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $kind = (Get-Content -Raw -LiteralPath release/package-type.txt).Trim()
+          if ($kind -cnotin 'game','windows') { throw 'Unexpected package type' }
+          $expected = @('package-type.txt','Duskfall.txt','Duskfall.game')
+          if ($kind -ceq 'windows') { $expected += 'Duskfall-Windows.zip' }
+          $files = Get-ChildItem -LiteralPath release -Force
+          if ($files.Count -ne $expected.Count) { throw 'Unexpected release contents' }
+          foreach ($entry in $files) {
+            if ($entry.PSIsContainer -or $entry.LinkType -or $entry.Name -cnotin $expected) { throw 'Invalid release entry' }
+          }
+          $manifest = Get-Item -LiteralPath release/Duskfall.txt
+          if ($manifest.Length -gt 256) { throw 'Manifest exceeds the launcher limit' }
+          $info = [IO.File]::ReadAllText($manifest.FullName, [Text.Encoding]::ASCII)
+          if ($info -cnotmatch '\A[1-9][0-9]{0,15} ([0-9a-f]{64})\r?\n\z') { throw 'Invalid manifest' }
+          $expectedHash = $Matches[1]
+          $file = Get-Item -LiteralPath release/Duskfall.game
+          if ($file.Length -gt 48MB -or (Get-FileHash -LiteralPath $file.FullName -Algorithm SHA256).Hash -ine $expectedHash) {
+            throw 'Invalid game size or checksum'
+          }
+          $inputStream = $file.OpenRead()
+          try {
+            $gzip = [IO.Compression.GZipStream]::new($inputStream,[IO.Compression.CompressionMode]::Decompress)
+            try {
+              $header = [byte[]]::new(15)
+              $gzip.ReadExactly($header,0,$header.Length)
+              if ([Text.Encoding]::ASCII.GetString($header) -cne '<!doctype html>') { throw 'Expected a Duskfall game document' }
+              $size = $header.Length
+              $buf = [byte[]]::new(81920)
+              while (($n = $gzip.Read($buf,0,$buf.Length)) -gt 0) {
+                $size += $n
+                if ($size -gt 48MB) { throw 'Game exceeds the launcher limit' }
+              }
+              if ($size -lt 1024) { throw 'Game is incomplete' }
+            } finally { $gzip.Dispose() }
+          } finally { $inputStream.Dispose() }
+          "package=$kind" >> $env:GITHUB_OUTPUT
       - name: Verify the packaged Windows signature
+        if: steps.bundle.outputs.package == 'windows'
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
@@ -41,6 +84,7 @@ jobs:
           Write-Host "Verified $($sig.SignerCertificate.Subject)"
   publish:
     needs: verify
+    if: needs.verify.result == 'success' && (needs.verify.outputs.package == 'game' || needs.verify.outputs.package == 'windows')
     permissions:
       contents: write
     runs-on: ubuntu-latest
@@ -53,6 +97,7 @@ jobs:
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
+          PACKAGE_TYPE: ${{ needs.verify.outputs.package }}
         run: |
           set -euo pipefail
           cd release
@@ -61,6 +106,22 @@ jobs:
           printf '%s\n' "$number" | grep -Exq '[1-9][0-9]*'
           printf '%s\n' "$checksum" | grep -Exq '[0-9a-f]{64}'
           echo "$checksum  Duskfall.game" | sha256sum -c -
-          unzip -tq Duskfall-Windows.zip
+          gzip -t Duskfall.game
+          assets=(Duskfall.game Duskfall.txt)
+          case "$PACKAGE_TYPE" in
+            game)
+              test ! -e Duskfall-Windows.zip
+              notes="Gameplay update for existing Duskfall installations. Close the game and reopen Duskfall.exe while online. The launcher installs this update automatically. This release contains only the game and its checksum. It does not replace the Windows launcher."
+              ;;
+            windows)
+              unzip -tq Duskfall-Windows.zip
+              assets+=(Duskfall-Windows.zip)
+              notes="Download Duskfall-Windows.zip, extract it and open Duskfall.exe. This release includes a signed Dranak Corps launcher. Install the ZIP once to replace an older launcher. Your local save carries over. Duskfall.game and Duskfall.txt are for automatic updates."
+              ;;
+            *) exit 1 ;;
+          esac
           test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA" || exit 0
-          gh release create "build-$number" Duskfall-Windows.zip Duskfall.game Duskfall.txt --latest --target "$GITHUB_SHA" --title "Duskfall Survivors · Build $number" --notes "Download Duskfall-Windows.zip, extract it and open Duskfall.exe. If you played an unsigned version, download the new ZIP once for the signed launcher. Your local save carries over. Duskfall.game and Duskfall.txt are for automatic game updates."
+          latest="$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(.draft == false and .prerelease == false) | .tag_name | select(test("^build-[0-9]+$")) | ltrimstr("build-") | tonumber] | max // 0')"
+          [[ "$latest" =~ ^[0-9]+$ ]]
+          if (( number <= latest )); then echo "Build $latest is already published."; exit 0; fi
+          gh release create "build-$number" "${assets[@]}" --latest --target "$GITHUB_SHA" --title "Duskfall Survivors · Build $number" --notes "$notes"
