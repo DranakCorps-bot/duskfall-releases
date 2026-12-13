@@ -34,9 +34,17 @@ Pick up a **Sector Map** once to unlock it on your profile for every sector and 
 
 Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonuses, cyan gives 1–9 XP, violet 10–24, pink 25–49 and gold 50. Gems worth 10 XP or more show the exact amount.
 
+**Development saves.** Each new build starts with an empty roster and no Armory ranks. Unspent credits, run records, the Sector Map and settings carry over. Settings → Old save lets you review and restore the previous profile. Restarting the same build keeps progress.
+
+**Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to eight. Weapon Racks and Tool Bays raise starting capacity from two weapons and four tools to six of each. The host's ranks apply to the party.
+
+**Earn extra slots.** Levels 5 and 9 ensure at least three and four base weapon slots respectively. Rare bounties let you choose two additional weapon and two additional tool slots per run, in any order. Levels 15 and 25 guarantee the first and second weapon expansions. Levels 20 and 30 do the same for tools. The limit is eight of each with a fully upgraded Armory. After all four expansions, a rare bounty drops two chests, 250 extra credits and 500–1,500 bonus XP. Rewards carry through later cycles of that run.
+
+**Discoveries.** Collect violet stars for up to three slot-free rewards per run. Quantum Stabilizer grants everyone a reroll, Salvage Beacon boosts credits by 15%, and Emergency Reactor restores 30% health once on a lethal hit. These benefits reset on a new run. Coin stacks show their base value above one credit. Common enemies can drop 1–3, tanks 3–5 and elites 10–20.
+
 **Resonance** in the Armory adds an 8% chance per rank (40% at rank five) to offer a missing evolution or fusion partner. The game still respects open slots, tracked offers and evolution requirements. Look for **Evolution pair** and **Fusion match** on upgrade cards.
 
-**Gravity wells** draw in all loose pickups except other gravity wells. At full health, incoming repairs land at your feet. Release Dash and press again to confirm after a reward or results screen appears.
+**Gravity wells** draw in all loose pickups, including other gravity wells. At full health, incoming repairs land at your feet. Release Dash and press again to confirm after a reward or results screen appears.
 
 On level-up and cache cards, the gold **Fusion with** panel shows the icon and name of a weapon or tool you already carry. **Pick to fuse** means the upgrade meets the last requirement. Each co-op player sees matches for their own gear.
 
