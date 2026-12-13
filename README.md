@@ -6,6 +6,8 @@
 
 Co-op requires a launcher from Build 8 or newer. For online play, everyone should launch the same game build. Choose **Settings → Old save** from the title screen to review a prior profile if available.
 
+Select **Exit** below **Settings** on the main menu. If your launcher stays open, press **Alt + F4** or click **×** in the title bar.
+
 ## Play together
 
 Each player chooses **Co-op**, picks a survivor, then selects **Host or join**. One player chooses the map and mode and clicks **Host a party**. Share the code privately with up to three friends. Guests enter the code and click **Join**. When the right players appear, the host selects **Launch team**.
@@ -20,7 +22,7 @@ Recruit any one of 20 survivors and unlock the others by completing challenges. 
 
 Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect XP gems to level up. The Field guide lists gear pairs, boss tactics and regional creatures.
 
-Pick up a randomly placed **Sector Map** to reveal a live minimap for everyone through the rest of the run, including Endless cycles. Click the minimap or press **Tab** or **View / Select** to expand it. It tracks uncollected credits, repairs, gravity wells, discharges, gear caches and elite caches on the ground. XP gems and loot inside buildings stay hidden.
+Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one owner shares the minimap from the start. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. It tracks uncollected credits, repairs, gravity wells, discharges, gear caches and elite caches on the ground. XP gems and loot inside buildings stay hidden.
 
 Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonuses, cyan gives 1–9 XP, violet 10–24, pink 25–49 and gold 50. Gems worth 10 XP or more show the exact amount.
 
