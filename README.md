@@ -30,7 +30,7 @@ Recruit any one of 20 survivors and unlock the others by completing challenges. 
 
 Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect XP gems to level up. The Field guide lists gear pairs, boss tactics and regional creatures.
 
-Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one owner shares the minimap from the start. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. It tracks uncollected credits, repairs, gravity wells, discharges, gear caches and elite caches on the ground. XP gems and loot inside buildings stay hidden.
+Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one owner shares the minimap from the start. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. It tracks uncollected credits, repairs, gravity wells, discharges, discoveries and both kinds of caches on the ground. Creatures, XP gems and loot inside buildings stay hidden.
 
 Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonuses, cyan gives 1–9 XP, violet 10–24, pink 25–49 and gold 50. Gems worth 10 XP or more show the exact amount.
 
@@ -38,13 +38,15 @@ Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonu
 
 **Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to eight. Weapon Racks and Tool Bays raise starting capacity from two weapons and four tools to six of each. The host's ranks apply to the party.
 
-**Earn extra slots.** Levels 5 and 9 ensure at least three and four base weapon slots respectively. Rare bounties let you choose two additional weapon and two additional tool slots per run, in any order. Levels 15 and 25 guarantee the first and second weapon expansions. Levels 20 and 30 do the same for tools. The limit is eight of each with a fully upgraded Armory. After all four expansions, a rare bounty drops two chests, 250 extra credits and 500–1,500 bonus XP. Rewards carry through later cycles of that run.
+**Swarms** arrive at 1:50, 5:20 and 8:50 each cycle. Four waves surround the party over 15 seconds. Find the gap and watch for the gold-marked Swarm Captain. It can charge twice in quick succession. Defeat it for a chest.
+
+**Earn extra slots.** Levels 5 and 9 ensure at least three and four base weapon slots respectively. The first rare defeat in each bounty encounter grants one weapon or tool slot for the party. Every five levels from 15 to 30, you catch up by one slot if needed. Early bounty picks count toward these milestones. You can earn two of each per run, for up to eight of each with a fully upgraded Armory. After all four expansions, a rare bounty drops two chests, 250 extra credits and 500–1,500 bonus XP. Rewards carry through later cycles of that run.
 
 **Discoveries.** Collect violet stars for up to three slot-free rewards per run. Quantum Stabilizer grants everyone a reroll, Salvage Beacon boosts credits by 15%, and Emergency Reactor restores 30% health once on a lethal hit. These benefits reset on a new run. Coin stacks show their base value above one credit. Common enemies can drop 1–3, tanks 3–5 and elites 10–20.
 
 **Resonance** in the Armory adds an 8% chance per rank (40% at rank five) to offer a missing evolution or fusion partner. The game still respects open slots, tracked offers and evolution requirements. Look for **Evolution pair** and **Fusion match** on upgrade cards.
 
-**Gravity wells** draw in all loose pickups, including other gravity wells. At full health, incoming repairs land at your feet. Release Dash and press again to confirm after a reward or results screen appears.
+**Gravity wells** collect every loose pickup, including other gravity wells and repairs at full health. Unused repairs disappear on arrival. Release Dash and press again to confirm after a reward or results screen appears.
 
 On level-up and cache cards, the gold **Fusion with** panel shows the icon and name of a weapon or tool you already carry. **Pick to fuse** means the upgrade meets the last requirement. Each co-op player sees matches for their own gear.
 
