@@ -26,7 +26,7 @@ Co-op needs an internet connection and uses PeerJS and WebRTC. Each guest draws 
 
 ## Start a run
 
-Recruit any one of 20 survivors and unlock the others by completing challenges. The sector picker shows a reward for clearing each of the ten maps. In Classic, defeat the commanders and their merged form after ten minutes. Endless continues without a health refill or a break between cycles.
+Choose one starter from Kael Vorr, Nyra Sol, Veyra and Iona Pell. Begin on Ember Reach. Clear each sector in Classic or finish its first Endless cycle to open the next. Everyone joining a co-op room needs access to the selected sector. Each sector offers one survivor for a clear and one for a challenge. Inspect a locked portrait to see the goal. Challenge recruits are saved immediately, even if the run ends in defeat.
 
 Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect XP gems to level up. The Field guide lists gear pairs, boss tactics and regional creatures.
 
@@ -34,13 +34,15 @@ Pick up a **Sector Map** once to unlock it on your profile for every sector and 
 
 Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonuses, cyan gives 1–9 XP, violet 10–24, pink 25–49 and gold 50. Gems worth 10 XP or more show the exact amount.
 
-**Development saves.** Each new build starts with an empty roster and no Armory ranks. Unspent credits, run records, the Sector Map and settings carry over. Settings → Old save lets you review and restore the previous profile. Restarting the same build keeps progress.
+**Development saves.** Each new development build starts on Ember Reach with an empty roster and no Armory ranks. Unspent credits, run records, the Sector Map and settings carry over. Settings → Old save lets you review and restore the previous profile. Restarting the same build keeps progress. For older profiles, the game opens sectors up to the first one without a recorded clear, keeping previously recruited survivors.
 
-**Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to eight. Weapon Racks and Tool Bays raise starting capacity from two weapons and four tools to six of each. The host's ranks apply to the party.
+**Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to eight. Weapon Racks and Tool Bays each have four ranks costing 600, 1,400, 2,800 and 4,800 credits. Starting capacity rises from two weapons and four tools to six weapons and eight tools. The host's ranks apply to the party.
 
 **Swarms** arrive at 1:50, 5:20 and 8:50 each cycle. Four waves surround the party over 15 seconds. Find the gap and watch for the gold-marked Swarm Captain. It can charge twice in quick succession. Defeat it for a chest.
 
-**Earn extra slots.** Levels 5 and 9 ensure at least three and four base weapon slots respectively. The first rare defeat in each bounty encounter grants one weapon or tool slot for the party. Every five levels from 15 to 30, you catch up by one slot if needed. Early bounty picks count toward these milestones. You can earn two of each per run, for up to eight of each with a fully upgraded Armory. After all four expansions, a rare bounty drops two chests, 250 extra credits and 500–1,500 bonus XP. Rewards carry through later cycles of that run.
+**Regeneration** restores 1 HP per rank every 10 seconds of active play. The five ranks cost 300, 900, 1,800, 3,200 and 5,500 credits. In co-op, the host heals the shared health bar once per interval. Full health never banks extra healing.
+
+**Earn extra slots.** Levels 5 and 9 ensure at least three and four base weapon slots respectively. The first rare defeat in each bounty encounter grants one weapon or tool slot for the party. Every five levels from 15 to 30, you catch up by one slot if needed. Early bounty picks count toward these milestones. You can earn two of each per run, for up to eight weapons and ten tools with a fully upgraded Armory. After all four expansions, a rare bounty drops two chests, 250 extra credits and 500–1,500 bonus XP. Rewards carry through later cycles of that run.
 
 **Discoveries.** Collect violet stars for up to three slot-free rewards per run. Quantum Stabilizer grants everyone a reroll, Salvage Beacon boosts credits by 15%, and Emergency Reactor restores 30% health once on a lethal hit. These benefits reset on a new run. Coin stacks show their base value above one credit. Common enemies can drop 1–3, tanks 3–5 and elites 10–20.
 
