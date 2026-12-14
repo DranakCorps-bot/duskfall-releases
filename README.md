@@ -36,7 +36,7 @@ Pick up a **Sector Map** once to unlock it on your profile for every sector and 
 
 Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonuses, cyan gives 1–9 XP, violet 10–24, pink 25–49 and gold 50. Gems worth 10 XP or more show the exact amount.
 
-**Development saves.** Each new development build starts on Ember Reach with an empty roster and no Armory ranks. Unspent credits, run records, the Sector Map and settings carry over. Settings → Old save lets you review and restore the previous profile. Restarting the same build keeps progress. For older profiles, the game opens sectors up to the first one without a recorded clear, keeping previously recruited survivors.
+**Saved progress.** Starting with Build 25, game updates keep your current roster, Armory ranks, unlocked sectors, Sector Map, credits, run records and settings. A new profile starts on Ember Reach and lets you choose any survivor as your first recruit.
 
 **Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to eight. Weapon Racks and Tool Bays each have four ranks costing 600, 1,400, 2,800 and 4,800 credits. Starting capacity rises from two weapons and four tools to six weapons and eight tools. The host's ranks apply to the party.
 
