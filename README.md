@@ -1,8 +1,14 @@
 # Duskfall Survivors
 
-**Already installed?** Close the game and reopen **Duskfall.exe** while online. The launcher checks for the latest build, installs the gameplay update and starts the game. Compare the build number in the window title with the [latest release](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest).
+**[Download Duskfall-Windows.zip](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest/download/Duskfall-Windows.zip)** · [Watch the launch trailer](https://dranakcorps-bot.github.io/duskfall-releases/#trailer) · [Play guide](https://dranakcorps-bot.github.io/duskfall-releases/guide.html)
 
-**New installations** require a Windows launcher. Look for a release with a signed **Duskfall-Windows.zip** package in [Windows releases](https://github.com/DranakCorps-bot/duskfall-releases/releases). Gameplay-only releases contain two files for the updater. They cannot install or replace the launcher.
+Play solo or with up to three friends. Fight 31 bosses across ten sectors and unlock 35 playable characters, including ten sector Titans and five Harbingers.
+
+**First time playing?** Extract the entire ZIP and open **Duskfall.exe** while online. The launcher downloads the latest game automatically. You can play solo offline after the update. You do not need to download Duskfall.game or Duskfall.txt separately.
+
+The original playtest launcher is **unsigned** and can trigger a Windows publisher warning. The [release notes](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest) identify which launcher is included. Keep Windows protections enabled and leave any blocked file quarantined. The launcher needs Windows 10 or 11 x64, Microsoft Edge WebView2 Runtime and .NET Framework 4.8.
+
+**Already installed?** Close the game and reopen **Duskfall.exe** while online. Compare the game build in the window title with the [latest release](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest). Gameplay updates leave the launcher unchanged. If an update fails, you can still play the last installed version.
 
 Co-op requires a launcher from Build 8 or newer. For online play, everyone should launch the same game build. Choose **Settings → Old save** from the title screen to review a prior profile if available.
 
@@ -44,7 +50,7 @@ Pick up a **Sector Map** once to unlock it on your profile for every sector and 
 
 Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonuses, cyan gives 1–9 XP, violet 10–24, pink 25–49 and gold 50. Gems worth 10 XP or more show the exact amount.
 
-**Build 27 fresh start.** Every local profile starts this playtest once with zero credits, default game settings, an empty Armory and only Ember Reach open. Choose any of the original 20 survivors for free. Progress persists across restarts and later updates. To recover your previous campaign, use **Settings → Old save** from the title screen. Export the new campaign first if you want to keep both.
+**Returning players.** Build 27 introduced a one-time fresh start. Later updates retain that campaign. To recover an earlier profile, use **Settings → Old save** from the title screen. Export the new campaign first if you want to keep both.
 
 **Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to eight. Weapon Racks and Tool Bays each have four ranks costing 600, 1,400, 2,800 and 4,800 credits. Starting capacity rises from two weapons and four tools to six weapons and eight tools. The host's ranks apply to the party.
 
@@ -66,8 +72,4 @@ Defeat a rare bounty within 100 seconds to expand your loadout. Rare appearances
 
 When only supplies remain, choose **Auto Select this** under a reward to repeat it for this run. New upgrades still prompt you. Each player can stop Auto Select in Pause or the guest party menu.
 
-Progress stays on your computer. Use Settings to export and import a save.
-
-The Build 8 launcher is unsigned. Game updates do not change its signature. If Windows blocks a file, keep protection enabled and leave the file quarantined. If an update fails or times out, the launcher can still play the previous installed game.
-
-The Windows launcher requires Windows 10 or 11 x64 with the Microsoft Edge WebView2 Runtime and .NET Framework 4.8. No GitHub account is needed for game updates.
+Progress stays on your computer. Use Settings to export and import a save. No GitHub account is needed for game updates.
