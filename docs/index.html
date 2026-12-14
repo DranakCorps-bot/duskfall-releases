@@ -2,12 +2,12 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090e15"><title>Duskfall Survivors | Dranak Corps</title>
-<meta name="description" content="Watch the Duskfall Survivors launch trailer and download the Windows game. Fuse weapons, conquer ten sectors and unlock playable bosses solo or in 2–4 player co-op.">
+<meta name="description" content="Play Duskfall Survivors on Windows. Explore ten weapon fusions, fight 31 bosses and recruit 35 characters in offline solo or 2–4 player online co-op.">
 <link rel="canonical" href="https://dranakcorps-bot.github.io/duskfall-releases/">
 <meta property="og:type" content="video.other">
 <meta property="og:site_name" content="Dranak Corps">
 <meta property="og:url" content="https://dranakcorps-bot.github.io/duskfall-releases/">
-<meta property="og:title" content="Duskfall Survivors | Launch trailer">
+<meta property="og:title" content="Duskfall Survivors | Windows playtest">
 <meta property="og:description" content="Survive the swarm, fuse your weapons and play as the bosses you defeat. Watch the 48-second trailer and download Duskfall Survivors for Windows.">
 <meta property="og:image" content="https://dranakcorps-bot.github.io/duskfall-releases/flare.webp?v=28">
 <meta property="og:image:width" content="1920">
@@ -19,81 +19,200 @@
 <meta property="og:video:height" content="1080">
 <meta property="video:duration" content="48">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="site.css?v=29">
-<script defer src="activity.js?v=1"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ff933e' d='M1 32 19 3l4 7-14 22zm13 0 5-8h8l-5-9 4-7 13 24Z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css?v=38">
+<link rel="stylesheet" href="charts.css?v=38">
+<script defer src="explore.js?v=38"></script>
+<script defer src="activity.js?v=38"></script>
 </head><body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
 <a class="brand" href="./index.html" aria-label="Dranak Corps, Duskfall home"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path fill="#ff933e" d="M1 32 19 3l4 7-14 22zm13 0 5-8h8l-5-9 4-7 13 24Z"/></svg>DRANAK CORPS</a>
-<nav aria-label="Main"><a href="#stats">Stats</a><a href="#game">Gameplay</a><a href="#fusion">Fusions</a><a href="guide.html">Play guide</a><a class="outline" href="#windows">Windows</a></nav>
+<nav aria-label="Main"><a href="#game">Gameplay</a><a href="#fusion">Fusions</a><a href="#stats">Stats</a><a href="guide.html">Play guide</a><a class="outline" href="#windows">Windows</a></nav>
 </div></header>
 <main id="main">
 <section class="hero"><div class="wrap">
-<small><i></i> AUTO-FIRE SURVIVAL</small>
+<small><i></i> AUTO-FIRE SURVIVAL · EARLY ACCESS</small>
 <h1>DUSKFALL<span>SURVIVORS</span></h1>
-<p>Fight the swarm solo or with up to three friends. Beat a Harbinger at 30:00 and play as one.</p>
+<p>Cut through the swarm solo or with up to three friends. Fuse your weapons. Take down a Harbinger and play as the boss.</p>
 <div class="actions">
-<a class="cta" href="#trailer" id="watch" aria-describedby="flash"><span aria-hidden="true">▶</span> Watch launch trailer</a>
-<a class="outline" href="https://github.com/DranakCorps-bot/duskfall-releases/releases/latest/download/Duskfall-Windows.zip" aria-describedby="setup"><span aria-hidden="true">↓</span> Windows ZIP</a>
+<a class="cta" href="https://github.com/DranakCorps-bot/duskfall-releases/releases/latest/download/Duskfall-Windows.zip" aria-describedby="setup unsigned"><span aria-hidden="true">↓</span> Download <span class="wideCta">for Windows</span><span class="smallCta">ZIP</span></a>
+<a class="outline" href="#trailer" id="watch" aria-describedby="flash"><span aria-hidden="true">▶</span> Watch trailer</a>
 </div>
-<div class="actionNotes"><span id="flash">0:48 · Fast action and flashes</span><a id="setup" href="#windows">Setup &amp; signing ↓</a></div>
+<div class="actionNotes"><a id="setup" href="#windows">Unsigned · Setup guide ↓</a><span id="flash">0:48 · Fast action and flashes</span></div>
 </div></section>
 <div class="wrap">
 <div class="stats"><span><b>35</b> Playable characters</span><span><b>10</b> Sectors</span><span><b>31</b> Bosses</span><span><b>2–4</b> Online co-op</span></div>
-<section id="stats" aria-labelledby="community-title">
-<div class="communityHead">
-<h2 id="community-title">Community stats</h2>
-<span id="download-date">Snapshot Dec 14, 2026</span>
-</div>
-<dl class="activityTotals" aria-live="polite" aria-atomic="true">
-<div><dt>Windows ZIP downloads</dt><dd><span id="zip-count">37</span></dd></div>
-<div><dt>Game package downloads</dt><dd><span id="package-count">72</span></dd></div>
-<div><dt>Hours played <span>(past 30 days)</span></dt><dd><span id="play-hours">Unavailable</span></dd></div>
-</dl>
-<p>Game package downloads include automatic updates. Both <a href="https://github.com/DranakCorps-bot/duskfall-releases/releases">GitHub file counts</a> include repeats, tests and automation. They don’t measure player counts.</p>
-<p><span id="hours-note">The current Windows download and browser version can’t report playtime.</span></p>
-<details><summary>How playtime reporting works</summary>
-<p>Compatible Windows launchers enable telemetry by default. The first check-in waits five minutes. After that, the game checks in at startup and every five minutes. It sends a random install ID, build, Windows version and daily seconds spent in visible solo and co-op runs. Pauses and menus are excluded. No names or save data are sent.</p>
-<p>The service stores the ID as a hash and keeps records for up to 90 days. We show rounded hours once at least five installations have reported playtime in the past 30 UTC days.</p>
-<p>Turn reporting off in <strong>Settings → Telemetry</strong>. To remove this installation’s records, go online and choose <strong>Settings → Telemetry → Delete data</strong>.</p>
-</details>
-</section>
 <section class="split" id="game">
 <div><video id="trailer" tabindex="0" controls playsinline preload="none" poster="flare.webp?v=28" width="1920" height="1080" aria-label="Duskfall Survivors launch trailer" aria-describedby="caption" src="trailer.mp4?v=28">
 <track kind="captions" srclang="en" label="English" src="launch.en.vtt?v=28">
 <a href="trailer.mp4?v=28">Open the launch trailer (MP4)</a></video>
-<div id="caption"><strong>Launch trailer · 0:48</strong>　Build 28 gameplay with scripted inputs. Contains fast motion and flashing effects.</div>
+<div id="caption"><strong>Launch trailer · 0:48</strong> · Build 28 gameplay with scripted inputs. Fast motion and flashing effects.</div>
 <details><summary>Video description</summary>
 <p>Survivor portraits give way to solo and co-op battles. An Arc Blade evolves into Eclipse Blade, then fuses with Blood Moon to form Dawn Requiem. The Armory shows permanent upgrades. The clock strikes ten minutes. Three sector Titans attack in quick succession, then a Verdant Rift victory unlocks Moss.</p>
 <p>A survivor follows a distant question mark. The player takes control of Thornmother, then the clock reaches 30:00 and the Harbingers appear. The trailer ends with a Windows download invitation. An original instrumental score builds from electronic pulses to driving drums, with thunder, sword strikes and reward chimes. There is no narration.</p></details></div>
 <div><small>01　/　GAMEPLAY</small><h2>Outrun the swarm</h2>
-<p>Your gear fires automatically. Steer with WASD or a controller, dash through cover for salvage and grab XP gems to draft your next upgrade. The swarms get denser and tougher as you play.</p>
-<p>Choose any original survivor and start in Ember Reach or Rime Station. Each sector’s Titan guards two survivors whose weapons fuse together.</p>
-<p>Play solo offline or share a room code for online co-op. Your squad shares health and XP. Build your own loadout and spend credits in the Armory for more slots, choices and rerolls.</p>
-<a href="guide.html">Read the full play guide →</a></div></section>
-<section id="fusion"><small>02　/　WEAPON FUSIONS</small><h2>Two evolutions. One fusion.</h2>
-<p>Pair each weapon with its tool. At survivor level 12 or higher, evolve both rank 5 weapons, then choose <strong>Fuse weapons</strong>. Keep both attacks and free a slot.</p>
-<div class="recipes">
-<article><h3>Dawn Requiem</h3><p>Arc Blade + Phase Lens <strong>→ Eclipse Blade</strong></p><p>Dusk Reaper + Night Sigil <strong>→ Blood Moon</strong></p>Crossed blades execute weakened foes.</article>
-<article><h3>Mirror Cannon</h3><p>Photon Lance + Star Sight <strong>→ Sun Cross</strong></p><p>Echo Twins + Mirror Veil <strong>→ Mirror Legion</strong></p>Three beams converge on a target.</article>
-</div><a href="guide.html#part6">Explore all ten fusions →</a></section>
-<section class="split"><div><small>03　/　BOSSES</small><h2>Become the boss</h2>
-<p>At 10:00, cut through Dreadnought’s attack lanes and dodge Vesper’s rifts. Defeat the commanders to draw out the sector’s three-phase Titan.</p>
-<p>Recruit all 20 original survivors, then follow the <strong>?</strong> after a Classic victory. Each sector hides a playable Titan with a special power and a price to pay.</p>
-<a href="guide.html#part4">Find all ten Titans →</a></div>
-<div><h3>Classic</h3><p>Bank your rewards at victory. You or your co-op host can continue with full health and fresh rerolls. At 30:00, one of five Harbingers hunts you down. Defeat it to unlock its Ascended weapon and play as that boss.</p>
-<h3>Endless</h3><p>Carry your gear and remaining health straight into the next cycle. Dodge the strikes that punish standing still. How long can you last?</p></div></section>
-<section id="windows"><small>04　/　WINDOWS X64</small><h2>Play Duskfall Survivors</h2>
+<p>Your gear fires on its own. Steer with a mouse, keyboard or controller. Dodge incoming shots and dash through cover. You might free a combat drone or rescue an engineer.</p>
+<p>Play solo offline after setup or share a private room code. In <a href="guide.html#part0">online co-op</a>, roam freely with your own camera and loadout. The team shares health, XP and the host’s Armory upgrades.</p>
+<a href="guide.html#part1">See the controls →</a></div>
+</section>
+<section id="upgrades" class="gallery">
+<div class="galleryHead"><small>02　/　PROGRESSION</small><h2>Build your loadout</h2>
+<div class="gallerySwitch" role="group" aria-label="Choose a game screen" hidden></div></div>
+<div class="scenes" aria-live="polite">
+<figure data-label="Survivors">
+<figcaption><h3>One free recruit</h3>
+<p>Choose any of the 20 original survivors. Try Iona Pell for a pulse that slows enemies and heals her every third cast. Compare Base, Ascended and Fusion attacks right on the roster.</p>
+<p>Start in Ember Reach or Rime Station. Each Titan guards two recruits and their matching gear.</p>
+<a href="guide.html#part4">Find your next recruit →</a></figcaption>
+<a href="screens/roster.jpg" aria-label="Open the full survivor screen"><img src="screens/roster.jpg" alt="Iona Pell’s starting Ion Nova and Salvage Coil in the survivor picker" width="1440" height="810" loading="lazy"></a>
+</figure>
+<figure data-label="Upgrades">
+<figcaption><h3>See a weapon fire before you pick</h3>
+<p>Collect XP gems to level up. Hover over a card or highlight it with the keyboard or controller to watch a silent attack preview. Tools show how your bonuses change at the next rank.</p>
+<p>Look for the gold <strong>Fusion with</strong> panel to spot a match for gear you already carry.</p>
+<a href="guide.html#part5">Plan your upgrades →</a></figcaption>
+<a href="screens/draft.jpg" aria-label="Open the full upgrade screen"><img src="screens/draft.jpg" alt="A Void Tempest upgrade previews chain lightning and its match with Frost Spire" width="1440" height="810" loading="lazy"></a>
+</figure>
+<figure data-label="Armory">
+<figcaption><h3>Spend credits between runs</h3>
+<p>Widen your choices from three to five, start with up to eight rerolls or buy passive healing. Resonance gives you more chances to find gear that pairs or fuses.</p>
+<p>With a full Armory and both slot expansions, carry up to eight weapons and ten tools.</p>
+<a href="guide.html#part8">Compare Armory upgrades →</a></figcaption>
+<a href="screens/armory.jpg" aria-label="Open the full Armory screen"><img src="screens/armory.jpg" alt="The 13 permanent Armory upgrades and their first-rank prices" width="1440" height="810" loading="lazy"></a>
+</figure>
+</div></section>
+<section id="fusion"><small>03　/　WEAPONS &amp; TOOLS</small>
+<div class="fusionHeader"><h2>Find your fusion</h2>
+<div class="picker" hidden>
+<button type="button" id="previous-recipe" aria-label="Previous fusion">←</button>
+<select id="pick-recipe" aria-label="Choose a fusion by sector"></select>
+<button type="button" id="next-recipe" aria-label="Next fusion">→</button>
+</div></div>
+<p>From level 12, evolve both rank 5 weapons in a recipe with their matching tools. Fuse the weapons to keep both attacks, gain a third and free a slot. Fuse the two rank 3 tools to power up that attack and free a tool slot.</p>
+<div id="paths" aria-live="polite" aria-atomic="true">
+<div class="fusionPath" style="--hue:#ff739d">
+<div><small>Sector 01 · Ember Reach</small><h3>Dawn Requiem</h3>
+<p>Crossed blades execute ordinary foes below 40% health.</p>
+<dl class="parts"><div><dt>Kael Vorr</dt><dd>Arc Blade + Phase Lens<strong>Eclipse Blade</strong></dd></div><div><dt>Khar</dt><dd>Dusk Reaper + Night Sigil<strong>Blood Moon</strong></dd></div></dl>
+<p><strong>Fuse tools · Twilight Seal</strong> A third execution cut cleaves straight through the target.</p></div>
+<figure><img src="screens/requiem.webp" width="812" height="412" loading="lazy" alt="Dawn Requiem in the Ember Reach combat preview">
+<figcaption><strong>Eclipse Titan</strong> · Both gear pairs are available from the start.</figcaption></figure>
+</div>
+<div class="fusionPath" style="--hue:#75e2ff">
+<div><small>Sector 02 · Rime Station</small><h3>Thunderwinter</h3>
+<p>Five lightning strikes freeze ordinary foes in a snowfield.</p>
+<dl class="parts"><div><dt>Sira Nox</dt><dd>Frost Spire + Cryo Cell<strong>Winterglass</strong></dd></div><div><dt>Veyra</dt><dd>Rift Storm + Prism Core<strong>Void Tempest</strong></dd></div></dl>
+<p><strong>Fuse tools · Polar Core</strong> Seven freezing bolts strike in the same two seconds.</p></div>
+<figure><img src="screens/winter.webp" width="812" height="412" loading="lazy" alt="Thunderwinter in the Rime Station combat preview">
+<figcaption><strong>Rimebreaker</strong> · Both gear pairs are available from the start.</figcaption></figure>
+</div>
+<div class="fusionPath" style="--hue:#ff9850">
+<div><small>Sector 03 · The Crucible</small><h3>Caldera Rain</h3>
+<p>Four meteors hunt separate targets and detonate in sequence.</p>
+<dl class="parts"><div><dt>Brakk</dt><dd>Starfall + Alloy Plating<strong>Meteor Choir</strong></dd></div><div><dt>Oren Hex</dt><dd>Ember Seed + Heat Sink<strong>Cinder Bloom</strong></dd></div></dl>
+<p><strong>Fuse tools · Meteor Engine</strong> A giant fifth meteor lands with 50% more damage.</p></div>
+<figure><img src="screens/caldera.webp" width="812" height="412" loading="lazy" alt="Caldera Rain in the The Crucible combat preview">
+<figcaption><strong>Kilnheart</strong> · Clear The Crucible to unlock both gear pairs.</figcaption></figure>
+</div>
+<div class="fusionPath" style="--hue:#caff55">
+<div><small>Sector 04 · Verdant Rift</small><h3>Briar Swarm</h3>
+<p>Eight homing seeds burst into spreading thorns.</p>
+<dl class="parts"><div><dt>Moss</dt><dd>Spore Bloom + Root Vial<strong>Verdant Eclipse</strong></dd></div><div><dt>Zeph</dt><dd>Shard Fan + Shard Vault<strong>Jade Tempest</strong></dd></div></dl>
+<p><strong>Fuse tools · Seed Matrix</strong> Three extra homing seeds spread thorns to nearby foes.</p></div>
+<figure><img src="screens/briar.webp" width="812" height="412" loading="lazy" alt="Briar Swarm in the Verdant Rift combat preview">
+<figcaption><strong>Thornmother</strong> · Clear Verdant Rift to unlock both gear pairs.</figcaption></figure>
+</div>
+<div class="fusionPath" style="--hue:#ff95f7">
+<div><small>Sector 05 · Neon Narrows</small><h3>Mirror Cannon</h3>
+<p>Three mirrored beams converge through the toughest foe.</p>
+<dl class="parts"><div><dt>Eri Vale</dt><dd>Echo Twins + Mirror Veil<strong>Mirror Legion</strong></dd></div><div><dt>Jax Rinn</dt><dd>Photon Lance + Star Sight<strong>Sun Cross</strong></dd></div></dl>
+<p><strong>Fuse tools · Holo Lens</strong> A fourth beam cuts across the target at a right angle.</p></div>
+<figure><img src="screens/mirror.webp" width="812" height="412" loading="lazy" alt="Mirror Cannon in the Neon Narrows combat preview">
+<figcaption><strong>Arc Skimmer</strong> · Clear Neon Narrows to unlock both gear pairs.</figcaption></figure>
+</div>
+<div class="fusionPath" style="--hue:#87ffb6">
+<div><small>Sector 06 · The Ossuary</small><h3>Spirit Choir</h3>
+<p>Three spirits surround a target and fire piercing volleys.</p>
+<dl class="parts"><div><dt>Minn</dt><dd>Warden Pod + Link Relay<strong>Jade Squadron</strong></dd></div><div><dt>Luma</dt><dd>Wisp Flock + Mist Mantle<strong>Phantom Tide</strong></dd></div></dl>
+<p><strong>Fuse tools · Spirit Link</strong> A fourth spirit adds a piercing shot to every volley.</p></div>
+<figure><img src="screens/choir.webp" width="812" height="412" loading="lazy" alt="Spirit Choir in the The Ossuary combat preview">
+<figcaption><strong>Grave Cantor</strong> · Clear The Ossuary to unlock both gear pairs.</figcaption></figure>
+</div>
+<div class="fusionPath" style="--hue:#7bffdd">
+<div><small>Sector 07 · Tempest Shelf</small><h3>Helix Halo</h3>
+<p>A ring of stars expands and strikes again on its return.</p>
+<dl class="parts"><div><dt>Aar Solis</dt><dd>Solar Array + Vector Jets<strong>Sun Crown</strong></dd></div><div><dt>Kiri Tal</dt><dd>Comet Disc + Gyro Rings<strong>Perihelion</strong></dd></div></dl>
+<p><strong>Fuse tools · Twin Jets</strong> A third halo of golden stars sweeps outward.</p></div>
+<figure><img src="screens/helix.webp" width="812" height="412" loading="lazy" alt="Helix Halo in the Tempest Shelf combat preview">
+<figcaption><strong>Thundercoil</strong> · Clear Tempest Shelf to unlock both gear pairs.</figcaption></figure>
+</div>
+<div class="fusionPath" style="--hue:#ffe772">
+<div><small>Sector 08 · Glass Dunes</small><h3>Spectrum Crown</h3>
+<p>Six rotating rays sweep through crowds around you.</p>
+<dl class="parts"><div><dt>Nyra Sol</dt><dd>Twin Pulsars + Flux Reactor<strong>Helios Battery</strong></dd></div><div><dt>Lux</dt><dd>Prism Array + Facet Matrix<strong>Parallax Sun</strong></dd></div></dl>
+<p><strong>Fuse tools · Sunstone</strong> Eight rays sweep the field and can hit again 25% sooner.</p></div>
+<figure><img src="screens/spectrum.webp" width="812" height="412" loading="lazy" alt="Spectrum Crown in the Glass Dunes combat preview">
+<figcaption><strong>Sunscarab</strong> · Clear Glass Dunes to unlock both gear pairs.</figcaption></figure>
+</div>
+<div class="fusionPath" style="--hue:#c699ff">
+<div><small>Sector 09 · Abyssal Vault</small><h3>Tidal Collapse</h3>
+<p>An implosion draws in foes and erases hostile shots.</p>
+<dl class="parts"><div><dt>Ysa Venn</dt><dd>Void Well + Gravity Anchor<strong>Event Horizon</strong></dd></div><div><dt>Iona Pell</dt><dd>Ion Nova + Salvage Coil<strong>Aurora Burst</strong></dd></div></dl>
+<p><strong>Fuse tools · Singularity</strong> A second blast reaches 30% farther than the implosion.</p></div>
+<figure><img src="screens/tide.webp" width="812" height="412" loading="lazy" alt="Tidal Collapse in the Abyssal Vault combat preview">
+<figcaption><strong>Lantern Maw</strong> · Clear Abyssal Vault to unlock both gear pairs.</figcaption></figure>
+</div>
+<div class="fusionPath" style="--hue:#ffca69">
+<div><small>Sector 10 · Crown of Ash</small><h3>Riftquake</h3>
+<p>Seven eruptions rip a path through the enemy line.</p>
+<dl class="parts"><div><dt>Rook Mar</dt><dd>Graviton Maul + Impact Drive<strong>Worldbreaker</strong></dd></div><div><dt>Astrid Rei</dt><dd>Astral Gate + Void Compass<strong>Zenith Chorus</strong></dd></div></dl>
+<p><strong>Fuse tools · Seismic Drive</strong> Seven aftershocks race back along the rift.</p></div>
+<figure><img src="screens/quake.webp" width="812" height="412" loading="lazy" alt="Riftquake in the Crown of Ash combat preview">
+<figcaption><strong>Ashen Sovereign</strong> · Clear Crown of Ash to unlock both gear pairs.</figcaption></figure>
+</div>
+</div><a href="guide.html#part6">Compare all ten recipes →</a></section>
+<section id="bosses">
+<small>04　/　CLASSIC &amp; ENDLESS</small><h2>Become the boss</h2>
+<div class="timeline">
+<div><h3>03:00 <span>First bounty</span></h3><p>Survive four waves and a Swarm Captain, then race a 100-second bounty clock. A rare target can open a weapon or tool slot early.</p></div>
+<div><h3>10:00 <span>Sector Titan</span></h3><p>Defeat Dreadnought, Vesper and their allies to awaken the sector’s Titan. Win to recruit the sector’s survivors. Clear Rime Station to open The Crucible.</p></div>
+<div><h3>30:00 <span>Harbinger</span></h3><p>Keep going in Classic. One of five Harbingers takes over the fight. Win to recruit it with a unique Ascended weapon that cannot fuse.</p></div>
+</div>
+<p><strong>Classic</strong> lets you bank rewards at victory and continue with full health and fresh rerolls. In <strong>Endless</strong> you carry your remaining health into the next cycle. No breaks or Harbingers.</p>
+<p><strong>Secret recruits.</strong> Collect all 20 original survivors. Continue after a Classic victory and follow the <strong>?</strong> to find that sector’s playable Titan. Each comes with a special ability and a drawback.</p>
+<a href="guide.html#part3">Study the encounters →</a>
+</section>
+<section id="stats" aria-labelledby="community-title">
+<div class="communityHead">
+<h2 id="community-title">Community stats</h2>
+<span id="download-date" data-snapshot="1797283259">Snapshot Dec 14, 2026</span>
+</div>
+<dl class="activityTotals" aria-live="polite" aria-atomic="true">
+<div><dt>Windows ZIP downloads</dt><dd><span id="zip-count">58</span></dd></div>
+<div><dt>Game package downloads</dt><dd><span id="package-count">96</span></dd></div>
+<div><dt>Hours played <span>(past 30 days)</span></dt><dd><span id="play-hours" class="pending">Unavailable</span></dd></div>
+</dl>
+<div id="community-charts" class="communityCharts"></div>
+<p><a href="https://github.com/DranakCorps-bot/duskfall-releases/releases">GitHub downloads</a> count files, including tests and automatic game updates. Repeat downloads by the same player count each time. All community stats refresh hourly.</p>
+<p><span id="hours-note">The current Windows ZIP and browser version can’t report playtime or gameplay stats.</span></p>
+<p><strong>Your own record</strong> is available in <a href="guide.html#part9">Lifetime stats</a> on the main menu, even offline. See your top three heroes, which creatures you’ve defeated and the gear you use together.</p>
+<details><summary>What the game shares and how to opt out</summary>
+<p>Compatible Windows launchers enable telemetry by default. The first check-in waits five minutes. After that, the game checks in at startup and every five minutes. Reports include a random installation ID, build, Windows version and daily active playtime. Menus, pauses and upgrade screens are excluded.</p>
+<p>Daily gameplay counts cover runs, eliminations, deaths, sector victories, heroes, creatures and gear. Only aggregate results are public. Totals cover the last 30 UTC days and require at least five reporting installations. The same minimum applies to each category shown. Co-op eliminations count once per team. Runs, deaths, wins and gear count per player.</p>
+<p>No account details, names, room codes or save files are sent. The service hashes the installation ID and retains daily records for up to 90 days. Old saves never populate community charts.</p>
+<p>Switch off <strong>Settings → Telemetry</strong> at any time. To remove this installation’s records on a compatible launcher, go online and choose <strong>Settings → Telemetry → Delete data</strong>.</p>
+</details></section>
+<section id="windows"><small>05　/　WINDOWS X64</small><h2>Play Duskfall Survivors</h2>
 <p>Windows 10 or 11 (64-bit) · Microsoft Edge WebView2 Runtime · .NET Framework 4.8</p>
-<div class="recipes"><div><h3>First time playing?</h3>
-<p>Extract the whole ZIP. Open <strong>Duskfall.exe</strong> while online to get the latest game automatically. After the update you can play solo offline.</p>
+<div class="install"><div><h3>First time playing?</h3>
+<p>Extract the entire ZIP, then open <strong>Duskfall.exe</strong> online. The launcher downloads the latest gameplay automatically. After that, solo play works offline.</p>
 <a class="cta" href="https://github.com/DranakCorps-bot/duskfall-releases/releases/latest/download/Duskfall-Windows.zip" aria-describedby="unsigned">Download Windows ZIP ↓</a>
-<p id="unsigned">The original playtest launcher is <strong>unsigned</strong> and may trigger a Windows publisher warning. The <a href="https://github.com/DranakCorps-bot/duskfall-releases/releases/latest">release notes</a> identify the launcher included in the ZIP. Keep protections enabled. If Windows blocks a file, leave it quarantined.</p></div>
-<div><h3>Already installed?</h3><p><strong>Updates preserve progress from Build 31 onward.</strong> Preview each survivor’s attacks, follow a fusion pairing and inspect <a href="guide.html#part4">new recruits and gear</a> after victory. Updating from Build 30 or earlier starts a fresh campaign.</p><p>Close and reopen <strong>Duskfall.exe</strong> online. The launcher updates gameplay and shows the game build in the window title. It handles <strong>Duskfall.game</strong> and <strong>Duskfall.txt</strong> automatically.</p>
-<p>For online co-op, use a Build 8 or newer launcher and make sure everyone has the same game build.</p>
-<a href="https://github.com/DranakCorps-bot/duskfall-releases/releases/latest">Latest release notes ↗</a></div></div></section>
-</div></main>
-<script>
-const video=document.querySelector('video')
-document.querySelector('#watch').addEventListener('click',()=>{video.focus({preventScroll:true});video.play().catch(()=>video.focus())})
-</script><footer class="wrap"><span>© Dranak Corps</span><a href="https://github.com/DranakCorps-bot/duskfall-releases">Release repository ↗</a><a href="#top">Back to top ↑</a></footer></body></html>
+<p id="unsigned">The current ZIP includes the original <strong>unsigned Build 8 launcher</strong>. Windows may show a publisher warning. Keep protections enabled and leave blocked files quarantined.</p></div>
+<div><h3>Already installed?</h3>
+<p>Close and reopen <strong>Duskfall.exe</strong> online. Check the game build in the window title. The launcher version stays the same when gameplay updates. You don’t need to download <strong>Duskfall.game</strong> or <strong>Duskfall.txt</strong> yourself.</p>
+<p>For co-op, use a Build 8 or newer launcher and the same game build as your friends. Progress carries over from Build 31 onward. Earlier versions start a fresh campaign.</p>
+<a href="guide.html#part8">Back up your save →</a>
+<a href="https://github.com/DranakCorps-bot/duskfall-releases/releases/latest">Latest release notes ↗</a></div>
+</div></section></div></main>
+<footer class="wrap"><span>© Dranak Corps</span><a href="https://github.com/DranakCorps-bot/duskfall-releases">Release repository ↗</a><a href="#top">Back to top ↑</a></footer></body></html>
