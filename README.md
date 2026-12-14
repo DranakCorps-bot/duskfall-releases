@@ -10,7 +10,9 @@ The original playtest launcher is **unsigned** and can trigger a Windows publish
 
 **Already installed?** Close the game and reopen **Duskfall.exe** while online. Compare the game build in the window title with the [latest release](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest). Gameplay updates leave the launcher unchanged. If an update fails, you can still play the last installed version.
 
-Co-op requires a launcher from Build 8 or newer. For online play, everyone should launch the same game build. Choose **Settings → Old save** from the title screen to review a prior profile if available.
+Co-op requires a launcher from Build 8 or newer. For online play, everyone should launch the same game build.
+
+**Build 31 resets campaign progress once.** You start with zero credits, an empty Armory, no recruits or run records, and the first two sectors open. Find the Sector Map again to restore boss and drop markers. Your audio, accessibility and telemetry choices stay on this device. Restarts and later updates keep your new progress. Save imports require an export from Build 31 or later.
 
 Select **Exit** below **Settings** on the main menu. If your launcher stays open, press **Alt + F4** or click **×** in the title bar.
 
@@ -36,7 +38,26 @@ Co-op needs an internet connection and uses PeerJS and WebRTC. Each player sees 
 
 ## Start a run
 
-Recruit any one of the 20 original survivors for free on a fresh profile. Earn the remaining 19 through play. Begin on Ember Reach. Clear each sector in Classic or finish its first Endless cycle to open the next. Everyone joining a co-op room needs access to the selected sector. Each sector offers one survivor for a clear and one for a challenge. Inspect a locked portrait to see the goal. Challenge recruits are saved immediately, even if the run ends in defeat.
+Choose any of the 20 original survivors for free. Your recruit starts with their weapon. That weapon and its matching tool can appear in your upgrade choices, even if their home sector is still locked.
+
+**Ember Reach and Rime Station are open from the start.** Win in Rime Station to open The Crucible, even if you have yet to beat Ember Reach. From there, each victory opens the next sector. Every co-op player needs access to the selected sector.
+
+**Four pairs are available in every sector from your first run.** For Dawn Requiem, look for **Arc Blade + Phase Lens** and **Dusk Reaper + Night Sigil**. For Thunderwinter, look for **Frost Spire + Cryo Cell** and **Rift Storm + Prism Core**.
+
+Defeat the commanders at 10:00, then beat the sector’s Titan and its allies in Classic or Endless. You recruit both listed survivors and unlock any of their weapons and tools you still need. Open **Change sector** to see the pair and its fusion before you start.
+
+| Sector | Titan | Recruits | Fusion |
+|---|---|---|---|
+| Ember Reach | Eclipse Titan | Kael Vorr and Khar | Dawn Requiem |
+| Rime Station | Rimebreaker | Sira Nox and Veyra | Thunderwinter |
+| The Crucible | Kilnheart | Brakk and Oren Hex | Caldera Rain |
+| Verdant Rift | Thornmother | Moss and Zeph | Briar Swarm |
+| Neon Narrows | Arc Skimmer | Eri Vale and Jax Rinn | Mirror Cannon |
+| The Ossuary | Grave Cantor | Minn and Luma | Spirit Choir |
+| Tempest Shelf | Thundercoil | Aar Solis and Kiri Tal | Helix Halo |
+| Glass Dunes | Sunscarab | Nyra Sol and Lux | Spectrum Crown |
+| Abyssal Vault | Lantern Maw | Ysa Venn and Iona Pell | Tidal Collapse |
+| Crown of Ash | Ashen Sovereign | Rook Mar and Astrid Rei | Riftquake |
 
 Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect XP gems to level up. The Field guide lists gear pairs, boss tactics and regional creatures.
 
@@ -52,7 +73,7 @@ Pick up a **Sector Map** once to unlock it on your profile for every sector and 
 
 Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonuses, cyan gives 1–9 XP, violet 10–24, pink 25–49 and gold 50. Gems worth 10 XP or more show the exact amount.
 
-**Returning players.** Build 27 introduced a one-time fresh start. Later updates retain that campaign. To recover an earlier profile, use **Settings → Old save** from the title screen. Export the new campaign first if you want to keep both.
+Enemies arrive more frequently and get tougher as the first two bounties approach. Leave space to dodge and keep upgrading after your first fusion.
 
 **Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to eight. Weapon Racks and Tool Bays each have four ranks costing 600, 1,400, 2,800 and 4,800 credits. Starting capacity rises from two weapons and four tools to six weapons and eight tools. The host's ranks apply to the party.
 
@@ -70,8 +91,8 @@ Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonu
 
 On level-up and cache cards, the gold **Fusion with** panel shows the icon and name of a weapon or tool you already carry. **Pick to fuse** means the upgrade meets the last requirement. Each co-op player sees matches for their own gear.
 
-Defeat a rare bounty within 100 seconds to expand your loadout. Rare appearances become more likely as you level. Track one of ten recipes in **Run setup → Fusions**. Evolve both weapons from rank 5 with their matching tools at survivor level 12 or higher. Fuse the weapons to gain a special attack and free a weapon slot. Once both paired tools reach rank 3, fuse them to strengthen that attack and free a tool slot. Both rank 3 bonuses stay active.
+Defeat a rare bounty within 100 seconds to expand your loadout. Rare appearances become more likely as you level. Open **Run setup → Fusions** to track a recipe once both weapons and their matching tools are unlocked. Evolve both weapons from rank 5 with their matching tools at survivor level 12 or higher. Fuse the weapons to gain a special attack and free a weapon slot. Once both paired tools reach rank 3, fuse them to strengthen that attack and free a tool slot. Both rank 3 bonuses stay active.
 
 When only supplies remain, choose **Auto Select this** under a reward to repeat it for this run. New upgrades still prompt you. Each player can stop Auto Select in Pause or the guest party menu.
 
-Progress stays on your computer. Use Settings to export and import a save. No GitHub account is needed for game updates.
+Progress stays on your computer. Use **Settings → Export save** on the original device, then **Settings → Import save** on the other device’s title screen. Review the comparison before replacing your save. Export a backup first to keep both. No GitHub account is needed for game updates.
