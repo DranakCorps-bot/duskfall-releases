@@ -85,13 +85,17 @@ Enemies arrive more frequently and get tougher as the first two bounties approac
 
 **Regeneration** restores 1 HP per rank every 10 seconds of active play. The five ranks cost 300, 900, 1,800, 3,200 and 5,500 credits. In co-op, the host heals the shared health bar once per interval. Full health never banks extra healing.
 
-**Earn extra slots.** Levels 5 and 9 ensure at least three and four base weapon slots respectively. The first rare defeat in each bounty encounter grants one weapon or tool slot for the party. Every five levels from 15 to 30, you catch up by one slot if needed. Early bounty picks count toward these milestones. You can earn two of each per run, for up to eight weapons and ten tools with a fully upgraded Armory. After all four expansions, a rare bounty drops two chests, 250 extra credits and 500–1,500 bonus XP. Rewards carry through later cycles of that run.
+**Earn extra slots.** Levels 5 and 9 ensure at least three and four base weapon slots respectively. Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets the party open one of those slots early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to eight weapons and ten tools. After all four expansions, a rare bounty drops two chests, 250 extra credits and 500–1,500 bonus XP. Rewards carry through later cycles of that run.
+
+**Break cover for salvage.** Destroying rocks, walls, towers or bunkers can free a drone that fights alongside the nearest pilot for 10 seconds. Rescue an engineer to cut the team’s Dash cooldown by 12% for the rest of the run. You can also find 50 credits or 100 XP before bonuses, or trigger a field that slows nearby enemies for 5 seconds. Bosses are immune to the field.
 
 **Discoveries.** Collect violet stars for up to three slot-free rewards per run. Quantum Stabilizer grants everyone a reroll, Salvage Beacon boosts credits by 15%, and Emergency Reactor restores 30% health once on a lethal hit. These benefits reset on a new run. Coin stacks show their base value above one credit. Common enemies can drop 1–3, tanks 3–5 and elites 10–20.
 
 **Resonance** adds a bonus roll after level-up, gear cache, elite chest and reroll choices are drawn. Each rank adds 10 percentage points, up to 50%. On a successful roll, an unrelated card can become a missing weapon or tool for a fusion or evolution. If one type of match is already offered, Resonance favors the other. Existing matches, tracked offers and ready evolutions stay in place. Normal unlock and slot limits still apply. Look for **Evolution pair** and **Fusion match** on upgrade cards.
 
-**Gravity wells** collect every loose pickup, including other gravity wells and repairs at full health. Unused repairs disappear on arrival. Release Dash and press again to confirm after a reward or results screen appears.
+**Gravity wells** pull in loose loot, including other gravity wells. They draw only as many repairs as you need, starting with the closest. In co-op, the whole team shares one health bar. At full health, all repairs stay on the map.
+
+When an enemy kills you, a short defeat animation plays. You can skip the taunt to open your run report. Release Dash and press again to confirm after a reward or results screen appears.
 
 On level-up and cache cards, the gold **Fusion with** panel shows the icon and name of a weapon or tool you already carry. **Pick to fuse** means the upgrade meets the last requirement. Each co-op player sees matches for their own gear.
 
