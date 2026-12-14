@@ -28,17 +28,23 @@ Co-op needs an internet connection and uses PeerJS and WebRTC. Each player sees 
 
 ## Start a run
 
-Recruit any one of the 20 survivors for free on a fresh profile. Earn the remaining 19 through play. Begin on Ember Reach. Clear each sector in Classic or finish its first Endless cycle to open the next. Everyone joining a co-op room needs access to the selected sector. Each sector offers one survivor for a clear and one for a challenge. Inspect a locked portrait to see the goal. Challenge recruits are saved immediately, even if the run ends in defeat.
+Recruit any one of the 20 original survivors for free on a fresh profile. Earn the remaining 19 through play. Begin on Ember Reach. Clear each sector in Classic or finish its first Endless cycle to open the next. Everyone joining a co-op room needs access to the selected sector. Each sector offers one survivor for a clear and one for a challenge. Inspect a locked portrait to see the goal. Challenge recruits are saved immediately, even if the run ends in defeat.
 
 Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect XP gems to level up. The Field guide lists gear pairs, boss tactics and regional creatures.
 
 **Sector Titans.** Defeat the commanders at 10:00 to awaken a different three-phase Titan in each of the ten sectors. Clear the Titan and its allies to win. Check **Field guide → Bosses** for each Titan’s attack pattern and dodge tips. Classic victories show your rewards and any new recruits before the run report. Endless displays a brief victory banner during play.
 
+In **Classic**, each victory banks your rewards. Choose **Continue** to keep your loadout, refill health and refresh rerolls. In co-op the host decides whether to continue or end the party and open the report. A guest can leave with banked rewards. **Endless** starts the next cycle with remaining health and no break. After 10:00, both modes increase enemy durability and mark stationary pilots for increasingly dangerous strikes. Move clear of the warning circles.
+
+**Secret Titans.** Recruit all 20 original survivors, defeat a sector’s Titan in Classic, then continue. Follow the **?** on screen to a distant recruit. The signal stays off the minimap. There is one playable Titan in each sector. When an eligible pilot finds it, everyone in the party who qualifies earns it. Titan powers take the first weapon and tool slots, carry a drawback and include automatic attacks. Use **E**, **X / Square** or the ability button above Dash to unleash the special when ready.
+
+**Harbingers.** Survive to **30:00** on the total Classic clock to face one of five random Harbingers. It replaces any unfinished boss encounter. Defeat it to end the run and recruit it. Each comes with a unique Ascended weapon that cannot fuse. Other slots work normally. Harbingers never interrupt Endless.
+
 Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one Sector Map owner enables drop and boss markers for the entire team. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. Red crowns track living bosses and Swarm Captains. Other markers show repairs, gravity wells, discharges, discoveries, Sector Maps and both kinds of dropped caches. Coins, XP gems, ordinary enemies and loot inside buildings stay hidden.
 
 Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonuses, cyan gives 1–9 XP, violet 10–24, pink 25–49 and gold 50. Gems worth 10 XP or more show the exact amount.
 
-**Saved progress.** Starting with Build 25, game updates keep your current roster, Armory ranks, unlocked sectors, Sector Map, credits, run records and settings. A new profile starts on Ember Reach and lets you choose any survivor as your first recruit.
+**Build 27 fresh start.** Every local profile starts this playtest once with zero credits, default game settings, an empty Armory and only Ember Reach open. Choose any of the original 20 survivors for free. Progress persists across restarts and later updates. To recover your previous campaign, use **Settings → Old save** from the title screen. Export the new campaign first if you want to keep both.
 
 **Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to eight. Weapon Racks and Tool Bays each have four ranks costing 600, 1,400, 2,800 and 4,800 credits. Starting capacity rises from two weapons and four tools to six weapons and eight tools. The host's ranks apply to the party.
 
