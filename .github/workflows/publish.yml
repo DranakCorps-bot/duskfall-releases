@@ -16,6 +16,8 @@ jobs:
     timeout-minutes: 6
     outputs:
       package: ${{ steps.bundle.outputs.package }}
+      launcher: ${{ steps.launcher.outputs.source }}
+      zip_sha256: ${{ steps.launcher.outputs.sha256 }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
@@ -60,13 +62,44 @@ jobs:
             } finally { $gzip.Dispose() }
           } finally { $inputStream.Dispose() }
           "package=$kind" >> $env:GITHUB_OUTPUT
-      - name: Verify the packaged Windows signature
-        if: steps.bundle.outputs.package == 'windows'
+      - name: Select and verify the Windows launcher
+        id: launcher
         shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PACKAGE_TYPE: ${{ steps.bundle.outputs.package }}
         run: |
           $ErrorActionPreference = 'Stop'
+          $source = 'staged'
+          $archive = 'release/Duskfall-Windows.zip'
+          if ($env:PACKAGE_TYPE -ceq 'game') {
+            # Build 8 is the sole unsigned exception. Starting at Build 28 every
+            # stable release carries a ZIP. Never revert to Build 8 after signing.
+            $legacy = '4a7bf89b5467372d41b72e60bbf6c730b30732ddef2d74e0c45289037f12786a'
+            $source = 'build-8'
+            $expected = $legacy
+            $query = '.[] | select(.draft == false and .prerelease == false and (.tag_name | test("^build-[1-9][0-9]{0,15}$"))) | {build: (.tag_name[6:] | tonumber), zip: [.assets[] | select(.name=="Duskfall-Windows.zip") | .digest]}'
+            $history = gh api --paginate "repos/$env:GITHUB_REPOSITORY/releases?per_page=100" --jq $query
+            if ($LASTEXITCODE -ne 0 -or !$history) { throw 'Cannot establish launcher history' }
+            foreach ($release in ($history | ConvertFrom-Json | Sort-Object build)) {
+              if ($release.build -lt 28) { continue }
+              if ($release.zip.Count -ne 1 -or $release.zip[0] -cnotmatch '^sha256:([0-9a-f]{64})$') {
+                throw "Missing or invalid Windows ZIP metadata for build $($release.build)"
+              }
+              if ($Matches[1] -ceq $legacy) {
+                if ($source -cne 'build-8') { throw 'Refusing a launcher downgrade' }
+              } else {
+                $source = "build-$($release.build)"
+                $expected = $Matches[1]
+              }
+            }
+            gh release download $source --repo $env:GITHUB_REPOSITORY --pattern Duskfall-Windows.zip --dir release
+            if ($LASTEXITCODE -ne 0) { throw "Could not fetch launcher from $source" }
+          }
+          $digest = (Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($source -cne 'staged' -and $digest -cne $expected) { throw 'Windows ZIP checksum mismatch' }
           $path = Join-Path $env:RUNNER_TEMP 'Duskfall.exe'
-          $zip = [IO.Compression.ZipFile]::OpenRead((Resolve-Path -LiteralPath 'release/Duskfall-Windows.zip').Path)
+          $zip = [IO.Compression.ZipFile]::OpenRead((Resolve-Path -LiteralPath $archive).Path)
           try {
             $required = 'Duskfall.exe','WebView2-LICENSE.txt','Play Duskfall.txt'
             if ($zip.Entries.Count -ne $required.Count) { throw 'Unexpected archive contents' }
@@ -75,13 +108,22 @@ jobs:
             }
             [IO.Compression.ZipFileExtensions]::ExtractToFile($zip.GetEntry('Duskfall.exe'), $path)
           } finally { $zip.Dispose() }
-          $sig = Get-AuthenticodeSignature -LiteralPath $path
-          if ($sig.Status -ne 'Valid' -or $sig.SignatureType -ne 'Authenticode' -or !$sig.TimeStamperCertificate) {
-            throw "Expected a trusted, timestamped Windows signature. Status $($sig.Status)"
+          if ($source -ceq 'build-8') {
+            if ((Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash -ine 'b46418d1fa8974a6af7e71040a6f4c33df1d37a210a9c68517d20378ba39ae6a') {
+              throw 'Unexpected Build 8 executable'
+            }
+            Write-Host 'Verified the original unsigned Build 8 ZIP and executable by SHA-256'
+          } else {
+            $sig = Get-AuthenticodeSignature -LiteralPath $path
+            if ($sig.Status -ne 'Valid' -or $sig.SignatureType -ne 'Authenticode' -or !$sig.TimeStamperCertificate) {
+              throw "Expected a trusted, timestamped Windows signature. Status $($sig.Status)"
+            }
+            $name = $sig.SignerCertificate.GetNameInfo([System.Security.Cryptography.X509Certificates.X509NameType]::SimpleName, $false)
+            if ($name -cne 'Dranak Corps') { throw 'Unrecognized Windows publisher' }
+            Write-Host "Verified $($sig.SignerCertificate.Subject)"
           }
-          $name = $sig.SignerCertificate.GetNameInfo([System.Security.Cryptography.X509Certificates.X509NameType]::SimpleName, $false)
-          if ($name -cne 'Dranak Corps') { throw 'Unrecognized Windows publisher' }
-          Write-Host "Verified $($sig.SignerCertificate.Subject)"
+          "source=$source" >> $env:GITHUB_OUTPUT
+          "sha256=$digest" >> $env:GITHUB_OUTPUT
   publish:
     needs: verify
     if: needs.verify.result == 'success' && (needs.verify.outputs.package == 'game' || needs.verify.outputs.package == 'windows')
@@ -98,6 +140,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           PACKAGE_TYPE: ${{ needs.verify.outputs.package }}
+          LAUNCHER: ${{ needs.verify.outputs.launcher }}
+          ZIP_SHA256: ${{ needs.verify.outputs.zip_sha256 }}
         run: |
           set -euo pipefail
           cd release
@@ -107,21 +151,34 @@ jobs:
           printf '%s\n' "$checksum" | grep -Exq '[0-9a-f]{64}'
           echo "$checksum  Duskfall.game" | sha256sum -c -
           gzip -t Duskfall.game
-          assets=(Duskfall.game Duskfall.txt)
+          assets=(Duskfall.game Duskfall.txt Duskfall-Windows.zip)
+          [[ "$ZIP_SHA256" =~ ^[0-9a-f]{64}$ ]]
           case "$PACKAGE_TYPE" in
             game)
               test ! -e Duskfall-Windows.zip
-              notes="Gameplay update for existing Duskfall installations. Close the game and reopen Duskfall.exe while online. The launcher installs this update automatically. This release contains only the game and its checksum. It does not replace the Windows launcher."
+              [[ "$LAUNCHER" =~ ^build-[1-9][0-9]{0,15}$ ]]
+              gh release download "$LAUNCHER" --repo "$GITHUB_REPOSITORY" --pattern Duskfall-Windows.zip
               ;;
             windows)
-              unzip -tq Duskfall-Windows.zip
-              assets+=(Duskfall-Windows.zip)
-              notes="Download Duskfall-Windows.zip, extract it and open Duskfall.exe. This release includes a signed Dranak Corps launcher. Install the ZIP once to replace an older launcher. Your local save carries over. Duskfall.game and Duskfall.txt are for automatic updates."
+              [[ "$LAUNCHER" == staged ]]
               ;;
             *) exit 1 ;;
           esac
+          # Upload only the exact bytes verified on Windows, including on a second download.
+          echo "$ZIP_SHA256  Duskfall-Windows.zip" | sha256sum -c -
+          unzip -tq Duskfall-Windows.zip
+          if [[ "$LAUNCHER" == build-8 ]]; then
+            launcher_note="This is the original unsigned Build 8 launcher. Windows may show a publisher warning."
+          else
+            launcher_note="This launcher is signed by Dranak Corps. Install the ZIP once to replace an older launcher."
+          fi
+          notes="[Download Duskfall-Windows.zip](https://github.com/$GITHUB_REPOSITORY/releases/download/build-$number/Duskfall-Windows.zip)
+
+          Extract the ZIP and open **Duskfall.exe** while online the first time to download the latest game. $launcher_note
+
+          Already installed? Close and reopen Duskfall.exe while online for automatic gameplay updates. Duskfall.game and Duskfall.txt are downloaded automatically."
           test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA" || exit 0
-          latest="$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(.draft == false and .prerelease == false) | .tag_name | select(test("^build-[0-9]+$")) | ltrimstr("build-") | tonumber] | max // 0')"
+          latest="$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(.draft == false and .prerelease == false) | .tag_name | select(test("^build-[0-9]+$")) | ltrimstr("build-") | tonumber] | max // 0' | sort -nr | sed -n '1p')"
           [[ "$latest" =~ ^[0-9]+$ ]]
           if (( number <= latest )); then echo "Build $latest is already published."; exit 0; fi
           gh release create "build-$number" "${assets[@]}" --latest --target "$GITHUB_SHA" --title "Duskfall Survivors · Build $number" --notes "$notes"
