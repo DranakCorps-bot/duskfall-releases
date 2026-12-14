@@ -26,11 +26,13 @@ Co-op needs an internet connection and uses PeerJS and WebRTC. Each player sees 
 
 ## Start a run
 
-Choose one starter from Kael Vorr, Nyra Sol, Veyra and Iona Pell. Begin on Ember Reach. Clear each sector in Classic or finish its first Endless cycle to open the next. Everyone joining a co-op room needs access to the selected sector. Each sector offers one survivor for a clear and one for a challenge. Inspect a locked portrait to see the goal. Challenge recruits are saved immediately, even if the run ends in defeat.
+Recruit any one of the 20 survivors for free on a fresh profile. Earn the remaining 19 through play. Begin on Ember Reach. Clear each sector in Classic or finish its first Endless cycle to open the next. Everyone joining a co-op room needs access to the selected sector. Each sector offers one survivor for a clear and one for a challenge. Inspect a locked portrait to see the goal. Challenge recruits are saved immediately, even if the run ends in defeat.
 
 Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect XP gems to level up. The Field guide lists gear pairs, boss tactics and regional creatures.
 
-Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one owner shares the minimap from the start. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. It tracks uncollected credits, repairs, gravity wells, discharges, discoveries and both kinds of caches on the ground. Creatures, XP gems and loot inside buildings stay hidden.
+**Sector Titans.** Defeat the commanders at 10:00 to awaken a different three-phase Titan in each of the ten sectors. Clear the Titan and its allies to win. Check **Field guide → Bosses** for each Titan’s attack pattern and dodge tips. Classic victories show your rewards and any new recruits before the run report. Endless displays a brief victory banner during play.
+
+Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one owner shares the minimap from the start. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. Red crowns track living bosses and Swarm Captains. Other markers show repairs, gravity wells, discharges, discoveries, Sector Maps and both kinds of dropped caches. Coins, XP gems, ordinary enemies and loot inside buildings stay hidden.
 
 Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonuses, cyan gives 1–9 XP, violet 10–24, pink 25–49 and gold 50. Gems worth 10 XP or more show the exact amount.
 
