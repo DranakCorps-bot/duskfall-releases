@@ -22,7 +22,7 @@ Each player chooses **Co-op**, picks a survivor, then selects **Host or join**. 
 
 The host runs the match. The team shares health, XP, loot and the host’s Armory bonuses. Each player moves and drafts upgrades independently. Guests have 15 seconds after the host picks before the game chooses for them. Guest fusions are automatic. A disconnected pilot follows the team.
 
-Co-op needs an internet connection and uses PeerJS and WebRTC. Each guest draws the shared battlefield locally. If a view falls out of sync, the host streams only the game canvas to that guest. Guests can check the graphics mode and round-trip time in the party menu during play. Network filtering can prevent connections. Solo works offline.
+Co-op needs an internet connection and uses PeerJS and WebRTC. Each player sees their own pilot centered and marked **YOU**. Stay near the host to avoid reaching the party's movement boundary. Guests draw the battlefield locally. If a view falls out of sync, the host streams a separate game view centered on that guest's pilot. Guests can check the graphics mode and round-trip time in the party menu during play. Network filtering can prevent connections. Solo works offline.
 
 ## Start a run
 
