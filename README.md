@@ -18,7 +18,9 @@ Select **Exit** below **Settings** on the main menu. If your launcher stays open
 
 Telemetry is on by default. Choose Settings → Telemetry to switch it off at any time. This choice stays on this device, separate from save files. Older launchers show Inactive and cannot send check-ins. A gameplay update alone cannot upgrade the launcher.
 
-On a compatible Windows launcher, the first check-in waits five minutes. After it succeeds, check-ins run at startup and every five minutes. They send only a random install ID, game build and Windows version to duskfall-telemetry.eqbuddy-telemetry.workers.dev over HTTPS. No game progress, room codes or names are included. Solo play works offline. Failed check-ins are dropped. The collector keeps a daily record with a hashed ID and last check-in time for up to 90 days. It does not record your IP address. Cloudflare handles the network connection.
+On a compatible Windows launcher, the first check-in waits five minutes. After it succeeds, check-ins run at startup and every five minutes. Each check-in sends a random install ID, build, Windows version and daily seconds spent in visible, active runs to duskfall-telemetry.eqbuddy-telemetry.workers.dev over HTTPS. Menus, pauses and upgrade screens are excluded. Only the combined hours from the past 30 UTC days are public, once at least five installations have reported playing.
+
+Solo play works offline. A daily counter on this device lets the game retry missed totals. No save data, room codes or names are sent. The service retains daily records with a hashed ID and last check-in time for up to 90 days. Cloudflare handles the connection. The game’s database does not store IP addresses.
 
 To remove this install’s records, choose Settings → Telemetry → Delete data while online and confirm. This turns off check-ins. If deletion fails, reconnect and retry. Deleting game storage first loses the ID needed to request deletion.
 
