@@ -23,20 +23,28 @@ h1,h2,h3{margin:0;line-height:1.05;text-wrap:balance}
 .hero h1{font:italic 1000 clamp(60px,9.5vw,147px)/.97 "Arial Black",Arial,sans-serif;letter-spacing:-.065em;margin:22px 0 26px -.035em;width:max-content;background:linear-gradient(#fff 10%,#e7e6e3 48%,#aab4c1 74%);background-clip:text;color:transparent}
 .hero h1 span{display:block;color:#ffac61;letter-spacing:.48em;font:bold .318em/1.3 Arial;padding-left:.18em}
 p{color:#c1cbd6;max-width:68ch}
-.hero p{max-width:min(44vw,495px);font-size:clamp(18px,1.45vw,22px);color:#f2f3f6;text-shadow:0 2px 5px black}
-.actions{gap:14px;margin-top:32px}
+.hero p{max-width:min(44vw,495px);font-size:clamp(18px,1.45vw,22px);color:#f2f3f6;text-shadow:0 2px 5px black;text-wrap:balance}
+.actions,.actionNotes{display:grid;grid-template-columns:1.14fr 1fr;gap:14px;width:min(490px,100%)}
+.actions{margin-top:32px}
+.actions a{gap:10px;padding:14px 10px}
+.actionNotes{font-size:13px;margin-top:9px;text-align:center;color:#dae4ed;text-shadow:0 1px 4px black}
+.actionNotes a{color:#ffe2c8}
 .stats{padding:24px 2%;color:#c5cbd2;text-transform:uppercase;letter-spacing:2px;font:bold 13px Consolas,monospace}
 .stats span{gap:16px}
 .stats b{font:italic 900 36px Arial;letter-spacing:-1px;color:#fff}
 .stats span+span:before{content:"";height:30px;border-left:1px solid #46505a;margin-right:3vw;transform:skew(-15deg)}
 .wrap section{padding:74px 0;border-top:1px solid var(--line)}
 .split,.recipes{display:grid;grid-template-columns:1.2fr 1fr;gap:6%;align-items:center}
+#game{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:5%}
 .recipes{grid-template-columns:1fr 1fr;align-items:start;gap:24px;margin:32px 0}
 article{background:linear-gradient(130deg,#222433,#101923);padding:32px;border-left:3px solid #fc8f62}
 article+article{border-color:#77d9ff}
 strong{color:white}article strong{display:block;color:#9edff8}
 video{display:block;width:100%;height:auto;border-radius:6px;aspect-ratio:16/9;background:black}
 #caption,details,footer{font-size:14px;color:#bcc7d4;margin-top:12px}
+#windows>p{max-width:none;text-wrap:balance}
+#unsigned{font-size:15px}
+.guide code{overflow-wrap:anywhere}
 h2,.guide h1{font-size:clamp(35px,4vw,60px);letter-spacing:-.044em;margin:14px 0 22px}
 h3{font-size:26px;letter-spacing:-.03em}
 footer.wrap{border-top:1px solid var(--line);padding:28px 0;gap:18px;flex-wrap:wrap}
@@ -44,10 +52,12 @@ footer.wrap{border-top:1px solid var(--line);padding:28px 0;gap:18px;flex-wrap:w
 .guide nav{flex-wrap:wrap;gap:16px 28px;margin:40px 0}
 .table{overflow:auto}table{border-collapse:collapse;width:100%;font-size:16px}td,th{text-align:left;vertical-align:top;padding:12px;border:1px solid var(--line)}th{color:var(--fire)}tr:nth-child(even){background:#121b27}
 @media(max-width:900px){
-.stats span+span:before{display:none}.stats span{gap:8px}.stats{letter-spacing:1px}.split{grid-template-columns:100%;gap:32px}.bar nav{gap:16px}.hero p{max-width:55vw}.hero{background-position:60% center}}
+.stats span+span:before{display:none}.stats span{gap:8px}.stats{letter-spacing:1px}.split,#game{grid-template-columns:100%;gap:32px}.bar nav{gap:16px}.hero p{max-width:55vw}.hero{background-position:60% center}}
 @media(max-width:700px){
 .bar{flex-direction:column;gap:10px;padding:12px 0}.bar nav{width:100%;justify-content:space-between;gap:4px;font-size:13px}nav .outline{padding:6px}
 .hero{background:linear-gradient(0deg,#090e15 9%,#090e15de 39%,transparent 78%),url(dusk.webp) 76% top/auto 77% no-repeat;padding:clamp(210px,52vw,290px) 0 28px}
-.hero h1{font-size:15.4vw;margin:15px 0}.hero p{max-width:none;font-size:17px}.actions{gap:8px;font-size:14px;margin-top:20px}.actions a{padding:13px 6px;flex:1}
+.hero h1{font-size:15.4vw;margin:15px 0}.hero p{max-width:none;font-size:17px}.actions{gap:8px;font-size:14px;margin-top:20px}.actions a{padding:13px 5px;gap:6px;height:100%}
+.actionNotes{font-size:12px;gap:8px;text-wrap:balance}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;font-size:11px}.stats b{font-size:25px}.recipes{grid-template-columns:100%}.wrap section{padding:46px 0}article{padding:24px}.brand svg{height:28px}small{font-size:11px}
 }
+@media(max-width:375px){.actions{font-size:13px}.actions a span{display:none}.stats{gap:12px 8px;letter-spacing:.5px}}
