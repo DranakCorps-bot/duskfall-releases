@@ -12,7 +12,7 @@ The original playtest launcher is **unsigned** and can trigger a Windows publish
 
 Co-op requires a launcher from Build 8 or newer. For online play, everyone should launch the same game build.
 
-**Build 31 resets campaign progress once.** You start with zero credits, an empty Armory, no recruits or run records, and the first two sectors open. Find the Sector Map again to restore boss and drop markers. Your audio, accessibility and telemetry choices stay on this device. Restarts and later updates keep your new progress. Save imports require an export from Build 31 or later.
+**Build 32 keeps your Build 31 campaign.** On the first update from an older campaign, you start with zero credits, an empty Armory, no recruits or run records, and the first two sectors open. Find the Sector Map again to restore boss and drop markers. Your audio, accessibility and telemetry choices stay on this device. Restarts and later updates keep your new progress. Save imports require an export from Build 31 or later.
 
 Select **Exit** below **Settings** on the main menu. If your launcher stays open, press **Alt + F4** or click **×** in the title bar.
 
@@ -39,6 +39,10 @@ Co-op needs an internet connection and uses PeerJS and WebRTC. Each player sees 
 ## Start a run
 
 Choose any of the 20 original survivors for free. Your recruit starts with their weapon. That weapon and its matching tool can appear in your upgrade choices, even if their home sector is still locked.
+
+**Preview a survivor.** Click a portrait or move the highlight with the D-pad. Switch between **Base**, **Ascended** and **Fusion** with **Q / E**, **LB / RB** or the tabs under the preview. Select **Fusion partner** to see the other survivor’s gear. Boss previews appear once you recruit them.
+
+**Review unlocks.** Select a new recruit’s card after a Classic victory to see their gear in action. Check which gear was already available and which recipes you can now make. Both modes let you reopen the previews from **Unlocked** in the run report.
 
 **Ember Reach and Rime Station are open from the start.** Win in Rime Station to open The Crucible, even if you have yet to beat Ember Reach. From there, each victory opens the next sector. Every co-op player needs access to the selected sector.
 
