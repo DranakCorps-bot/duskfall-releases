@@ -2,11 +2,13 @@
 
 **[Download Duskfall-Windows.zip](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest/download/Duskfall-Windows.zip)** · [Watch the launch trailer](https://dranakcorps-bot.github.io/duskfall-releases/#trailer) · [Play guide](https://dranakcorps-bot.github.io/duskfall-releases/guide.html)
 
-Play solo or with up to three friends. Fight 31 bosses across ten sectors and unlock 35 playable characters, including ten sector Titans and five Harbingers.
+Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 35 playable characters, including ten sector Titans and five Harbingers.
+
+**Build 38** adds [weapon previews and tool comparisons](https://dranakcorps-bot.github.io/duskfall-releases/#upgrades) on upgrade cards and [Lifetime stats](https://dranakcorps-bot.github.io/duskfall-releases/guide.html#part9) on the main menu. The [fusion explorer](https://dranakcorps-bot.github.io/duskfall-releases/#fusion) shows all ten recipes and their combat previews.
 
 **First time playing?** Extract the entire ZIP and open **Duskfall.exe** while online. The launcher downloads the latest game automatically. You can play solo offline after the update. You do not need to download Duskfall.game or Duskfall.txt separately.
 
-The original playtest launcher is **unsigned** and can trigger a Windows publisher warning. The [release notes](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest) identify which launcher is included. Keep Windows protections enabled and leave any blocked file quarantined. The launcher needs Windows 10 or 11 x64, Microsoft Edge WebView2 Runtime and .NET Framework 4.8.
+The ZIP includes the original **Build 8 playtest launcher**. It is **unsigned** and can trigger a Windows publisher warning. The [release notes](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest) identify which launcher is included. Keep Windows protections enabled and leave any blocked file quarantined. The launcher needs Windows 10 or 11 x64, Microsoft Edge WebView2 Runtime and .NET Framework 4.8.
 
 **Already installed?** Close the game and reopen **Duskfall.exe** while online. Compare the game build in the window title with the [latest release](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest). Gameplay updates leave the launcher unchanged. If an update fails, you can still play the last installed version.
 
@@ -16,13 +18,22 @@ Co-op requires a launcher from Build 8 or newer. For online play, everyone shoul
 
 Select **Exit** below **Settings** on the main menu. If your launcher stays open, press **Alt + F4** or click **×** in the title bar.
 
+## Lifetime stats
+
+Select **Lifetime stats** on the main menu. **Overview** ranks your top three heroes by runs played and shows the weapon, tool and matching pair you carry most often. Pick a hero under **Heroes** to filter **Creatures** and **Arsenal**. Each item and matching weapon–tool pair counts once per run, even if you upgrade, fuse or continue. In co-op, eliminations belong to the team and gear belongs to your pilot.
+
+Existing campaign totals for runs, kills and sector wins carry over. Deaths and detailed breakdowns start with Build 38. These records work offline and travel with exported saves. Turning off telemetry leaves your local stats intact.
+
 ## Optional telemetry
 
-Telemetry is on by default. Choose Settings → Telemetry to switch it off at any time. This choice stays on this device, separate from save files. Older launchers show Inactive and cannot send check-ins. A gameplay update alone cannot upgrade the launcher.
+The current unsigned Build 8 launcher and browser version cannot report playtime or combat stats. Settings shows **Inactive** and saves your preference. A gameplay update alone cannot upgrade the launcher.
 
-On a compatible Windows launcher, the first check-in waits five minutes. After it succeeds, check-ins run at startup and every five minutes. Each check-in sends a random install ID, build, Windows version and daily seconds spent in visible, active runs to duskfall-telemetry.eqbuddy-telemetry.workers.dev over HTTPS. Menus, pauses and upgrade screens are excluded. Only the combined hours from the past 30 UTC days are public, once at least five installations have reported playing.
+Compatible Windows launchers enable telemetry by default. Use **Settings → Telemetry** to turn it off at any time. This choice stays on the device, separate from save files. The first check-in waits five minutes. After it succeeds, check-ins run at startup and every five minutes over HTTPS to duskfall-telemetry.eqbuddy-telemetry.workers.dev.
 
-Solo play works offline. A daily counter on this device lets the game retry missed totals. No save data, room codes or names are sent. The service retains daily records with a hashed ID and last check-in time for up to 90 days. Cloudflare handles the connection. The game’s database does not store IP addresses.
+- Reports include a random installation ID, build, Windows version and daily active playtime. Menus, pauses and upgrade screens are excluded.
+- Daily counts include runs, deaths, sector victories, eliminations by enemy, heroes played, weapons, tools and matching pairs. Each player reports their own run, outcome and gear. Only the host reports team eliminations.
+- The [community dashboard](https://dranakcorps-bot.github.io/duskfall-releases/#stats) shows combined totals from the last 30 UTC days. Each published category requires at least five reporting installations. Download totals come from GitHub and include repeat downloads, tests and automatic updates.
+- The game sends no accounts, names, room codes, historical save totals or save files. The service retains daily records with a hashed ID and last check-in time for up to 90 days. Cloudflare handles the connection. The game’s database does not store IP addresses.
 
 To remove this install’s records, choose Settings → Telemetry → Delete data while online and confirm. This turns off check-ins. If deletion fails, reconnect and retry. Deleting game storage first loses the ID needed to request deletion.
 
@@ -63,7 +74,9 @@ Defeat the commanders at 10:00, then beat the sector’s Titan and its allies in
 | Abyssal Vault | Lantern Maw | Ysa Venn and Iona Pell | Tidal Collapse |
 | Crown of Ash | Ashen Sovereign | Rook Mar and Astrid Rei | Riftquake |
 
-Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect XP gems to level up. The Field guide lists gear pairs, boss tactics and regional creatures.
+**Compare upgrades.** Hover over a card or highlight it with the keyboard or controller. Weapons show a silent preview of the offered rank. Tools compare their current and next bonuses. The forge previews the fusion. Browsing does not choose the card.
+
+Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect XP gems to level up. The Field guide lists gear pairs, boss tactics and regional creatures. Press **F3** during play to toggle local FPS and the longest frame interval. A guest on the host’s video feed sees **Host video** instead.
 
 **Sector Titans.** Defeat the commanders at 10:00 to awaken a different three-phase Titan in each of the ten sectors. Clear the Titan and its allies to win. Check **Field guide → Bosses** for each Titan’s attack pattern and dodge tips. Classic victories show your rewards and any new recruits before the run report. Endless displays a brief victory banner during play.
 
@@ -85,7 +98,7 @@ Enemies arrive more frequently and get tougher as the first two bounties approac
 
 **Regeneration** restores 1 HP per rank every 10 seconds of active play. The five ranks cost 300, 900, 1,800, 3,200 and 5,500 credits. In co-op, the host heals the shared health bar once per interval. Full health never banks extra healing.
 
-**Earn extra slots.** Levels 5 and 9 ensure at least three and four base weapon slots respectively. Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets the party open one of those slots early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to eight weapons and ten tools. After all four expansions, a rare bounty drops two chests, 250 extra credits and 500–1,500 bonus XP. Rewards carry through later cycles of that run.
+**Earn extra slots.** Levels 5 and 9 ensure at least three and four base weapon slots respectively. Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets the party open one of those slots early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to eight weapons and ten tools. After all four expansions, a rare bounty drops two chests, ten stacks of 25 credits and 500–1,500 bonus XP before bonuses. Rewards carry through later cycles of that run.
 
 **Break cover for salvage.** Destroying rocks, walls, towers or bunkers can free a drone that fights alongside the nearest pilot for 10 seconds. Rescue an engineer to cut the team’s Dash cooldown by 12% for the rest of the run. You can also find 50 credits or 100 XP before bonuses, or trigger a field that slows nearby enemies for 5 seconds. Bosses are immune to the field.
 
@@ -95,7 +108,7 @@ Enemies arrive more frequently and get tougher as the first two bounties approac
 
 **Gravity wells** pull in loose loot, including other gravity wells. They draw only as many repairs as you need, starting with the closest. In co-op, the whole team shares one health bar. At full health, all repairs stay on the map.
 
-When an enemy kills you, a short defeat animation plays. You can skip the taunt to open your run report. Release Dash and press again to confirm after a reward or results screen appears.
+When an enemy kills you, a short defeat animation plays. Choose **Continue** to skip the taunt and see your run report, including your three highest damage sources, bosses defeated and discoveries. Release Dash and press again to confirm after a reward or results screen appears.
 
 On level-up and cache cards, the gold **Fusion with** panel shows the icon and name of a weapon or tool you already carry. **Pick to fuse** means the upgrade meets the last requirement. Each co-op player sees matches for their own gear.
 
