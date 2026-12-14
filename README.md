@@ -22,7 +22,7 @@ Each player chooses **Co-op**, picks a survivor, then selects **Host or join**. 
 
 The host runs the match. The team shares health, XP, loot and the host’s Armory bonuses. Each player moves and drafts upgrades independently. Guests have 15 seconds after the host picks before the game chooses for them. Guest fusions are automatic. A disconnected pilot follows the team.
 
-Co-op needs an internet connection and uses PeerJS and WebRTC. Each player sees their own pilot centered and marked **YOU**. Stay near the host to avoid reaching the party's movement boundary. Guests draw the battlefield locally. If a view falls out of sync, the host streams a separate game view centered on that guest's pilot. Guests can check the graphics mode and round-trip time in the party menu during play. Network filtering can prevent connections. Solo works offline.
+Co-op needs an internet connection and uses PeerJS and WebRTC. Each player sees their own pilot centered and marked **YOU**. You can roam freely in the same sector. The minimap tracks connected teammates from the start. Expand it with **Tab**, **View / Select** or a click to see each pilot’s direction and distance. Guests draw the battlefield locally. If a view falls out of sync, the host streams a separate game view centered on that guest's pilot. Guests can check the graphics mode and round-trip time in the party menu during play. Network filtering can prevent connections. Solo works offline.
 
 ## Start a run
 
@@ -32,7 +32,7 @@ Move with WASD, click or hold the mouse, or use a controller. Gear fires automat
 
 **Sector Titans.** Defeat the commanders at 10:00 to awaken a different three-phase Titan in each of the ten sectors. Clear the Titan and its allies to win. Check **Field guide → Bosses** for each Titan’s attack pattern and dodge tips. Classic victories show your rewards and any new recruits before the run report. Endless displays a brief victory banner during play.
 
-Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one owner shares the minimap from the start. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. Red crowns track living bosses and Swarm Captains. Other markers show repairs, gravity wells, discharges, discoveries, Sector Maps and both kinds of dropped caches. Coins, XP gems, ordinary enemies and loot inside buildings stay hidden.
+Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one Sector Map owner enables drop and boss markers for the entire team. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. Red crowns track living bosses and Swarm Captains. Other markers show repairs, gravity wells, discharges, discoveries, Sector Maps and both kinds of dropped caches. Coins, XP gems, ordinary enemies and loot inside buildings stay hidden.
 
 Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonuses, cyan gives 1–9 XP, violet 10–24, pink 25–49 and gold 50. Gems worth 10 XP or more show the exact amount.
 
