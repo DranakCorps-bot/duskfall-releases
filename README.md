@@ -22,6 +22,8 @@ Each player chooses **Co-op**, picks a survivor, then selects **Host or join**. 
 
 The host runs the match. The team shares health, XP, loot and the host’s Armory bonuses. Each player moves and drafts upgrades independently. Guests have 15 seconds after the host picks before the game chooses for them. Guest fusions are automatic. A disconnected pilot follows the team.
 
+When defenses overlap, a ready Eclipse Blade gets priority on incoming bolts, followed by Ysa’s Dark Feast. A bolt can only be intercepted once. Each Eclipse Blade sweep that deflects one or more bolts heals the team for 3 HP before bonuses, up to the missing health. The green **PARRY** number shows the amount restored.
+
 Co-op needs an internet connection and uses PeerJS and WebRTC. Each player sees their own pilot centered and marked **YOU**. You can roam freely in the same sector. The minimap tracks connected teammates from the start. Expand it with **Tab**, **View / Select** or a click to see each pilot’s direction and distance. Guests draw the battlefield locally. If a view falls out of sync, the host streams a separate game view centered on that guest's pilot. Guests can check the graphics mode and round-trip time in the party menu during play. Network filtering can prevent connections. Solo works offline.
 
 ## Start a run
