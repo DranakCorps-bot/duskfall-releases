@@ -2,16 +2,16 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090e15"><title>Duskfall Survivors play guide | Dranak Corps</title>
-<meta name="description" content="Find controls, co-op setup, recruit challenges, boss tactics, fusion recipes, Armory upgrades and save recovery for Duskfall Survivors.">
-<link rel="stylesheet" href="site.css?v=28">
+<meta name="description" content="Find controls, co-op setup, sector rewards, boss tactics, fusion recipes, Armory upgrades and save transfers for Duskfall Survivors.">
+<link rel="stylesheet" href="site.css?v=29">
 </head><body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
 <a class="brand" href="./index.html" aria-label="Dranak Corps, Duskfall home"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path fill="#ff933e" d="M1 32 19 3l4 7-14 22zm13 0 5-8h8l-5-9 4-7 13 24Z"/></svg>DRANAK CORPS</a>
-<nav aria-label="Main"><a href="index.html#game">Gameplay</a><a href="index.html#fusion">Fusions</a><a href="guide.html">Play guide</a><a class="outline" href="index.html#windows">Windows</a></nav>
+<nav aria-label="Main"><a href="index.html#stats">Stats</a><a href="index.html#game">Gameplay</a><a href="index.html#fusion">Fusions</a><a href="guide.html">Play guide</a><a class="outline" href="index.html#windows">Windows</a></nav>
 </div></header><main class="wrap guide" id="main"><small>DUSKFALL SURVIVORS</small><h1>Play guide</h1><p><a href="index.html#windows">Get the Windows ZIP</a>, extract it and launch <strong>Duskfall.exe</strong> online. Choose <strong>Start run</strong> and click a portrait to select your first survivor. Keep moving while your gear fires. Dash through cover for salvage and collect XP gems to level up.</p><nav aria-label="Guide chapters"><a href="#part0">Online co-op</a><a href="#part1">Controls</a><a href="#part2">Sector Map and XP gems</a><a href="#part3">Bosses and modes</a><a href="#part4">Sectors and recruits</a><a href="#part5">Gear and evolution</a><a href="#part6">Weapon and tool fusions</a><a href="#part7">Auto Select</a><a href="#part8">Armory and saves</a></nav>
 <section id="part0"><h2>Online co-op</h2><p>Choose <strong>Co-op · 2–4</strong> on the title screen. Each player picks a survivor and selects <strong>Host or join</strong>. One player hosts a room and shares the random code with friends. The others enter that code to join. The host chooses the sector and mode and starts the run.</p>
-<p>The team shares health and experience. The host's permanent Armory upgrades apply to the party. Each player chooses upgrades from their own cards and builds a separate loadout. Guests automatically fuse eligible weapons and tools. Larger parties face more bosses at once. Watch your player number above the action and leave room for teammates to dodge.</p>
+<p>The team shares health and experience. The host's permanent Armory upgrades apply to the party. Each player draws from their own unlocked gear and builds a separate loadout. All players must have access to the chosen sector. Guests automatically fuse eligible weapons and tools. Larger parties face more bosses at once. Watch your player number above the action and leave room for teammates to dodge.</p>
 <p>When defenses overlap, a ready Eclipse Blade gets priority on incoming bolts, followed by Ysa’s Dark Feast. A bolt can only be intercepted once. Each Eclipse Blade sweep that deflects one or more bolts heals the team for 3 HP before bonuses, up to the missing health. The green <strong>PARRY</strong> number shows the amount restored.</p>
 <p>Co-op needs an internet connection. PeerJS Cloud handles signaling. WebRTC uses STUN to find a connection and can use a TURN relay. Everyone should start the same build. The host resolves each player's controls, combat and rewards. Each player sees their own pilot centered and marked <strong>YOU</strong>, even when the party overlaps. You can roam freely in the same sector. The minimap tracks connected teammates from the start. Expand it with <strong>Tab</strong>, <strong>View / Select</strong> or a click to see each pilot’s direction and distance.</p>
 <p>Guests draw the battlefield locally with their own effects settings. If a guest falls out of sync, the host streams a separate game view centered on that guest's pilot. The game does not capture the desktop, microphone or camera. Share the room code only with people you want to join.</p>
@@ -49,31 +49,25 @@
 <p>In <strong>Classic</strong>, each victory banks your rewards. Choose <strong>Continue</strong> to keep your loadout, refill health and refresh rerolls. In co-op the host decides whether to continue or end the party and open the report. A guest can leave with banked rewards. <strong>Endless</strong> starts the next cycle with remaining health and no break. After 10:00, both modes increase enemy durability and mark stationary pilots for increasingly dangerous strikes. Move clear of the warning circles.</p>
 <p><strong>Harbingers.</strong> Survive to <strong>30:00</strong> on the total Classic clock to face one of five random Harbingers. It replaces any unfinished boss encounter. Defeat it to end the run and recruit it. Each comes with a unique Ascended weapon that cannot fuse. Other slots work normally. Harbingers never interrupt Endless.</p></section>
 <section id="part4"><h2>Sectors and recruits</h2><p>Unlock 35 playable characters across the campaign, including 20 original survivors, ten secret Titans and five Harbingers.</p>
-<p>Recruit any one of the 20 original survivors for free on a fresh profile. Earn the remaining 19 through play. Begin on Ember Reach. Clear each sector in Classic or finish its first Endless cycle to open the next. Everyone joining a co-op room needs access to the selected sector. Each survivor has a unique starting weapon and ability. Inspect locked portraits in setup or use <strong>Pause → Survivors</strong> to see live challenge progress. A sector clear recruits its listed survivor if you have yet to recruit them.</p>
-<div class="table" role="region" aria-label="Sector bosses and victory rewards" tabindex="0"><table><tr><th scope="col"> Sector </th><th scope="col"> Credits </th><th scope="col"> Guardian </th><th scope="col"> Sector Titan </th><th scope="col"> Main danger </th><th scope="col"> Recruit </th></tr>
-<tr><td> Ember Reach </td><td> Standard </td><td> Cindermaw </td><td> Eclipse Titan </td><td> Strafing runs </td><td> Kael Vorr </td></tr>
-<tr><td> Rime Station </td><td> +15% </td><td> The Seraph </td><td> Rimebreaker </td><td> Frost traps </td><td> Sira Nox </td></tr>
-<tr><td> The Crucible </td><td> +30% </td><td> Meridian </td><td> Kilnheart </td><td> Magma eruptions </td><td> Brakk </td></tr>
-<tr><td> Verdant Rift </td><td> +20% </td><td> Verdigris </td><td> Thornmother </td><td> Thornbloom pods and spreading thorns </td><td> Moss </td></tr>
-<tr><td> Neon Narrows </td><td> +25% </td><td> Volt Jackal </td><td> Arc Skimmer </td><td> Voltfox crossfire and charged traffic lanes </td><td> Eri Vale </td></tr>
-<tr><td> The Ossuary </td><td> +30% </td><td> Bone Regent </td><td> Grave Cantor </td><td> Ossidon shockwaves and bone rings </td><td> Khar </td></tr>
-<tr><td> Tempest Shelf </td><td> +35% </td><td> Storm Roc </td><td> Thundercoil </td><td> Skyfin bolts and lightning chains </td><td> Jax Rinn </td></tr>
-<tr><td> Glass Dunes </td><td> +40% </td><td> Prism Queen </td><td> Sunscarab </td><td> Shardling fans and crystal rays </td><td> Kiri Tal </td></tr>
-<tr><td> Abyssal Vault </td><td> +45% </td><td> Deep Oracle </td><td> Lantern Maw </td><td> Nullseer attacks and collapsing rings </td><td> Ysa Venn </td></tr>
-<tr><td> Crown of Ash </td><td> +50% </td><td> Ash Colossus </td><td> Ashen Sovereign </td><td> Cinderwyrm fire and spreading lava </td><td> Rook Mar </td></tr></table></div>
+<p>Pick any of the 20 original survivors for free. You start with that survivor’s weapon. Their weapon and matching tool enter your upgrade pool immediately. The other survivor in their pair still needs a Titan victory.</p>
+<p><strong>Ember Reach and Rime Station are open from the start.</strong> You can draw their four weapons and four matching tools right away, so both Dawn Requiem and Thunderwinter are possible on your first run. Their survivors still require a clear unless you picked one for free.</p>
+<ul><li><strong>Dawn Requiem</strong> combines Arc Blade + Phase Lens with Dusk Reaper + Night Sigil.</li>
+<li><strong>Thunderwinter</strong> combines Frost Spire + Cryo Cell with Rift Storm + Prism Core.</li></ul>
+<p>As the run progresses, enemies arrive in larger numbers and take more hits to bring down. Save a dash for breaking through the front line.</p>
+<p>At 10:00, defeat the commanders, the sector Titan and its reinforcements in Classic or Endless. Both survivors join your roster and both sets of gear enter your upgrade pool. Clear Rime Station to open The Crucible, then clear each sector to open the next. You can return for Ember Reach at any time.</p>
+<div class="table" role="region" aria-label="Sector bosses and victory rewards" tabindex="0"><table><tr><th scope="col"> Sector </th><th scope="col"> Credits </th><th scope="col"> Guardian </th><th scope="col"> Sector Titan </th><th scope="col"> Main danger </th><th scope="col"> Survivors </th><th scope="col"> Fusion </th></tr>
+<tr><td> Ember Reach </td><td> Standard </td><td> Cindermaw </td><td> Eclipse Titan </td><td> Strafing runs </td><td>Kael Vorr + Khar</td><td>Dawn Requiem</td></tr>
+<tr><td> Rime Station </td><td> +15% </td><td> The Seraph </td><td> Rimebreaker </td><td> Frost traps </td><td>Sira Nox + Veyra</td><td>Thunderwinter</td></tr>
+<tr><td> The Crucible </td><td> +30% </td><td> Meridian </td><td> Kilnheart </td><td> Magma eruptions </td><td>Brakk + Oren Hex</td><td>Caldera Rain</td></tr>
+<tr><td> Verdant Rift </td><td> +20% </td><td> Verdigris </td><td> Thornmother </td><td> Thornbloom pods and spreading thorns </td><td>Moss + Zeph</td><td>Briar Swarm</td></tr>
+<tr><td> Neon Narrows </td><td> +25% </td><td> Volt Jackal </td><td> Arc Skimmer </td><td> Voltfox crossfire and charged traffic lanes </td><td>Eri Vale + Jax Rinn</td><td>Mirror Cannon</td></tr>
+<tr><td> The Ossuary </td><td> +30% </td><td> Bone Regent </td><td> Grave Cantor </td><td> Ossidon shockwaves and bone rings </td><td>Minn + Luma</td><td>Spirit Choir</td></tr>
+<tr><td> Tempest Shelf </td><td> +35% </td><td> Storm Roc </td><td> Thundercoil </td><td> Skyfin bolts and lightning chains </td><td>Aar Solis + Kiri Tal</td><td>Helix Halo</td></tr>
+<tr><td> Glass Dunes </td><td> +40% </td><td> Prism Queen </td><td> Sunscarab </td><td> Shardling fans and crystal rays </td><td>Nyra Sol + Lux</td><td>Spectrum Crown</td></tr>
+<tr><td> Abyssal Vault </td><td> +45% </td><td> Deep Oracle </td><td> Lantern Maw </td><td> Nullseer attacks and collapsing rings </td><td>Ysa Venn + Iona Pell</td><td>Tidal Collapse</td></tr>
+<tr><td> Crown of Ash </td><td> +50% </td><td> Ash Colossus </td><td> Ashen Sovereign </td><td> Cinderwyrm fire and spreading lava </td><td>Rook Mar + Astrid Rei</td><td>Riftquake</td></tr></table></div>
 <p>Watch for a diamond and colored ring on uncommon enemies. Their warning marks show where an attack will land. Defeat marked attackers for extra XP and credits. <strong>Field guide → Creatures</strong> and <strong>Field guide → Bosses</strong> cover all 13 special enemy types and 31 bosses.</p>
-<p>Complete each of the following challenges within a single run. Recruits save immediately and are playable on the next run, even after a loss.</p>
-<div class="table" role="region" aria-label="Recruitment challenges" tabindex="0"><table><tr><th scope="col"> Recruit </th><th scope="col"> Challenge </th></tr>
-<tr><td> Nyra Sol </td><td> Defeat 2 Swarm Captains in Ember Reach. </td></tr>
-<tr><td> Veyra </td><td> Reach level 18 in Rime Station. </td></tr>
-<tr><td> Aar Solis </td><td> Evolve Solar Array in The Crucible. </td></tr>
-<tr><td> Iona Pell </td><td> Collect all 3 discoveries in Verdant Rift. </td></tr>
-<tr><td> Minn </td><td> Open 2 building caches in Neon Narrows. </td></tr>
-<tr><td> Oren Hex </td><td> Defeat a rare bounty in The Ossuary. </td></tr>
-<tr><td> Zeph </td><td> Evolve Shard Fan in Tempest Shelf. </td></tr>
-<tr><td> Lux </td><td> Forge a weapon fusion in Glass Dunes. </td></tr>
-<tr><td> Astrid Rei </td><td> Defeat Dreadnought and Vesper in Abyssal Vault on Endless. </td></tr>
-<tr><td> Luma </td><td> Clear Crown of Ash with an empowered fusion. </td></tr></table></div>
+<p>The sector picker shows each survivor’s weapon, tool and fusion. The Field guide lets you preview locked pairs and track the ones you own. Use <a href="#part6">the fusion list</a> to plan your next build.</p>
 <p><strong>Secret Titans.</strong> Recruit all 20 original survivors, defeat a sector’s Titan in Classic, then continue. Follow the <strong>?</strong> on screen to a distant recruit. The signal stays off the minimap. There is one playable Titan in each sector. When an eligible pilot finds it, everyone in the party who qualifies earns it. Titan powers take the first weapon and tool slots, carry a drawback and include automatic attacks. Use <strong>E</strong>, <strong>X / Square</strong> or the ability button above Dash to unleash the special when ready.</p>
 <p>For example, clear Verdant Rift to recruit Moss. Once you have all 20 original survivors, continue after a Classic victory in Verdant Rift and follow the question mark to recruit Thornmother.</p></section>
 <section id="part5"><h2>Gear and evolution</h2><p>Choose <strong>Track gear</strong> during run setup or open <strong>Field guide → Gear</strong> to browse all 20 pairs. Select Core, Vanguard, Relics or Astral, inspect a pair and choose <strong>Track pair</strong>. If a weapon slot is open, the weapon appears in the next level-up offer. Once you own it, the next cache offers the matching tool if a tool slot is open. Tracking one pair replaces the previous selection. You can change it mid-run from Pause. Rerolling can replace the tracked card.</p>
@@ -137,6 +131,6 @@
 <tr><td> Tactical array </td><td> +1 upgrade choice </td></tr>
 <tr><td> Second wind </td><td> +1 starting reroll </td></tr>
 <tr><td> Resonance </td><td> +8% chance of a missing gear partner </td></tr></table></div>
-<p>Build 27 introduced a one-time fresh campaign. Later builds keep that progress. To review an earlier profile, open <strong>Settings → Old save</strong> from the title screen.</p>
+<p><strong>Build 31 starts a fresh campaign once.</strong> Credits, Armory ranks, recruits, sector clears, records, the Sector Map and tracked gear reset. Your audio, accessibility and telemetry preferences stay on your device. Future updates keep this campaign. Import accepts saves from this campaign only.</p>
 <p>Desktop saves stay under <code>%LOCALAPPDATA%\Duskfall Survivors\profile</code>. Each browser has separate storage. Use <strong>Settings → Export save</strong> on the original device and <strong>Settings → Import save</strong> on the destination. Import replaces the current profile, so export a backup first. Saves contain banked progress and preferences. An active run ends when you close the game.</p></section>
 </main><footer class="wrap"><span>© Dranak Corps</span><a href="https://github.com/DranakCorps-bot/duskfall-releases">Release repository ↗</a><a href="#top">Back to top ↑</a></footer></body></html>
