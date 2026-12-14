@@ -19,12 +19,13 @@
 <meta property="og:video:height" content="1080">
 <meta property="video:duration" content="48">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="site.css?v=28">
+<link rel="stylesheet" href="site.css?v=29">
+<script defer src="activity.js?v=1"></script>
 </head><body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
 <a class="brand" href="./index.html" aria-label="Dranak Corps, Duskfall home"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path fill="#ff933e" d="M1 32 19 3l4 7-14 22zm13 0 5-8h8l-5-9 4-7 13 24Z"/></svg>DRANAK CORPS</a>
-<nav aria-label="Main"><a href="#game">Gameplay</a><a href="#fusion">Fusions</a><a href="guide.html">Play guide</a><a class="outline" href="#windows">Windows</a></nav>
+<nav aria-label="Main"><a href="#stats">Stats</a><a href="#game">Gameplay</a><a href="#fusion">Fusions</a><a href="guide.html">Play guide</a><a class="outline" href="#windows">Windows</a></nav>
 </div></header>
 <main id="main">
 <section class="hero"><div class="wrap">
@@ -39,6 +40,24 @@
 </div></section>
 <div class="wrap">
 <div class="stats"><span><b>35</b> Playable characters</span><span><b>10</b> Sectors</span><span><b>31</b> Bosses</span><span><b>2–4</b> Online co-op</span></div>
+<section id="stats" aria-labelledby="community-title">
+<div class="communityHead">
+<h2 id="community-title">Community stats</h2>
+<span id="download-date">Snapshot Dec 14, 2026</span>
+</div>
+<dl class="activityTotals" aria-live="polite" aria-atomic="true">
+<div><dt>Windows ZIP downloads</dt><dd><span id="zip-count">37</span></dd></div>
+<div><dt>Game package downloads</dt><dd><span id="package-count">72</span></dd></div>
+<div><dt>Hours played <span>(past 30 days)</span></dt><dd><span id="play-hours">Unavailable</span></dd></div>
+</dl>
+<p>Game package downloads include automatic updates. Both <a href="https://github.com/DranakCorps-bot/duskfall-releases/releases">GitHub file counts</a> include repeats, tests and automation. They don’t measure player counts.</p>
+<p><span id="hours-note">The current Windows download and browser version can’t report playtime.</span></p>
+<details><summary>How playtime reporting works</summary>
+<p>Compatible Windows launchers enable telemetry by default. The first check-in waits five minutes. After that, the game checks in at startup and every five minutes. It sends a random install ID, build, Windows version and daily seconds spent in visible solo and co-op runs. Pauses and menus are excluded. No names or save data are sent.</p>
+<p>The service stores the ID as a hash and keeps records for up to 90 days. We show rounded hours once at least five installations have reported playtime in the past 30 UTC days.</p>
+<p>Turn reporting off in <strong>Settings → Telemetry</strong>. To remove this installation’s records, go online and choose <strong>Settings → Telemetry → Delete data</strong>.</p>
+</details>
+</section>
 <section class="split" id="game">
 <div><video id="trailer" tabindex="0" controls playsinline preload="none" poster="flare.webp?v=28" width="1920" height="1080" aria-label="Duskfall Survivors launch trailer" aria-describedby="caption" src="trailer.mp4?v=28">
 <track kind="captions" srclang="en" label="English" src="launch.en.vtt?v=28">
