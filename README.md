@@ -12,7 +12,7 @@ The original playtest launcher is **unsigned** and can trigger a Windows publish
 
 Co-op requires a launcher from Build 8 or newer. For online play, everyone should launch the same game build.
 
-**Build 32 keeps your Build 31 campaign.** On the first update from an older campaign, you start with zero credits, an empty Armory, no recruits or run records, and the first two sectors open. Find the Sector Map again to restore boss and drop markers. Your audio, accessibility and telemetry choices stay on this device. Restarts and later updates keep your new progress. Save imports require an export from Build 31 or later.
+**Updates preserve progress from Build 31 onward.** If you last played Build 30 or earlier, you start with zero credits, an empty Armory, no recruits or run records, and the first two sectors open. Find the Sector Map again to restore boss and drop markers. Your audio, accessibility and telemetry choices stay on this device. Restarts and later updates keep your new progress. Save imports require an export from Build 31 or later.
 
 Select **Exit** below **Settings** on the main menu. If your launcher stays open, press **Alt + F4** or click **×** in the title bar.
 
@@ -89,7 +89,7 @@ Enemies arrive more frequently and get tougher as the first two bounties approac
 
 **Discoveries.** Collect violet stars for up to three slot-free rewards per run. Quantum Stabilizer grants everyone a reroll, Salvage Beacon boosts credits by 15%, and Emergency Reactor restores 30% health once on a lethal hit. These benefits reset on a new run. Coin stacks show their base value above one credit. Common enemies can drop 1–3, tanks 3–5 and elites 10–20.
 
-**Resonance** in the Armory adds an 8% chance per rank (40% at rank five) to offer a missing evolution or fusion partner. The game still respects open slots, tracked offers and evolution requirements. Look for **Evolution pair** and **Fusion match** on upgrade cards.
+**Resonance** adds a bonus roll after level-up, gear cache, elite chest and reroll choices are drawn. Each rank adds 10 percentage points, up to 50%. On a successful roll, an unrelated card can become a missing weapon or tool for a fusion or evolution. If one type of match is already offered, Resonance favors the other. Existing matches, tracked offers and ready evolutions stay in place. Normal unlock and slot limits still apply. Look for **Evolution pair** and **Fusion match** on upgrade cards.
 
 **Gravity wells** collect every loose pickup, including other gravity wells and repairs at full health. Unused repairs disappear on arrival. Release Dash and press again to confirm after a reward or results screen appears.
 
