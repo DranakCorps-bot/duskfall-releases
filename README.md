@@ -24,7 +24,7 @@ Co-op requires a launcher from Build 8 or newer. For online play, everyone shoul
 
 **Updates preserve progress from Build 31 onward.** If you last played Build 30 or earlier, you start with zero credits, an empty Armory, no recruits or run records, and the first two sectors open. Find the Sector Map again to restore boss and drop markers. Your audio, accessibility and telemetry choices stay on this device. Restarts and later updates keep your new progress. Save imports require an export from Build 31 or later.
 
-Select **Exit** below **Settings** on the main menu. If your launcher stays open, press **Alt + F4** or click **×** in the title bar.
+Select **Exit** below **Settings** on the main menu. The Build 8 launcher leaves fullscreen and shows a prompt. Press **Alt + F4** or click **×** in the title bar to close the game.
 
 ## Lifetime stats
 
@@ -57,7 +57,7 @@ Co-op needs an internet connection and uses PeerJS and WebRTC. Each player sees 
 
 ## Start a run
 
-Choose any of the 20 original survivors for free. Your recruit starts with their weapon. That weapon and its matching tool can appear in your upgrade choices, even if their home sector is still locked.
+Browse all 30 survivors and 15 playable bosses from your first visit. Choose one of the 20 original survivors for free. Select any locked portrait to see its unlock requirements. Your recruit starts with their weapon. That weapon and its matching tool can appear in your upgrade choices, even if their home sector is still locked.
 
 **Preview a survivor.** Click a portrait or move the highlight with the D-pad. Switch between **Base**, **Ascended** and **Fusion** with **Q / E**, **LB / RB** or the tabs under the preview. Select **Fusion partner** to see the other survivor’s gear. Boss previews appear once you recruit them.
 
