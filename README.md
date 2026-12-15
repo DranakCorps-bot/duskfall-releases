@@ -16,15 +16,17 @@ Build 38 added [weapon previews and tool comparisons](https://dranakcorps-bot.gi
 
 **First time playing?** Extract the entire ZIP and open **Duskfall.exe** while online. The launcher downloads the latest game automatically. You can play solo offline after the update. You do not need to download Duskfall.game or Duskfall.txt separately.
 
-The ZIP includes the original **Build 8 playtest launcher**. It is **unsigned** and can trigger a Windows publisher warning. The [release notes](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest) identify which launcher is included. Keep Windows protections enabled and leave any blocked file quarantined. The launcher needs Windows 10 or 11 x64, Microsoft Edge WebView2 Runtime and .NET Framework 4.8.
+The ZIP includes the **Build 18 playtest launcher** with one-click Exit. It is **unsigned** and can trigger a Windows publisher warning. The [release notes](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest) identify which launcher is included. Keep Windows protections enabled and leave any blocked file quarantined. The launcher needs Windows 10 or 11 x64, Microsoft Edge WebView2 Runtime and .NET Framework 4.8.
 
-**Already installed?** Close the game and reopen **Duskfall.exe** while online. Compare the game build in the window title with the [latest release](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest). Gameplay updates leave the launcher unchanged. If an update fails, you can still play the last installed version.
+**Still seeing an Alt + F4 prompt when you choose Exit?** Close the old launcher with **Alt + F4**. Download the latest ZIP once, extract it to a new folder and open the new **Duskfall.exe** online. Update your shortcuts to point to that copy. It uses your existing save.
+
+**Routine updates** — Close the game and reopen **Duskfall.exe** while online. Compare the game build in the window title with the [latest release](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest). Gameplay updates leave the launcher unchanged. If an update fails, you can still play the last installed version.
 
 Co-op requires a launcher from Build 8 or newer. For online play, everyone should launch the same game build.
 
 **Updates preserve progress from Build 31 onward.** If you last played Build 30 or earlier, you start with zero credits, an empty Armory, no recruits or run records, and the first two sectors open. Find the Sector Map again to restore boss and drop markers. Your audio, accessibility and telemetry choices stay on this device. Restarts and later updates keep your new progress. Save imports require an export from Build 31 or later.
 
-Select **Exit** below **Settings** on the main menu. The Build 8 launcher leaves fullscreen and shows a prompt. Press **Alt + F4** or click **×** in the title bar to close the game.
+Select **Exit** below **Settings** on the main menu to close the game.
 
 ## Lifetime stats
 
@@ -34,7 +36,7 @@ Existing campaign totals for runs, kills and sector wins carry over. Deaths and 
 
 ## Optional telemetry
 
-The current unsigned Build 8 launcher and browser version cannot report playtime or combat stats. Settings shows **Inactive** and saves your preference. A gameplay update alone cannot upgrade the launcher.
+The unsigned Build 8 and Build 18 launchers and the browser version cannot report playtime or combat stats. Settings shows **Inactive** and saves your preference. A gameplay update alone cannot upgrade the launcher.
 
 Compatible Windows launchers enable telemetry by default. Use **Settings → Telemetry** to turn it off at any time. This choice stays on the device, separate from save files. The first check-in waits five minutes. After it succeeds, check-ins run at startup and every five minutes over HTTPS to duskfall-telemetry.eqbuddy-telemetry.workers.dev.
 
@@ -57,7 +59,7 @@ Co-op needs an internet connection and uses PeerJS and WebRTC. Each player sees 
 
 ## Start a run
 
-Browse all 30 survivors and 15 playable bosses from your first visit. Choose one of the 20 original survivors for free. Select any locked portrait to see its unlock requirements. Your recruit starts with their weapon. That weapon and its matching tool can appear in your upgrade choices, even if their home sector is still locked.
+Choose your first survivor for free from the 20 originals. Once you confirm your recruit, the roster shows all 30 survivors and 15 playable boss slots. Select a locked portrait to see its unlock requirements. Your recruit starts with their weapon. That weapon and its matching tool can appear in your upgrade choices, even if their home sector is still locked.
 
 **Preview a survivor.** Click a portrait or move the highlight with the D-pad. Switch between **Base**, **Ascended** and **Fusion** with **Q / E**, **LB / RB** or the tabs under the preview. Select **Fusion partner** to see the other survivor’s gear. Boss previews appear once you recruit them.
 
