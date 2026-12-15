@@ -4,7 +4,9 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 35 playable characters, including ten sector Titans and five Harbingers.
 
-**Build 40** clears old graphics and combat sounds between runs. If a fight starts stuttering, open **Pause → Settings → Refresh graphics** to rebuild the picture while keeping your run. Press **F3** during play to check the [local frame timings](https://dranakcorps-bot.github.io/duskfall-releases/guide.html#part1). Everyone in a co-op party should restart online to get the same update.
+**Build 41** fixes a slowdown that could persist through several runs after watching combat previews. You can keep watching the previews and play with full effects. Everyone in a co-op party should restart online to get the same update.
+
+Build 40 added **Pause → Settings → Refresh graphics** to rebuild the picture while keeping your run. Press **F3** during play to check the [local frame timings](https://dranakcorps-bot.github.io/duskfall-releases/guide.html#part1).
 
 Build 39 added XP and credit piles and reduced drawing work in crowded fights.
 
