@@ -2,15 +2,17 @@
 
 **[Download Duskfall-Windows.zip](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest/download/Duskfall-Windows.zip)** · [Watch the launch trailer](https://dranakcorps-bot.github.io/duskfall-releases/#trailer) · [Play guide](https://dranakcorps-bot.github.io/duskfall-releases/guide.html)
 
-Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 35 playable characters, including ten sector Titans and five Harbingers.
+Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 41** fixes a slowdown that could persist through several runs after watching combat previews. You can keep watching the previews and play with full effects. Everyone in a co-op party should restart online to get the same update.
+**Classic Cycle 2** adds ten recruits, ten weapon and tool pairs and five fusions. Choose a survivor, then pick a world on the star chart. Watch attacks in **Field guide → Bosses** and **Creatures**, and spend credits on five more ranks in ten Armory upgrades. All co-op players need the same update.
+
+Build 41 fixed a slowdown that could persist through several runs after watching combat previews. You can keep watching the previews and play with full effects. Everyone in a co-op party should restart online to get the same update.
 
 Build 40 added **Pause → Settings → Refresh graphics** to rebuild the picture while keeping your run. Press **F3** during play to check the [local frame timings](https://dranakcorps-bot.github.io/duskfall-releases/guide.html#part1).
 
 Build 39 added XP and credit piles and reduced drawing work in crowded fights.
 
-Build 38 added [weapon previews and tool comparisons](https://dranakcorps-bot.github.io/duskfall-releases/#upgrades) on upgrade cards and [Lifetime stats](https://dranakcorps-bot.github.io/duskfall-releases/guide.html#part9) on the main menu. The [fusion explorer](https://dranakcorps-bot.github.io/duskfall-releases/#fusion) shows all ten recipes and their combat previews.
+Build 38 added [weapon previews and tool comparisons](https://dranakcorps-bot.github.io/duskfall-releases/#upgrades) on upgrade cards and [Lifetime stats](https://dranakcorps-bot.github.io/duskfall-releases/guide.html#part9) on the main menu. The [fusion explorer](https://dranakcorps-bot.github.io/duskfall-releases/#fusion) shows the original ten recipes and their combat previews.
 
 **First time playing?** Extract the entire ZIP and open **Duskfall.exe** while online. The launcher downloads the latest game automatically. You can play solo offline after the update. You do not need to download Duskfall.game or Duskfall.txt separately.
 
@@ -45,7 +47,7 @@ To remove this install’s records, choose Settings → Telemetry → Delete dat
 
 ## Play together
 
-Each player chooses **Co-op**, picks a survivor, then selects **Host or join**. One player chooses the map and mode and clicks **Host a party**. Share the code privately with up to three friends. Guests enter the code and click **Join**. When the right players appear, the host selects **Launch team**.
+Each player chooses **Co-op**, picks a survivor and opens **Choose sector**. The host’s sector and mode apply to everyone. Select **Host or join** and have one player click **Host a party**. Share the code privately with up to three friends. Guests enter the code and click **Join**. When the right players appear, the host selects **Launch team**.
 
 The host runs the match. The team shares health, XP, loot and the host’s Armory bonuses. Each player moves and drafts upgrades independently. Guests have 15 seconds after the host picks before the game chooses for them. Guest fusions are automatic. A disconnected pilot follows the team.
 
@@ -65,7 +67,7 @@ Choose any of the 20 original survivors for free. Your recruit starts with their
 
 **Four pairs are available in every sector from your first run.** For Dawn Requiem, look for **Arc Blade + Phase Lens** and **Dusk Reaper + Night Sigil**. For Thunderwinter, look for **Frost Spire + Cryo Cell** and **Rift Storm + Prism Core**.
 
-Defeat the commanders at 10:00, then beat the sector’s Titan and its allies in Classic or Endless. You recruit both listed survivors and unlock any of their weapons and tools you still need. Open **Change sector** to see the pair and its fusion before you start.
+Defeat the commanders at 10:00, then beat the sector’s Titan and its allies in Classic or Endless. You recruit both listed survivors and unlock any of their weapons and tools you still need. Use **Choose sector** to see the rewards and fusions before you launch.
 
 | Sector | Titan | Recruits | Fusion |
 |---|---|---|---|
@@ -80,9 +82,30 @@ Defeat the commanders at 10:00, then beat the sector’s Titan and its allies in
 | Abyssal Vault | Lantern Maw | Ysa Venn and Iona Pell | Tidal Collapse |
 | Crown of Ash | Ashen Sovereign | Rook Mar and Astrid Rei | Riftquake |
 
+### Classic Cycle 2
+
+After the first victory, choose **Continue**. Defeat the second Titan and its allies to earn that sector’s third recruit. The second encounter begins ten minutes after the first clear, so it can start a little after 20:00. Endless victories still earn both original recruits. Only Classic awards the third.
+
+Open the **Cycle 2** roster tab to preview each recruit and their fusion partner. Recruit both survivors in a pair to unlock their full recipe. Each survivor brings a weapon and unlocks a matching tool for upgrades.
+
+| Sector | Recruit | Talent | Weapon and tool | Weapon fusion |
+|---|---|---|---|---|
+| Ember Reach | Bastion-9 | Blocks a hit and shields for one second | Sunwall + Ceramite Guard | Polar Bastion |
+| Rime Station | Iskra Wynn | Freezes nearby foes | Rime Drill + Ice Bearing | Polar Bastion |
+| The Crucible | Tor Vahl | Gains damage after taking a hit | Slag Pour + Ash Bellows | Wildfire |
+| Verdant Rift | Nettle | Returns damage as thorns | Thorn Lash + Barb Mantle | Wildfire |
+| Neon Narrows | Vix Ren | Gains protection and damage on dash | Tripwire + Flash Diode | Blood Circuit |
+| The Ossuary | Mourne | Steals health from enemies | Marrow Tap + Blood Vial | Blood Circuit |
+| Tempest Shelf | Dynamo-3 | Builds a shield by landing hits | Storm Kite + Wind Dynamo | Sand Cyclone |
+| Glass Dunes | Sahra Veil | Draws in crystals and credits on dash | Dune Scarabs + Amber Shell | Sand Cyclone |
+| Abyssal Vault | Nym Orr | Blocks and heals at low health | Abyss Lantern + Dusk Pearl | Nightfall Throne |
+| Crown of Ash | Pyre-01 | Blasts enemies at both ends of a dash | Crown Press + Ember Crown | Nightfall Throne |
+
+**Choose sector** opens the star chart after survivor selection. Each world tracks Cycle 1, Classic Cycle 2 and the Harbinger independently. Previous saves retain their sector wins and unlocks. Older versions didn't record which sectors had a second Classic victory or a Harbinger defeat, so those two marks start empty.
+
 **Compare upgrades.** Hover over a card or highlight it with the keyboard or controller. Weapons show a silent preview of the offered rank. Tools compare their current and next bonuses. The forge previews the fusion. Browsing does not choose the card.
 
-Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect XP gems to level up. The Field guide lists gear pairs, boss tactics and regional creatures. Press **F3** during play to check FPS, frame gaps, enemy and drop counts, and peak drawing time. Guests can also see network round-trip time. A guest on the host’s video feed sees **Host video** instead.
+Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect XP gems to level up. Select an enemy in **Field guide → Bosses** or **Creatures** to watch its movement and attacks. Pause, replay or choose a boss phase to study its timing. Press **F3** during play to check FPS, frame gaps, enemy and drop counts, and peak drawing time. Guests can also see network round-trip time. A guest on the host’s video feed sees **Host video** instead.
 
 **Sector Titans.** Defeat the commanders at 10:00 to awaken a different three-phase Titan in each of the ten sectors. Clear the Titan and its allies to win. Check **Field guide → Bosses** for each Titan’s attack pattern and dodge tips. Classic victories show your rewards and any new recruits before the run report. Endless displays a brief victory banner during play.
 
@@ -98,11 +121,11 @@ Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonu
 
 Enemies arrive more frequently and get tougher as the first two bounties approach. Leave space to dodge and keep upgrading after your first fusion.
 
-**Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to eight. Weapon Racks and Tool Bays each have four ranks costing 600, 1,400, 2,800 and 4,800 credits. Starting capacity rises from two weapons and four tools to six weapons and eight tools. The host's ranks apply to the party.
+**Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to thirteen. Weapon Racks and Tool Bays each have four ranks costing 600, 1,400, 2,800 and 4,800 credits. Starting capacity rises from two weapons and four tools to six weapons and eight tools. The host's ranks apply to the party.
 
 **Swarms** arrive at 1:50, 5:20 and 8:50 each cycle. Four waves surround the party over 15 seconds. Find the gap and watch for the gold-marked Swarm Captain. It can charge twice in quick succession. Defeat it for a chest.
 
-**Regeneration** restores 1 HP per rank every 10 seconds of active play. The five ranks cost 300, 900, 1,800, 3,200 and 5,500 credits. In co-op, the host heals the shared health bar once per interval. Full health never banks extra healing.
+**Regeneration** restores 1 HP per rank every 10 seconds of active play. Regeneration and the other nine standard upgrades now have ten ranks. Ranks 1–5 still cost 300, 900, 1,800, 3,200 and 5,500 credits. Ranks 6–10 cost 8,200, 12,000, 17,500, 25,000 and 36,000 credits. In co-op, the host heals the shared health bar once per interval. Full health never banks extra healing.
 
 **Earn extra slots.** Levels 5 and 9 ensure at least three and four base weapon slots respectively. Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets the party open one of those slots early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to eight weapons and ten tools. After all four expansions, a rare bounty drops two chests, ten stacks of 25 credits and 500–1,500 bonus XP before bonuses. Rewards carry through later cycles of that run.
 
@@ -110,7 +133,7 @@ Enemies arrive more frequently and get tougher as the first two bounties approac
 
 **Discoveries.** Collect violet stars for up to three slot-free rewards per run. Quantum Stabilizer grants everyone a reroll, Salvage Beacon boosts credits by 15%, and Emergency Reactor restores 30% health once on a lethal hit. These benefits reset on a new run. Coin stacks show their base value above one credit. Common enemies can drop 1–3, tanks 3–5 and elites 10–20.
 
-**Resonance** adds a bonus roll after level-up, gear cache, elite chest and reroll choices are drawn. Each rank adds 10 percentage points, up to 50%. On a successful roll, an unrelated card can become a missing weapon or tool for a fusion or evolution. If one type of match is already offered, Resonance favors the other. Existing matches, tracked offers and ready evolutions stay in place. Normal unlock and slot limits still apply. Look for **Evolution pair** and **Fusion match** on upgrade cards.
+**Resonance** adds a bonus roll after level-up, gear cache, elite chest and reroll choices are drawn. Each rank adds 10 percentage points, up to a guaranteed bonus roll at rank 10. On a successful roll, an unrelated card can become a missing weapon or tool for a fusion or evolution. If one type of match is already offered, Resonance favors the other. Existing matches, tracked offers and ready evolutions stay in place. Normal unlock and slot limits still apply. Look for **Evolution pair** and **Fusion match** on upgrade cards.
 
 **Gravity wells** pull in loose loot, including other gravity wells. They draw only as many repairs as you need, starting with the closest. In co-op, the whole team shares one health bar. At full health, all repairs stay on the map.
 
