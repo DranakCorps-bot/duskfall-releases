@@ -4,7 +4,9 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 35 playable characters, including ten sector Titans and five Harbingers.
 
-**Build 38** adds [weapon previews and tool comparisons](https://dranakcorps-bot.github.io/duskfall-releases/#upgrades) on upgrade cards and [Lifetime stats](https://dranakcorps-bot.github.io/duskfall-releases/guide.html#part9) on the main menu. The [fusion explorer](https://dranakcorps-bot.github.io/duskfall-releases/#fusion) shows all ten recipes and their combat previews.
+**Build 39** stacks nearby XP gems and credits, reduces drawing work in crowded fights and adds detail to the F3 meter. Everyone in a co-op party should restart online to get the same update.
+
+Build 38 added [weapon previews and tool comparisons](https://dranakcorps-bot.github.io/duskfall-releases/#upgrades) on upgrade cards and [Lifetime stats](https://dranakcorps-bot.github.io/duskfall-releases/guide.html#part9) on the main menu. The [fusion explorer](https://dranakcorps-bot.github.io/duskfall-releases/#fusion) shows all ten recipes and their combat previews.
 
 **First time playing?** Extract the entire ZIP and open **Duskfall.exe** while online. The launcher downloads the latest game automatically. You can play solo offline after the update. You do not need to download Duskfall.game or Duskfall.txt separately.
 
@@ -76,7 +78,7 @@ Defeat the commanders at 10:00, then beat the sector’s Titan and its allies in
 
 **Compare upgrades.** Hover over a card or highlight it with the keyboard or controller. Weapons show a silent preview of the offered rank. Tools compare their current and next bonuses. The forge previews the fusion. Browsing does not choose the card.
 
-Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect XP gems to level up. The Field guide lists gear pairs, boss tactics and regional creatures. Press **F3** during play to toggle local FPS and the longest frame interval. A guest on the host’s video feed sees **Host video** instead.
+Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect XP gems to level up. The Field guide lists gear pairs, boss tactics and regional creatures. Press **F3** during play to check FPS, frame gaps, enemy and drop counts, and peak drawing time. Guests can also see network round-trip time. A guest on the host’s video feed sees **Host video** instead.
 
 **Sector Titans.** Defeat the commanders at 10:00 to awaken a different three-phase Titan in each of the ten sectors. Clear the Titan and its allies to win. Check **Field guide → Bosses** for each Titan’s attack pattern and dodge tips. Classic victories show your rewards and any new recruits before the run report. Endless displays a brief victory banner during play.
 
