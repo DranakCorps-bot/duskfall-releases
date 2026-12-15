@@ -4,7 +4,9 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 35 playable characters, including ten sector Titans and five Harbingers.
 
-**Build 39** stacks nearby XP gems and credits, reduces drawing work in crowded fights and adds detail to the F3 meter. Everyone in a co-op party should restart online to get the same update.
+**Build 40** clears old graphics and combat sounds between runs. If a fight starts stuttering, open **Pause → Settings → Refresh graphics** to rebuild the picture while keeping your run. Press **F3** during play to check the [local frame timings](https://dranakcorps-bot.github.io/duskfall-releases/guide.html#part1). Everyone in a co-op party should restart online to get the same update.
+
+Build 39 added XP and credit piles and reduced drawing work in crowded fights.
 
 Build 38 added [weapon previews and tool comparisons](https://dranakcorps-bot.github.io/duskfall-releases/#upgrades) on upgrade cards and [Lifetime stats](https://dranakcorps-bot.github.io/duskfall-releases/guide.html#part9) on the main menu. The [fusion explorer](https://dranakcorps-bot.github.io/duskfall-releases/#fusion) shows all ten recipes and their combat previews.
 
