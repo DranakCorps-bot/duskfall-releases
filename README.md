@@ -86,7 +86,7 @@ Defeat the commanders at 10:00, then beat the sector’s Titan and its allies in
 
 After the first victory, choose **Continue**. Defeat the second Titan and its allies to earn that sector’s third recruit. The second encounter begins ten minutes after the first clear, so it can start a little after 20:00. Endless victories still earn both original recruits. Only Classic awards the third.
 
-Open the **Cycle 2** roster tab to preview each recruit and their fusion partner. Recruit both survivors in a pair to unlock their full recipe. Each survivor brings a weapon and unlocks a matching tool for upgrades.
+The **Survivors** tab shows all 30 survivors, including the 10 Classic Cycle 2 recruits. Select any portrait to preview their gear and fusion partner. The **Bosses** tab tracks the 15 playable bosses separately. Recruit both survivors in a pair to unlock their full recipe. Each survivor brings a weapon and unlocks a matching tool for upgrades.
 
 | Sector | Recruit | Talent | Weapon and tool | Weapon fusion |
 |---|---|---|---|---|
@@ -96,10 +96,12 @@ Open the **Cycle 2** roster tab to preview each recruit and their fusion partner
 | Verdant Rift | Nettle | Returns damage as thorns | Thorn Lash + Barb Mantle | Wildfire |
 | Neon Narrows | Vix Ren | Gains protection and damage on dash | Tripwire + Flash Diode | Blood Circuit |
 | The Ossuary | Mourne | Steals health from enemies | Marrow Tap + Blood Vial | Blood Circuit |
-| Tempest Shelf | Dynamo-3 | Builds a shield by landing hits | Storm Kite + Wind Dynamo | Sand Cyclone |
+| Tempest Shelf | Dynamo-3 | Builds a shield by landing hits | Lightning Rods + Wind Dynamo | Sand Cyclone |
 | Glass Dunes | Sahra Veil | Draws in crystals and credits on dash | Dune Scarabs + Amber Shell | Sand Cyclone |
 | Abyssal Vault | Nym Orr | Blocks and heals at low health | Abyss Lantern + Dusk Pearl | Nightfall Throne |
 | Crown of Ash | Pyre-01 | Blasts enemies at both ends of a dash | Crown Press + Ember Crown | Nightfall Throne |
+
+**Dynamo-3** plants three Lightning Rods around the mech. They stay where they land as you move. Each strike hits the area around one rod and sends lightning to every other rod, damaging enemies along the lines. Each rank adds one rod, reaching eight with Thunderhead. Wind Dynamo doubles arc damage. Fuse Thunderhead with Sun Swarm to form Sand Cyclone.
 
 **Choose sector** opens the star chart after survivor selection. Each world tracks Cycle 1, Classic Cycle 2 and the Harbinger independently. Previous saves retain their sector wins and unlocks. Older versions didn't record which sectors had a second Classic victory or a Harbinger defeat, so those two marks start empty.
 
@@ -121,13 +123,13 @@ Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonu
 
 Enemies arrive more frequently and get tougher as the first two bounties approach. Leave space to dodge and keep upgrading after your first fusion.
 
-**Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to thirteen. Weapon Racks and Tool Bays each have four ranks costing 600, 1,400, 2,800 and 4,800 credits. Starting capacity rises from two weapons and four tools to six weapons and eight tools. The host's ranks apply to the party.
+**Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to thirteen. Weapon Racks and Tool Bays each have four ranks costing 600, 1,400, 2,800 and 4,800 credits. Start with four weapon slots and four tool slots. Each rank adds one slot to its own row, up to eight of each at the start of a run. The host's ranks apply to the party.
 
 **Swarms** arrive at 1:50, 5:20 and 8:50 each cycle. Four waves surround the party over 15 seconds. Find the gap and watch for the gold-marked Swarm Captain. It can charge twice in quick succession. Defeat it for a chest.
 
 **Regeneration** restores 1 HP per rank every 10 seconds of active play. Regeneration and the other nine standard upgrades now have ten ranks. Ranks 1–5 still cost 300, 900, 1,800, 3,200 and 5,500 credits. Ranks 6–10 cost 8,200, 12,000, 17,500, 25,000 and 36,000 credits. In co-op, the host heals the shared health bar once per interval. Full health never banks extra healing.
 
-**Earn extra slots.** Levels 5 and 9 ensure at least three and four base weapon slots respectively. Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets the party open one of those slots early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to eight weapons and ten tools. After all four expansions, a rare bounty drops two chests, ten stacks of 25 credits and 500–1,500 bonus XP before bonuses. Rewards carry through later cycles of that run.
+**Earn extra slots.** Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets the party open one of those slots early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to ten weapons and ten tools. After all four expansions, a rare bounty drops two chests, ten stacks of 25 credits and 500–1,500 bonus XP before bonuses. Rewards carry through later cycles of that run.
 
 **Break cover for salvage.** Destroying rocks, walls, towers or bunkers can free a drone that fights alongside the nearest pilot for 10 seconds. Rescue an engineer to cut the team’s Dash cooldown by 12% for the rest of the run. You can also find 50 credits or 100 XP before bonuses, or trigger a field that slows nearby enemies for 5 seconds. Bosses are immune to the field.
 
