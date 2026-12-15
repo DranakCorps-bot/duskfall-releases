@@ -73,11 +73,12 @@ jobs:
           $source = 'staged'
           $archive = 'release/Duskfall-Windows.zip'
           if ($env:PACKAGE_TYPE -ceq 'game') {
-            # Build 8 is the sole unsigned exception. Starting at Build 28 every
-            # stable release carries a ZIP. Never revert to Build 8 after signing.
+            # Builds 28–44 used the original Build 8 ZIP. Keep that hash only
+            # for history. Build 18 is the one permitted unsigned download now.
             $legacy = '4a7bf89b5467372d41b72e60bbf6c730b30732ddef2d74e0c45289037f12786a'
-            $source = 'build-8'
-            $expected = $legacy
+            $pinned = 'e09a4a4392c3f07156b3097b1d5486c99bdd09990d07addd6036c998b13476ac'
+            $source = 'pinned-18'
+            $expected = $pinned
             $query = '.[] | select(.draft == false and .prerelease == false and (.tag_name | test("^build-[1-9][0-9]{0,15}$"))) | {build: (.tag_name[6:] | tonumber), zip: [.assets[] | select(.name=="Duskfall-Windows.zip") | .digest]}'
             $history = gh api --paginate "repos/$env:GITHUB_REPOSITORY/releases?per_page=100" --jq $query
             if ($LASTEXITCODE -ne 0 -or !$history) { throw 'Cannot establish launcher history' }
@@ -86,15 +87,25 @@ jobs:
               if ($release.zip.Count -ne 1 -or $release.zip[0] -cnotmatch '^sha256:([0-9a-f]{64})$') {
                 throw "Missing or invalid Windows ZIP metadata for build $($release.build)"
               }
-              if ($Matches[1] -ceq $legacy) {
-                if ($source -cne 'build-8') { throw 'Refusing a launcher downgrade' }
-              } else {
-                $source = "build-$($release.build)"
-                $expected = $Matches[1]
+              $hash = $Matches[1]
+              if ($release.build -le 44) {
+                if ($hash -cne $legacy) { throw "Unexpected historical ZIP for build $($release.build)" }
+                continue
               }
+              if ($hash -ceq $legacy) { throw 'Refusing a return to Build 8' }
+              if ($hash -ceq $pinned) {
+                if ($source -cne 'pinned-18') { throw 'Refusing an unsigned launcher after signing' }
+                continue
+              }
+              $source = "build-$($release.build)"
+              $expected = $hash
             }
-            gh release download $source --repo $env:GITHUB_REPOSITORY --pattern Duskfall-Windows.zip --dir release
-            if ($LASTEXITCODE -ne 0) { throw "Could not fetch launcher from $source" }
+            if ($source -ceq 'pinned-18') {
+              $archive = 'launcher/Duskfall-Windows.zip'
+            } else {
+              gh release download $source --repo $env:GITHUB_REPOSITORY --pattern Duskfall-Windows.zip --dir release
+              if ($LASTEXITCODE -ne 0) { throw "Could not fetch launcher from $source" }
+            }
           }
           $digest = (Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash.ToLowerInvariant()
           if ($source -cne 'staged' -and $digest -cne $expected) { throw 'Windows ZIP checksum mismatch' }
@@ -108,11 +119,11 @@ jobs:
             }
             [IO.Compression.ZipFileExtensions]::ExtractToFile($zip.GetEntry('Duskfall.exe'), $path)
           } finally { $zip.Dispose() }
-          if ($source -ceq 'build-8') {
-            if ((Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash -ine 'b46418d1fa8974a6af7e71040a6f4c33df1d37a210a9c68517d20378ba39ae6a') {
-              throw 'Unexpected Build 8 executable'
+          if ($source -ceq 'pinned-18') {
+            if ((Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash -ine 'c950542f8585c7ca2cd994f4c0c2841b8c180cdb4b66226fef712133d7fd35f3') {
+              throw 'Unexpected Build 18 executable'
             }
-            Write-Host 'Verified the original unsigned Build 8 ZIP and executable by SHA-256'
+            Write-Host 'Verified the pinned unsigned Build 18 ZIP and executable by SHA-256'
           } else {
             $sig = Get-AuthenticodeSignature -LiteralPath $path
             if ($sig.Status -ne 'Valid' -or $sig.SignatureType -ne 'Authenticode' -or !$sig.TimeStamperCertificate) {
@@ -156,8 +167,12 @@ jobs:
           case "$PACKAGE_TYPE" in
             game)
               test ! -e Duskfall-Windows.zip
-              [[ "$LAUNCHER" =~ ^build-[1-9][0-9]{0,15}$ ]]
-              gh release download "$LAUNCHER" --repo "$GITHUB_REPOSITORY" --pattern Duskfall-Windows.zip
+              if [[ "$LAUNCHER" == pinned-18 ]]; then
+                cp ../launcher/Duskfall-Windows.zip .
+              else
+                [[ "$LAUNCHER" =~ ^build-[1-9][0-9]{0,15}$ ]]
+                gh release download "$LAUNCHER" --repo "$GITHUB_REPOSITORY" --pattern Duskfall-Windows.zip
+              fi
               ;;
             windows)
               [[ "$LAUNCHER" == staged ]]
@@ -167,8 +182,8 @@ jobs:
           # Upload only the exact bytes verified on Windows, including on a second download.
           echo "$ZIP_SHA256  Duskfall-Windows.zip" | sha256sum -c -
           unzip -tq Duskfall-Windows.zip
-          if [[ "$LAUNCHER" == build-8 ]]; then
-            launcher_note="This is the original unsigned Build 8 launcher. Windows may show a publisher warning."
+          if [[ "$LAUNCHER" == pinned-18 ]]; then
+            launcher_note="The **Build 18 launcher** closes the window when you select **Exit**. It is unsigned, so Windows may show a publisher warning."
           else
             launcher_note="This launcher is signed by Dranak Corps. Install the ZIP once to replace an older launcher."
           fi
@@ -176,7 +191,9 @@ jobs:
 
           Extract the ZIP and open **Duskfall.exe** while online the first time to download the latest game. $launcher_note
 
-          Already installed? Close and reopen Duskfall.exe while online for automatic gameplay updates. Duskfall.game and Duskfall.txt are downloaded automatically."
+          **Upgrading from the Build 8 launcher?** Close the game with **Alt + F4**, extract this ZIP to a new folder and run the new **Duskfall.exe** online. Update any shortcuts to point to it. Your save stays on this PC.
+
+          Gameplay updates download automatically on launch. They leave the launcher unchanged."
           test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA" || exit 0
           latest="$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(.draft == false and .prerelease == false) | .tag_name | select(test("^build-[0-9]+$")) | ltrimstr("build-") | tonumber] | max // 0' | sort -nr | sed -n '1p')"
           [[ "$latest" =~ ^[0-9]+$ ]]
