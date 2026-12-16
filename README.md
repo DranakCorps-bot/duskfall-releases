@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 49 keeps your progress from Builds 47 and 48.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 50 keeps your progress from Builds 47–49.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 Choose your [difficulty](#difficulty) before launch. Recruit 10 of the 20 original survivors to unlock [Unbound](#unbound) and fuse any two Ascended weapons.
 
@@ -144,6 +144,8 @@ Move with WASD, click or hold the mouse, or use a controller. Gear fires automat
 
 The run clock sets the schedule for every difficulty. Swarms and bounty windows repeat ten minutes later in Cycle 2. The commanders arrive at **10:00** and **20:00**, even if you finish the first Titan at 11:30. In Endless, commander fights continue every ten minutes.
 
+New creatures stop arriving when the commanders appear. Clear the Titan and its escorts to resume regular waves in the next cycle. The Harbinger also stops new arrivals. Creatures already on the field keep fighting, and timed bounties still have crowds.
+
 **Sector Titans.** Defeat the commanders to awaken a different three-phase Titan in each of the ten sectors. Clear the Titan and its allies to win. Check **Field guide → Bosses** for each Titan’s attack pattern and dodge tips. Classic and Unbound victories show your rewards and any new recruits before the run report. Endless displays a brief victory banner during play.
 
 In **Classic** and **Unbound**, each victory banks your rewards. Choose **Continue** to keep your loadout, refill health and refresh rerolls. In co-op the host decides whether to continue or end the party and open the report. A guest can leave with banked rewards. **Endless** starts the next cycle with remaining health and no break. After 10:00, all modes increase enemy durability and mark stationary pilots for increasingly dangerous strikes. Move clear of the warning circles.
@@ -163,6 +165,8 @@ Stronger foes drop larger clusters. Each cluster appears as one gem. Cyan gems g
 Enemies arrive more frequently and get tougher as the first two bounties approach. Leave space to dodge and keep upgrading after your first fusion.
 
 **Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to thirteen. Weapon Racks and Tool Bays each have four ranks costing 600, 1,400, 2,800 and 4,800 credits. Start with four weapon slots and four tool slots. Each rank adds one slot to its own row, up to eight of each at the start of a run. Each pilot brings their own ranks.
+
+**Cryo Cell and dash protection.** Each Cryo Cell rank adds 0.15 seconds of protection after a hit and 0.06 seconds after a dash. Dash refunds leave at least 0.15 seconds between dash protection windows. Vix Ren’s extra half second applies only to the dash. A longer shield keeps its own timer.
 
 **New Armory upgrades.** Each rank of Dash Drive cuts dash cooldown by 2%. Damage Reduction reduces damage taken by 1.5% per rank. Area of Effect increases weapon radius by 2.5% per rank.
 
