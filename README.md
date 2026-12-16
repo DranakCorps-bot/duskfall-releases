@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 50 keeps your progress from Builds 47–49.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 51 keeps your progress from Builds 47–50.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 Choose your [difficulty](#difficulty) before launch. Recruit 10 of the 20 original survivors to unlock [Unbound](#unbound) and fuse any two Ascended weapons.
 
@@ -156,7 +156,7 @@ In **Classic** and **Unbound**, each victory banks your rewards. Choose **Contin
 
 **Cycle 2 and beyond.** Bosses move faster, hit harder and recover sooner. Watch for strikes ahead of you, even when circling. Once the ground lights up, change direction or cut across the circle.
 
-**Harbingers.** Survive to **30:00** in Classic or Unbound to face one of five random Harbingers. It replaces any unfinished boss encounter. Invest in movement, vitality, damage and attack speed in the Armory. Long fights give the Harbinger time to speed up and mark your route more often. Save a dash for its rushes. Defeat it to end the run and recruit it. Each starts with a signature Ascended weapon that can fuse in Unbound. Harbingers never interrupt Endless.
+**Harbingers.** Survive to **30:00** in Classic or Unbound to face one of five random Harbingers. It replaces any unfinished boss encounter. Invest in movement, vitality, damage and attack speed in the Armory. Long fights give the Harbinger time to speed up and mark your route more often. Save a dash for its rushes. Defeat it to end the run and recruit it. Its Ascended weapon uses no slots. Fusing it in Unbound frees the other weapon’s slot, and the fusion stays free. Harbingers never interrupt Endless.
 
 Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one Sector Map owner enables drop and boss markers for the entire team. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. Red crowns track living bosses and Swarm Captains. Other markers show repairs, gravity wells, Armory boosts, discharges, discoveries, Sector Maps and both kinds of dropped caches. Coins, XP gems, ordinary enemies and loot inside buildings stay hidden.
 
@@ -176,19 +176,24 @@ Enemies arrive more frequently and get tougher as the first two bounties approac
 
 **Regeneration** restores 1 HP per rank every 10 seconds of active play. All 13 standard upgrades have ten ranks. Ranks 1–5 still cost 300, 900, 1,800, 3,200 and 5,500 credits. Ranks 6–10 cost 8,200, 12,000, 17,500, 25,000 and 36,000 credits. In co-op, the pilot with the highest Regeneration rank heals the team once per interval with their own healing bonus. Full health never banks extra healing.
 
-**Earn extra slots.** Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets each pilot choose a slot to open early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to ten weapons and ten tools. After all four expansions, a rare bounty drops two chests, ten stacks of 25 base credits and 500–1,500 base XP. Rewards carry through later cycles of that run.
+**Earn extra slots.** Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets each pilot choose a slot to open early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to ten weapons and ten tools, plus a Harbinger’s free signature. After all four expansions, a rare bounty drops two chests, ten stacks of 25 base credits and 500–1,500 base XP. Rewards carry through later cycles of that run.
 
-**Temporary boosts.** Towers and bunkers can drop a blue Armory boost for the whole team. Each pickup grants one random effect for 18 seconds. It can raise damage or weapon radius by 25%, raise movement or attack speed by 20%, or cut damage taken or dash cooldown by 25%. Different boosts stack. Collecting the same boost refreshes its timer.
+**Building rewards.** Every tower or bunker you help destroy drops XP and can also drop credits. Each building rolls twice, even in a chain explosion. You can get both rewards at once. The whole party shares the effects and the two guarantees across cycles.
+
+- **5% chance of a timed boost.** You’ll see a blue boost by the 50th building since the last one. Each lasts 30 seconds of play. You can get double credits, double XP, +2 HP per second, +25% damage or weapon radius, +20% attack rate or move speed, or −25% damage taken or Dash cooldown. Different effects stack. Another copy refreshes the timer.
+- **1% chance of a run bonus.** You’ll see a violet star by the 150th building since the last building star. Find −12% Dash cooldown, +15% XP, +30% pickup range, +10% attack rate or −8% damage taken. Once all five are active or on the ground, each additional Power Core adds 5% weapon damage for the rest of the run.
+
+Look below your health for blue countdowns and above your gear for violet run bonuses. Pause to review both lists.
 
 **Break cover for salvage.** Destroying rocks, walls, towers or bunkers can free a drone that fights alongside the nearest pilot for 10 seconds. Rescue an engineer to cut the team’s Dash cooldown by 12% for the rest of the run. Other finds include 50 base credits, 100 base XP or a field that slows nearby enemies for 5 seconds. Bosses are immune to the field.
 
-**Discoveries.** Collect violet stars for up to three slot-free rewards per run. Quantum Stabilizer grants everyone a reroll, Salvage Beacon boosts credits by 15%, and Emergency Reactor restores 30% health once on a lethal hit. These benefits reset on a new run. Coin stacks show their base value above one credit. Common enemies can drop 1–3, tanks 3–5 and elites 10–20.
+**Discoveries.** Three other violet stars can appear while you explore. Quantum Stabilizer grants everyone a reroll, Salvage Beacon boosts credits by 15%, and Emergency Reactor restores 30% health once on a lethal hit. These benefits reset on a new run. Coin stacks show their base value above one credit. Common enemies can drop 1–3, tanks 3–5 and elites 10–20.
 
 **Resonance** adds a bonus roll after level-up, gear cache, elite chest and reroll choices are drawn. Each rank adds 10 percentage points, up to a guaranteed bonus roll at rank 10. On a successful roll, an unrelated card can become a missing weapon or tool for a fusion or evolution. If one type of match is already offered, Resonance favors the other. Existing matches, tracked offers and ready evolutions stay in place. Normal unlock and slot limits still apply. Look for **Evolution pair** and **Fusion match** on upgrade cards.
 
 **Gravity wells** act as magnets for loose loot, including other gravity wells. Each well draws up to half the repairs on the ground, rounded up, nearest first. It stops once incoming repairs cover your missing health. At full health, all repairs stay put.
 
-When an enemy kills you, a short defeat animation plays. Choose **Continue** to skip the taunt and see your run report, including your three highest damage sources, bosses defeated and discoveries. Release Dash and press again to confirm after a reward or results screen appears.
+The defeat screen stays open until you choose **View run report**. Each co-op player can dismiss it independently. The report shows your leading attacks, bosses defeated and discoveries. Release Dash and press again to confirm after a reward or results screen appears.
 
 In Classic and Endless, the gold **Fusion with** panel on level-up and cache cards shows the icon and name of a weapon or tool you already carry. **Pick to fuse** means the upgrade meets the last requirement. Each co-op player sees matches for their own gear.
 
