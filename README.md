@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 53 keeps your progress from Builds 47–52.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 54 keeps your progress from Builds 47–53.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
@@ -19,6 +19,8 @@ The ZIP includes the **Build 18 playtest launcher** with one-click Exit. It is *
 **Routine updates** — Close the game and reopen **Duskfall.exe** while online. Compare the game build in the window title with the [latest release](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest). Gameplay updates leave the launcher unchanged. If an update fails, you can still play the last installed version.
 
 Co-op requires a launcher from Build 8 or newer. For online play, everyone should launch the same game build.
+
+**Settings → Render resolution** shows the pixel dimensions of the battlefield. **Native** follows the window and Windows display scaling, including 4K and ultrawide screens. For smoother play, choose a lower limit with the arrows, even while paused. A 4K screen at 1440p draws the battlefield at 2560 × 1440 while the menus and HUD stay sharp. The limit stays on this device and preserves your view and aim. Press **F3** during play to check the resolution and frame rate.
 
 Select **Exit** below **Settings** to close the game. If the picture stutters during a run, choose **Pause → Settings → Refresh graphics** to rebuild the display without leaving the run.
 
