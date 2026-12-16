@@ -4,7 +4,9 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 51 keeps your progress from Builds 47–50.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 52 keeps your progress from Builds 47–51.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+
+**Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
 Choose your [difficulty](#difficulty) before launch. Recruit 10 of the 20 original survivors to unlock [Unbound](#unbound) and fuse any two Ascended weapons.
 
@@ -172,7 +174,7 @@ Enemies arrive more frequently and get tougher as the first two bounties approac
 
 **Bounty windows** open at 03:00 and 06:30 and last 100 seconds each.
 
-**Swarms** arrive at 01:50, 05:20 and 08:50. Four waves surround the party over 15 seconds. Find the gap and watch for the gold-marked Swarm Captain. The captain charges twice, taking fresh aim between rushes. Defeat it for a chest.
+**Swarms** arrive at 01:50, 05:20 and 08:50. Four waves surround the party over 15 seconds. Find the gap and watch for the gold-marked Swarm Captain. The Captain takes fresh aim between charges. Dodge across the second rush and use the 0.4-second recovery to pull away. Defeat it for a chest.
 
 **Regeneration** restores 1 HP per rank every 10 seconds of active play. All 13 standard upgrades have ten ranks. Ranks 1–5 still cost 300, 900, 1,800, 3,200 and 5,500 credits. Ranks 6–10 cost 8,200, 12,000, 17,500, 25,000 and 36,000 credits. In co-op, the pilot with the highest Regeneration rank heals the team once per interval with their own healing bonus. Full health never banks extra healing.
 
