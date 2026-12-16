@@ -4,9 +4,9 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 47 resets every campaign once.** The first launch clears credits, Armory ranks, recruits, sector progress, the Sector Map and run records. There is no automatic backup. Audio, accessibility and telemetry settings stay on this device. New progress persists across restarts. Only saves exported from Build 47 or later can be imported.
+**Build 48 keeps your Build 47 progress.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
-**New in Build 47** — Try [Unbound](#unbound) to fuse any two Ascended weapons. Upgrade your dash, defenses and weapon radius. In co-op, bring your own Armory and choose your fusions.
+Choose your [difficulty](#difficulty) before launch. Recruit 10 of the 20 original survivors to unlock [Unbound](#unbound) and fuse any two Ascended weapons.
 
 **First time playing?** Extract the entire ZIP and open **Duskfall.exe** while online. The launcher downloads the latest game automatically. You can play solo offline after the update. You do not need to download Duskfall.game or Duskfall.txt separately.
 
@@ -20,7 +20,24 @@ Co-op requires a launcher from Build 8 or newer. For online play, everyone shoul
 
 Select **Exit** below **Settings** to close the game. If the picture stutters during a run, choose **Pause → Settings → Refresh graphics** to rebuild the display without leaving the run.
 
+## Difficulty
+
+Open **Difficulty** on the star chart, choose **Easy**, **Normal**, **Hard** or **Custom**, then select **Apply difficulty**. Normal is the default and keeps the Build 47 balance. The host chooses for the whole party. Difficulty stays locked through every cycle of the run.
+
+| Setting | Easy | Normal | Hard | Custom |
+| --- | ---: | ---: | ---: | ---: |
+| Enemy health | 80% | 100% | 125% | 50–200% |
+| Enemy speed | 85% | 100% | 110% | 50–150% |
+| Crowd density | 85% | 100% | 120% | 50–200% |
+| Damage taken | 70% | 100% | 125% | 50–200% |
+| Boss health | 75% | 100% | 140% | 50–200% |
+| Boss pursuit speed | 85% | 100% | 115% | 50–150% |
+
+Custom sliders move in steps of five percentage points. **Reset** returns all six to 100%. Boss settings include Swarm Captains.
+
 ## Unbound
+
+Recruit **10 of the 20 original survivors** to unlock Unbound. Your free first pick counts. Cycle 2 recruits and playable bosses do not count. In co-op, every pilot must unlock Unbound.
 
 Select **Unbound** on the star chart for Classic rewards with a free choice of fusion partners. Classic and Endless keep the 15 standard recipes. Unbound offers **885 possible pairs**, including those 15. You can combine any two of the 30 regular weapons or pair one with your playable boss’s signature.
 
@@ -53,7 +70,7 @@ To remove this install’s records, choose Settings → Telemetry → Delete dat
 
 ## Play together
 
-Each player chooses **Co-op**, picks a survivor and opens **Choose sector**. The host’s sector and mode apply to everyone. Select **Host or join** and have one player click **Host a party**. Share the code privately with up to three friends. Guests enter the code and click **Join**. When the right players appear, the host selects **Launch team**.
+Each player chooses **Co-op**, picks a survivor and opens **Choose sector**. The host’s sector, mode and difficulty apply to everyone. Select **Host or join** and have one player click **Host a party**. Share the code privately with up to three friends. Guests enter the code and click **Join**. When the right players appear, the host selects **Launch team**.
 
 Everyone shares health, XP and loot. Each pilot uses their own Armory ranks and chooses their own upgrades, rerolls, bonus slots and fusions. The game waits for every connected pilot without a countdown. **Auto Select** repeats only the supplies you choose. A disconnected pilot follows the team.
 
@@ -90,7 +107,7 @@ Defeat the commanders at 10:00, then beat the sector’s Titan and its allies in
 
 ### Cycle 2 in Classic and Unbound
 
-After the first victory, choose **Continue**. Defeat the second Titan and its allies to earn that sector’s third recruit. The second encounter begins ten minutes after the first clear, so it can start a little after 20:00. Endless victories still earn both original recruits. Classic and Unbound award the third.
+After the first victory, choose **Continue**. Defeat the commanders at **20:00**, then the second Titan and its allies to earn that sector’s third recruit. Endless victories still earn both original recruits. Classic and Unbound award the third.
 
 The **Survivors** tab shows all 30 survivors, including the 10 Cycle 2 recruits. Select any portrait to preview their gear and fusion partner. The **Bosses** tab tracks the 15 playable bosses separately. Recruit both survivors in a pair to unlock their full recipe. Each survivor brings a weapon and unlocks a matching tool for upgrades.
 
@@ -119,7 +136,9 @@ The **Survivors** tab shows all 30 survivors, including the 10 Cycle 2 recruits.
 
 Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect XP gems to level up. Select an enemy in **Field guide → Bosses** or **Creatures** to watch its movement and attacks. Pause, replay or choose a boss phase to study its timing. Press **F3** during play to check FPS, frame gaps, enemy and drop counts, and peak drawing time. Guests can also see network round-trip time. A guest on the host’s video feed sees **Host video** instead.
 
-**Sector Titans.** Defeat the commanders at 10:00 to awaken a different three-phase Titan in each of the ten sectors. Clear the Titan and its allies to win. Check **Field guide → Bosses** for each Titan’s attack pattern and dodge tips. Classic and Unbound victories show your rewards and any new recruits before the run report. Endless displays a brief victory banner during play.
+The run clock sets the schedule for every difficulty. Swarms and bounty windows repeat ten minutes later in Cycle 2. The commanders arrive at **10:00** and **20:00**, even if you finish the first Titan at 11:30. In Endless, commander fights continue every ten minutes.
+
+**Sector Titans.** Defeat the commanders to awaken a different three-phase Titan in each of the ten sectors. Clear the Titan and its allies to win. Check **Field guide → Bosses** for each Titan’s attack pattern and dodge tips. Classic and Unbound victories show your rewards and any new recruits before the run report. Endless displays a brief victory banner during play.
 
 In **Classic** and **Unbound**, each victory banks your rewards. Choose **Continue** to keep your loadout, refill health and refresh rerolls. In co-op the host decides whether to continue or end the party and open the report. A guest can leave with banked rewards. **Endless** starts the next cycle with remaining health and no break. After 10:00, all modes increase enemy durability and mark stationary pilots for increasingly dangerous strikes. Move clear of the warning circles.
 
@@ -141,7 +160,9 @@ Enemies arrive more frequently and get tougher as the first two bounties approac
 
 **New Armory upgrades.** Each rank of Dash Drive cuts dash cooldown by 2%. Damage Reduction reduces damage taken by 1.5% per rank. Area of Effect increases weapon radius by 2.5% per rank.
 
-**Swarms** arrive at 1:50, 5:20 and 8:50 each cycle. Four waves surround the party over 15 seconds. Find the gap and watch for the gold-marked Swarm Captain. The captain charges twice, taking fresh aim between rushes. Defeat it for a chest.
+**Bounty windows** open at 03:00 and 06:30 and last 100 seconds each.
+
+**Swarms** arrive at 01:50, 05:20 and 08:50. Four waves surround the party over 15 seconds. Find the gap and watch for the gold-marked Swarm Captain. The captain charges twice, taking fresh aim between rushes. Defeat it for a chest.
 
 **Regeneration** restores 1 HP per rank every 10 seconds of active play. All 13 standard upgrades have ten ranks. Ranks 1–5 still cost 300, 900, 1,800, 3,200 and 5,500 credits. Ranks 6–10 cost 8,200, 12,000, 17,500, 25,000 and 36,000 credits. In co-op, the pilot with the highest Regeneration rank heals the team once per interval with their own healing bonus. Full health never banks extra healing.
 
