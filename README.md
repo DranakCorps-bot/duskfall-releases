@@ -4,35 +4,39 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Classic Cycle 2** adds ten recruits, ten weapon and tool pairs and five fusions. Choose a survivor, then pick a world on the star chart. Watch attacks in **Field guide → Bosses** and **Creatures**, and spend credits on five more ranks in ten Armory upgrades. All co-op players need the same update.
+**Build 47 resets every campaign once.** The first launch clears credits, Armory ranks, recruits, sector progress, the Sector Map and run records. There is no automatic backup. Audio, accessibility and telemetry settings stay on this device. New progress persists across restarts. Only saves exported from Build 47 or later can be imported.
 
-Build 41 fixed a slowdown that could persist through several runs after watching combat previews. You can keep watching the previews and play with full effects. Everyone in a co-op party should restart online to get the same update.
-
-Build 40 added **Pause → Settings → Refresh graphics** to rebuild the picture while keeping your run. Press **F3** during play to check the [local frame timings](https://dranakcorps-bot.github.io/duskfall-releases/guide.html#part1).
-
-Build 39 added XP and credit piles and reduced drawing work in crowded fights.
-
-Build 38 added [weapon previews and tool comparisons](https://dranakcorps-bot.github.io/duskfall-releases/#upgrades) on upgrade cards and [Lifetime stats](https://dranakcorps-bot.github.io/duskfall-releases/guide.html#part9) on the main menu. The [fusion explorer](https://dranakcorps-bot.github.io/duskfall-releases/#fusion) shows the original ten recipes and their combat previews.
+**New in Build 47** — Try [Unbound](#unbound) to fuse any two Ascended weapons. Upgrade your dash, defenses and weapon radius. In co-op, bring your own Armory and choose your fusions.
 
 **First time playing?** Extract the entire ZIP and open **Duskfall.exe** while online. The launcher downloads the latest game automatically. You can play solo offline after the update. You do not need to download Duskfall.game or Duskfall.txt separately.
 
 The ZIP includes the **Build 18 playtest launcher** with one-click Exit. It is **unsigned** and can trigger a Windows publisher warning. The [release notes](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest) identify which launcher is included. Keep Windows protections enabled and leave any blocked file quarantined. The launcher needs Windows 10 or 11 x64, Microsoft Edge WebView2 Runtime and .NET Framework 4.8.
 
-**Still seeing an Alt + F4 prompt when you choose Exit?** Close the old launcher with **Alt + F4**. Download the latest ZIP once, extract it to a new folder and open the new **Duskfall.exe** online. Update your shortcuts to point to that copy. It uses your existing save.
+**Still seeing an Alt + F4 prompt when you choose Exit?** Close the old launcher with **Alt + F4**. Download the latest ZIP once, extract it to a new folder and open the new **Duskfall.exe** online. Update your shortcuts to point to that copy.
 
 **Routine updates** — Close the game and reopen **Duskfall.exe** while online. Compare the game build in the window title with the [latest release](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest). Gameplay updates leave the launcher unchanged. If an update fails, you can still play the last installed version.
 
 Co-op requires a launcher from Build 8 or newer. For online play, everyone should launch the same game build.
 
-**Updates preserve progress from Build 31 onward.** If you last played Build 30 or earlier, you start with zero credits, an empty Armory, no recruits or run records, and the first two sectors open. Find the Sector Map again to restore boss and drop markers. Your audio, accessibility and telemetry choices stay on this device. Restarts and later updates keep your new progress. Save imports require an export from Build 31 or later.
+Select **Exit** below **Settings** to close the game. If the picture stutters during a run, choose **Pause → Settings → Refresh graphics** to rebuild the display without leaving the run.
 
-Select **Exit** below **Settings** on the main menu to close the game.
+## Unbound
+
+Select **Unbound** on the star chart for Classic rewards with a free choice of fusion partners. Classic and Endless keep the 15 standard recipes. Unbound offers **885 possible pairs**, including those 15. You can combine any two of the 30 regular weapons or pair one with your playable boss’s signature.
+
+1. Reach level 12 and evolve each rank 5 weapon with its matching tool. Boss signatures start Ascended.
+2. Pick an unused Ascended weapon, then a partner. Preview the attack and elemental reaction. Choose **Change pair**, **Later** or **Fuse weapons**. Fusing keeps both attacks and frees one weapon slot.
+3. If both weapons have matching tools, raise the tools to rank 3 and select **Fuse tools**. This frees a tool slot and empowers the fusion. Harbinger signatures have no matching tool.
+
+Every fusion in Unbound triggers one of **28 reactions** across seven elements. Try pairing two Frost weapons, Frost Spire and Rime Drill, for **Absolute Zero**. It freezes the pack and fires explosive shards that can hit bosses.
+
+**Field guide → Fusions → Unbound** records only the pairs you fuse in this mode. Use **Filter by weapon** to find a favorite, then **Track fusion** to aim for it again. **Standard** lists the 15 fixed recipes.
 
 ## Lifetime stats
 
 Select **Lifetime stats** on the main menu. **Overview** ranks your top three heroes by runs played and shows the weapon, tool and matching pair you carry most often. Pick a hero under **Heroes** to filter **Creatures** and **Arsenal**. Each item and matching weapon–tool pair counts once per run, even if you upgrade, fuse or continue. In co-op, eliminations belong to the team and gear belongs to your pilot.
 
-Existing campaign totals for runs, kills and sector wins carry over. Deaths and detailed breakdowns start with Build 38. These records work offline and travel with exported saves. Turning off telemetry leaves your local stats intact.
+Lifetime records start fresh with the Build 47 campaign. They work offline and travel with exported saves. Turning off telemetry leaves your local stats intact.
 
 ## Optional telemetry
 
@@ -51,7 +55,7 @@ To remove this install’s records, choose Settings → Telemetry → Delete dat
 
 Each player chooses **Co-op**, picks a survivor and opens **Choose sector**. The host’s sector and mode apply to everyone. Select **Host or join** and have one player click **Host a party**. Share the code privately with up to three friends. Guests enter the code and click **Join**. When the right players appear, the host selects **Launch team**.
 
-The host runs the match. The team shares health, XP, loot and the host’s Armory bonuses. Each player moves and drafts upgrades independently. Guests have 15 seconds after the host picks before the game chooses for them. Guest fusions are automatic. A disconnected pilot follows the team.
+Everyone shares health, XP and loot. Each pilot uses their own Armory ranks and chooses their own upgrades, rerolls, bonus slots and fusions. The game waits for every connected pilot without a countdown. **Auto Select** repeats only the supplies you choose. A disconnected pilot follows the team.
 
 When defenses overlap, a ready Eclipse Blade gets priority on incoming bolts, followed by Ysa’s Dark Feast. A bolt can only be intercepted once. Each Eclipse Blade sweep that deflects one or more bolts heals the team for 3 HP before bonuses, up to the missing health. The green **PARRY** number shows the amount restored.
 
@@ -63,13 +67,13 @@ Choose your first survivor for free from the 20 originals. Once you confirm your
 
 **Preview a survivor.** Click a portrait or move the highlight with the D-pad. Switch between **Base**, **Ascended** and **Fusion** with **Q / E**, **LB / RB** or the tabs under the preview. Select **Fusion partner** to see the other survivor’s gear. Boss previews appear once you recruit them.
 
-**Review unlocks.** Select a new recruit’s card after a Classic victory to see their gear in action. Check which gear was already available and which recipes you can now make. Both modes let you reopen the previews from **Unlocked** in the run report.
+**Review unlocks.** Select a new recruit’s card after a Classic or Unbound victory to see their gear in action. You can also reopen previews from **Unlocked** in the run report.
 
 **Ember Reach and Rime Station are open from the start.** Win in Rime Station to open The Crucible, even if you have yet to beat Ember Reach. From there, each victory opens the next sector. Every co-op player needs access to the selected sector.
 
 **Four pairs are available in every sector from your first run.** For Dawn Requiem, look for **Arc Blade + Phase Lens** and **Dusk Reaper + Night Sigil**. For Thunderwinter, look for **Frost Spire + Cryo Cell** and **Rift Storm + Prism Core**.
 
-Defeat the commanders at 10:00, then beat the sector’s Titan and its allies in Classic or Endless. You recruit both listed survivors and unlock any of their weapons and tools you still need. Use **Choose sector** to see the rewards and fusions before you launch.
+Defeat the commanders at 10:00, then beat the sector’s Titan and its allies in any mode. You recruit both listed survivors and unlock any of their weapons and tools you still need. Use **Choose sector** to see the rewards and fusions before you launch.
 
 | Sector | Titan | Recruits | Fusion |
 |---|---|---|---|
@@ -84,11 +88,11 @@ Defeat the commanders at 10:00, then beat the sector’s Titan and its allies in
 | Abyssal Vault | Lantern Maw | Ysa Venn and Iona Pell | Tidal Collapse |
 | Crown of Ash | Ashen Sovereign | Rook Mar and Astrid Rei | Riftquake |
 
-### Classic Cycle 2
+### Cycle 2 in Classic and Unbound
 
-After the first victory, choose **Continue**. Defeat the second Titan and its allies to earn that sector’s third recruit. The second encounter begins ten minutes after the first clear, so it can start a little after 20:00. Endless victories still earn both original recruits. Only Classic awards the third.
+After the first victory, choose **Continue**. Defeat the second Titan and its allies to earn that sector’s third recruit. The second encounter begins ten minutes after the first clear, so it can start a little after 20:00. Endless victories still earn both original recruits. Classic and Unbound award the third.
 
-The **Survivors** tab shows all 30 survivors, including the 10 Classic Cycle 2 recruits. Select any portrait to preview their gear and fusion partner. The **Bosses** tab tracks the 15 playable bosses separately. Recruit both survivors in a pair to unlock their full recipe. Each survivor brings a weapon and unlocks a matching tool for upgrades.
+The **Survivors** tab shows all 30 survivors, including the 10 Cycle 2 recruits. Select any portrait to preview their gear and fusion partner. The **Bosses** tab tracks the 15 playable bosses separately. Recruit both survivors in a pair to unlock their full recipe. Each survivor brings a weapon and unlocks a matching tool for upgrades.
 
 | Sector | Recruit | Talent | Weapon and tool | Weapon fusion |
 |---|---|---|---|---|
@@ -98,44 +102,52 @@ The **Survivors** tab shows all 30 survivors, including the 10 Classic Cycle 2 r
 | Verdant Rift | Nettle | Returns damage as thorns | Thorn Lash + Barb Mantle | Wildfire |
 | Neon Narrows | Vix Ren | Gains protection and damage on dash | Tripwire + Flash Diode | Blood Circuit |
 | The Ossuary | Mourne | Steals health from enemies | Marrow Tap + Blood Vial | Blood Circuit |
-| Tempest Shelf | Dynamo-3 | Builds a shield by landing hits | Lightning Rods + Wind Dynamo | Sand Cyclone |
-| Glass Dunes | Sahra Veil | Draws in crystals and credits on dash | Dune Scarabs + Amber Shell | Sand Cyclone |
-| Abyssal Vault | Nym Orr | Blocks and heals at low health | Abyss Lantern + Dusk Pearl | Nightfall Throne |
-| Crown of Ash | Pyre-01 | Blasts enemies at both ends of a dash | Crown Press + Ember Crown | Nightfall Throne |
+| Tempest Shelf | Dynamo-3 | Builds a shield by landing hits | Lightning Rods + Wind Dynamo | Plasma Storm |
+| Glass Dunes | Sahra Veil | Draws in crystals and credits on dash | Dune Scarabs + Amber Shell | Eclipse Swarm |
+| Abyssal Vault | Nym Orr | Blocks and heals at low health | Abyss Lantern + Dusk Pearl | Eclipse Swarm |
+| Crown of Ash | Pyre-01 | Blasts enemies at both ends of a dash | Meteor Fall + Ember Crown | Plasma Storm |
 
-**Dynamo-3** plants three Lightning Rods around the mech. They stay where they land as you move. Each strike hits the area around one rod and sends lightning to every other rod, damaging enemies along the lines. Each rank adds one rod, reaching eight with Thunderhead. Wind Dynamo doubles arc damage. Fuse Thunderhead with Sun Swarm to form Sand Cyclone.
+**Dynamo-3** plants three Lightning Rods in a stationary ring. Each rank widens the ring and adds a rod, reaching eight with Thunderhead. Every strike shocks nearby foes and arcs to every other rod, damaging enemies along each line. Wind Dynamo doubles arc damage.
 
-**Choose sector** opens the star chart after survivor selection. Each world tracks Cycle 1, Classic Cycle 2 and the Harbinger independently. Previous saves retain their sector wins and unlocks. Older versions didn't record which sectors had a second Classic victory or a Harbinger defeat, so those two marks start empty.
+**Pyre-01** calls down Meteor Fall. With Ember Crown, the meteor tracks its target until impact. Twin Meteors adds a second hit for half damage. Fuse Twin Meteors with Thunderhead for **Plasma Storm**. Its vortex draws foes into three electrified meteor strikes. Ion Core adds a fourth strike.
+
+**Sahra Veil and Nym Orr** combine Sun Swarm and Hollow Star for **Eclipse Swarm**. Shadow scarabs burst and send out two widening waves of darkness. Scarab Seal adds a third wave.
+
+**Choose sector** opens the star chart. Each world tracks Cycle 1, Cycle 2 and Harbinger victories separately. Classic and Unbound share these marks.
 
 **Compare upgrades.** Hover over a card or highlight it with the keyboard or controller. Weapons show a silent preview of the offered rank. Tools compare their current and next bonuses. The forge previews the fusion. Browsing does not choose the card.
 
 Move with WASD, click or hold the mouse, or use a controller. Gear fires automatically. Dash with Space, right-click or A / Cross. Break cover for salvage and collect XP gems to level up. Select an enemy in **Field guide → Bosses** or **Creatures** to watch its movement and attacks. Pause, replay or choose a boss phase to study its timing. Press **F3** during play to check FPS, frame gaps, enemy and drop counts, and peak drawing time. Guests can also see network round-trip time. A guest on the host’s video feed sees **Host video** instead.
 
-**Sector Titans.** Defeat the commanders at 10:00 to awaken a different three-phase Titan in each of the ten sectors. Clear the Titan and its allies to win. Check **Field guide → Bosses** for each Titan’s attack pattern and dodge tips. Classic victories show your rewards and any new recruits before the run report. Endless displays a brief victory banner during play.
+**Sector Titans.** Defeat the commanders at 10:00 to awaken a different three-phase Titan in each of the ten sectors. Clear the Titan and its allies to win. Check **Field guide → Bosses** for each Titan’s attack pattern and dodge tips. Classic and Unbound victories show your rewards and any new recruits before the run report. Endless displays a brief victory banner during play.
 
-In **Classic**, each victory banks your rewards. Choose **Continue** to keep your loadout, refill health and refresh rerolls. In co-op the host decides whether to continue or end the party and open the report. A guest can leave with banked rewards. **Endless** starts the next cycle with remaining health and no break. After 10:00, both modes increase enemy durability and mark stationary pilots for increasingly dangerous strikes. Move clear of the warning circles.
+In **Classic** and **Unbound**, each victory banks your rewards. Choose **Continue** to keep your loadout, refill health and refresh rerolls. In co-op the host decides whether to continue or end the party and open the report. A guest can leave with banked rewards. **Endless** starts the next cycle with remaining health and no break. After 10:00, all modes increase enemy durability and mark stationary pilots for increasingly dangerous strikes. Move clear of the warning circles.
 
-**Secret Titans.** Recruit all 20 original survivors, defeat a sector’s Titan in Classic, then continue. Follow the **?** on screen to a distant recruit. The signal stays off the minimap. There is one playable Titan in each sector. When an eligible pilot finds it, everyone in the party who qualifies earns it. Titan powers take the first weapon and tool slots, carry a drawback and include automatic attacks. Use **E**, **X / Square** or the ability button above Dash to unleash the special when ready.
+**Secret Titans.** Recruit all 20 original survivors, defeat a sector’s Titan in Classic or Unbound, then continue. Follow the **?** on screen to a distant recruit. The signal stays off the minimap. There is one playable Titan in each sector. When an eligible pilot finds it, everyone in the party who qualifies earns it. Titan powers take the first weapon and tool slots, carry a drawback and include automatic attacks. Use **E**, **X / Square** or the ability button above Dash to unleash the special when ready.
 
 **Boss charges** track you until launch. Watch the brackets close around your pilot, then dodge across the lane as the rush begins. Once moving, the boss goes straight.
 
 **Cycle 2 and beyond.** Bosses move faster, hit harder and recover sooner. Watch for strikes ahead of you, even when circling. Once the ground lights up, change direction or cut across the circle.
 
-**Harbingers.** Survive to **30:00** on the total Classic clock to face one of five random Harbingers. It replaces any unfinished boss encounter. Invest in movement, vitality, damage and attack speed in the Armory. Long fights give the Harbinger time to speed up and mark your route more often. Save a dash for its rushes. Defeat it to end the run and recruit it. Each comes with a unique Ascended weapon that cannot fuse. Other slots work normally. Harbingers never interrupt Endless.
+**Harbingers.** Survive to **30:00** in Classic or Unbound to face one of five random Harbingers. It replaces any unfinished boss encounter. Invest in movement, vitality, damage and attack speed in the Armory. Long fights give the Harbinger time to speed up and mark your route more often. Save a dash for its rushes. Defeat it to end the run and recruit it. Each starts with a signature Ascended weapon that can fuse in Unbound. Harbingers never interrupt Endless.
 
-Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one Sector Map owner enables drop and boss markers for the entire team. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. Red crowns track living bosses and Swarm Captains. Other markers show repairs, gravity wells, discharges, discoveries, Sector Maps and both kinds of dropped caches. Coins, XP gems, ordinary enemies and loot inside buildings stay hidden.
+Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one Sector Map owner enables drop and boss markers for the entire team. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. Red crowns track living bosses and Swarm Captains. Other markers show repairs, gravity wells, Armory boosts, discharges, discoveries, Sector Maps and both kinds of dropped caches. Coins, XP gems, ordinary enemies and loot inside buildings stay hidden.
 
 Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonuses, cyan gives 1–9 XP, violet 10–24, pink 25–49 and gold 50. Gems worth 10 XP or more show the exact amount.
 
 Enemies arrive more frequently and get tougher as the first two bounties approach. Leave space to dodge and keep upgrading after your first fusion.
 
-**Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to thirteen. Weapon Racks and Tool Bays each have four ranks costing 600, 1,400, 2,800 and 4,800 credits. Start with four weapon slots and four tool slots. Each rank adds one slot to its own row, up to eight of each at the start of a run. The host's ranks apply to the party.
+**Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to thirteen. Weapon Racks and Tool Bays each have four ranks costing 600, 1,400, 2,800 and 4,800 credits. Start with four weapon slots and four tool slots. Each rank adds one slot to its own row, up to eight of each at the start of a run. Each pilot brings their own ranks.
+
+**New Armory upgrades.** Each rank of Dash Drive cuts dash cooldown by 2%. Damage Reduction reduces damage taken by 1.5% per rank. Area of Effect increases weapon radius by 2.5% per rank.
 
 **Swarms** arrive at 1:50, 5:20 and 8:50 each cycle. Four waves surround the party over 15 seconds. Find the gap and watch for the gold-marked Swarm Captain. The captain charges twice, taking fresh aim between rushes. Defeat it for a chest.
 
-**Regeneration** restores 1 HP per rank every 10 seconds of active play. Regeneration and the other nine standard upgrades now have ten ranks. Ranks 1–5 still cost 300, 900, 1,800, 3,200 and 5,500 credits. Ranks 6–10 cost 8,200, 12,000, 17,500, 25,000 and 36,000 credits. In co-op, the host heals the shared health bar once per interval. Full health never banks extra healing.
+**Regeneration** restores 1 HP per rank every 10 seconds of active play. All 13 standard upgrades have ten ranks. Ranks 1–5 still cost 300, 900, 1,800, 3,200 and 5,500 credits. Ranks 6–10 cost 8,200, 12,000, 17,500, 25,000 and 36,000 credits. In co-op, the pilot with the highest Regeneration rank heals the team once per interval with their own healing bonus. Full health never banks extra healing.
 
-**Earn extra slots.** Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets the party open one of those slots early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to ten weapons and ten tools. After all four expansions, a rare bounty drops two chests, ten stacks of 25 credits and 500–1,500 bonus XP before bonuses. Rewards carry through later cycles of that run.
+**Earn extra slots.** Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets each pilot choose a slot to open early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to ten weapons and ten tools. After all four expansions, a rare bounty drops two chests, ten stacks of 25 credits and 500–1,500 bonus XP before bonuses. Rewards carry through later cycles of that run.
+
+**Temporary boosts.** Towers and bunkers can drop a blue Armory boost for the whole team. Each pickup grants one random effect for 18 seconds. It can raise damage or weapon radius by 25%, raise movement or attack speed by 20%, or cut damage taken or dash cooldown by 25%. Different boosts stack. Collecting the same boost refreshes its timer.
 
 **Break cover for salvage.** Destroying rocks, walls, towers or bunkers can free a drone that fights alongside the nearest pilot for 10 seconds. Rescue an engineer to cut the team’s Dash cooldown by 12% for the rest of the run. You can also find 50 credits or 100 XP before bonuses, or trigger a field that slows nearby enemies for 5 seconds. Bosses are immune to the field.
 
@@ -143,13 +155,13 @@ Enemies arrive more frequently and get tougher as the first two bounties approac
 
 **Resonance** adds a bonus roll after level-up, gear cache, elite chest and reroll choices are drawn. Each rank adds 10 percentage points, up to a guaranteed bonus roll at rank 10. On a successful roll, an unrelated card can become a missing weapon or tool for a fusion or evolution. If one type of match is already offered, Resonance favors the other. Existing matches, tracked offers and ready evolutions stay in place. Normal unlock and slot limits still apply. Look for **Evolution pair** and **Fusion match** on upgrade cards.
 
-**Gravity wells** pull in loose loot, including other gravity wells. They draw only as many repairs as you need, starting with the closest. In co-op, the whole team shares one health bar. At full health, all repairs stay on the map.
+**Gravity wells** act as magnets for loose loot, including other gravity wells. Each well draws up to half the repairs on the ground, rounded up, nearest first. It stops once incoming repairs cover your missing health. At full health, all repairs stay put.
 
 When an enemy kills you, a short defeat animation plays. Choose **Continue** to skip the taunt and see your run report, including your three highest damage sources, bosses defeated and discoveries. Release Dash and press again to confirm after a reward or results screen appears.
 
-On level-up and cache cards, the gold **Fusion with** panel shows the icon and name of a weapon or tool you already carry. **Pick to fuse** means the upgrade meets the last requirement. Each co-op player sees matches for their own gear.
+In Classic and Endless, the gold **Fusion with** panel on level-up and cache cards shows the icon and name of a weapon or tool you already carry. **Pick to fuse** means the upgrade meets the last requirement. Each co-op player sees matches for their own gear.
 
-Defeat a rare bounty within 100 seconds to expand your loadout. Rare appearances become more likely as you level. Open **Run setup → Fusions** to track a recipe once both weapons and their matching tools are unlocked. Evolve both weapons from rank 5 with their matching tools at survivor level 12 or higher. Fuse the weapons to gain a special attack and free a weapon slot. Once both paired tools reach rank 3, fuse them to strengthen that attack and free a tool slot. Both rank 3 bonuses stay active.
+Defeat a rare bounty within 100 seconds to expand your loadout. Rare appearances become more likely as you level. Open **Run setup → Fusions** to track a recipe once both weapons and their matching tools are unlocked. Evolve both weapons from rank 5 with their matching tools at survivor level 12 or higher. Fuse the weapons to gain a special attack and free a weapon slot. Once both paired tools reach rank 3, fuse them to strengthen that attack and free a tool slot. Both rank 3 bonuses stay active. Choose **Later** to return to the decision from Pause or the guest party menu.
 
 When only supplies remain, choose **Auto Select this** under a reward to repeat it for this run. New upgrades still prompt you. Each player can stop Auto Select in Pause or the guest party menu.
 
