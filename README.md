@@ -117,7 +117,11 @@ In **Classic**, each victory banks your rewards. Choose **Continue** to keep you
 
 **Secret Titans.** Recruit all 20 original survivors, defeat a sector’s Titan in Classic, then continue. Follow the **?** on screen to a distant recruit. The signal stays off the minimap. There is one playable Titan in each sector. When an eligible pilot finds it, everyone in the party who qualifies earns it. Titan powers take the first weapon and tool slots, carry a drawback and include automatic attacks. Use **E**, **X / Square** or the ability button above Dash to unleash the special when ready.
 
-**Harbingers.** Survive to **30:00** on the total Classic clock to face one of five random Harbingers. It replaces any unfinished boss encounter. Defeat it to end the run and recruit it. Each comes with a unique Ascended weapon that cannot fuse. Other slots work normally. Harbingers never interrupt Endless.
+**Boss charges** track you until launch. Watch the brackets close around your pilot, then dodge across the lane as the rush begins. Once moving, the boss goes straight.
+
+**Cycle 2 and beyond.** Bosses move faster, hit harder and recover sooner. Watch for strikes ahead of you, even when circling. Once the ground lights up, change direction or cut across the circle.
+
+**Harbingers.** Survive to **30:00** on the total Classic clock to face one of five random Harbingers. It replaces any unfinished boss encounter. Invest in movement, vitality, damage and attack speed in the Armory. Long fights give the Harbinger time to speed up and mark your route more often. Save a dash for its rushes. Defeat it to end the run and recruit it. Each comes with a unique Ascended weapon that cannot fuse. Other slots work normally. Harbingers never interrupt Endless.
 
 Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one Sector Map owner enables drop and boss markers for the entire team. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. Red crowns track living bosses and Swarm Captains. Other markers show repairs, gravity wells, discharges, discoveries, Sector Maps and both kinds of dropped caches. Coins, XP gems, ordinary enemies and loot inside buildings stay hidden.
 
@@ -127,7 +131,7 @@ Enemies arrive more frequently and get tougher as the first two bounties approac
 
 **Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to thirteen. Weapon Racks and Tool Bays each have four ranks costing 600, 1,400, 2,800 and 4,800 credits. Start with four weapon slots and four tool slots. Each rank adds one slot to its own row, up to eight of each at the start of a run. The host's ranks apply to the party.
 
-**Swarms** arrive at 1:50, 5:20 and 8:50 each cycle. Four waves surround the party over 15 seconds. Find the gap and watch for the gold-marked Swarm Captain. It can charge twice in quick succession. Defeat it for a chest.
+**Swarms** arrive at 1:50, 5:20 and 8:50 each cycle. Four waves surround the party over 15 seconds. Find the gap and watch for the gold-marked Swarm Captain. The captain charges twice, taking fresh aim between rushes. Defeat it for a chest.
 
 **Regeneration** restores 1 HP per rank every 10 seconds of active play. Regeneration and the other nine standard upgrades now have ten ranks. Ranks 1–5 still cost 300, 900, 1,800, 3,200 and 5,500 credits. Ranks 6–10 cost 8,200, 12,000, 17,500, 25,000 and 36,000 credits. In co-op, the host heals the shared health bar once per interval. Full health never banks extra healing.
 
