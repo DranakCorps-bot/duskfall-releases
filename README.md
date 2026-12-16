@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 48 keeps your Build 47 progress.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 49 keeps your progress from Builds 47 and 48.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 Choose your [difficulty](#difficulty) before launch. Recruit 10 of the 20 original survivors to unlock [Unbound](#unbound) and fuse any two Ascended weapons.
 
@@ -22,7 +22,7 @@ Select **Exit** below **Settings** to close the game. If the picture stutters du
 
 ## Difficulty
 
-Open **Difficulty** on the star chart, choose **Easy**, **Normal**, **Hard** or **Custom**, then select **Apply difficulty**. Normal is the default and keeps the Build 47 balance. The host chooses for the whole party. Difficulty stays locked through every cycle of the run.
+Open **Difficulty** on the star chart, choose **Easy**, **Normal**, **Hard** or **Custom**, then select **Apply difficulty**. Normal is the default and keeps the original credit and XP rates. The host chooses for the whole party. Difficulty stays locked through every cycle of the run.
 
 | Setting | Easy | Normal | Hard | Custom |
 | --- | ---: | ---: | ---: | ---: |
@@ -32,8 +32,14 @@ Open **Difficulty** on the star chart, choose **Easy**, **Normal**, **Hard** or 
 | Damage taken | 70% | 100% | 125% | 50–200% |
 | Boss health | 75% | 100% | 140% | 50–200% |
 | Boss pursuit speed | 85% | 100% | 115% | 50–150% |
+| **Credits earned** | **80%** | **100%** | **130%** | **50–180%** |
+| **XP earned** | **90%** | **100%** | **115%** | **75–140%** |
 
-Custom sliders move in steps of five percentage points. **Reset** returns all six to 100%. Boss settings include Swarm Captains.
+**Custom** previews both reward rates as you move the six sliders. The game uses the geometric mean of all six settings. Matching Hard’s settings earns Hard’s rates. Doubling crowd density and halving enemy health leave both rates unchanged. Sliders move in steps of five percentage points. **Reset** returns all six to 100%. Boss settings include Swarm Captains.
+
+**Credits (gold) and XP** scale from every source, including bonus loot. Coins and gems show base values on the ground. The difficulty rate multiplies your existing bonuses. On Hard, the 15% Salvage Beacon bonus turns two 100-credit pickups into 299 credits total. Both credits and XP carry fractions forward during the run.
+
+In co-op, the host’s rates apply once to each shared gain. Difficulty leaves recruit and mode unlock requirements unchanged.
 
 ## Unbound
 
@@ -152,7 +158,7 @@ In **Classic** and **Unbound**, each victory banks your rewards. Choose **Contin
 
 Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one Sector Map owner enables drop and boss markers for the entire team. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. Red crowns track living bosses and Swarm Captains. Other markers show repairs, gravity wells, Armory boosts, discharges, discoveries, Sector Maps and both kinds of dropped caches. Coins, XP gems, ordinary enemies and loot inside buildings stay hidden.
 
-Stronger foes drop larger clusters. Each cluster appears as one gem. Before bonuses, cyan gives 1–9 XP, violet 10–24, pink 25–49 and gold 50. Gems worth 10 XP or more show the exact amount.
+Stronger foes drop larger clusters. Each cluster appears as one gem. Cyan gems give 1–9 base XP, violet 10–24, pink 25–49 and gold 50. Gems worth 10 XP or more show their base value.
 
 Enemies arrive more frequently and get tougher as the first two bounties approach. Leave space to dodge and keep upgrading after your first fusion.
 
@@ -166,11 +172,11 @@ Enemies arrive more frequently and get tougher as the first two bounties approac
 
 **Regeneration** restores 1 HP per rank every 10 seconds of active play. All 13 standard upgrades have ten ranks. Ranks 1–5 still cost 300, 900, 1,800, 3,200 and 5,500 credits. Ranks 6–10 cost 8,200, 12,000, 17,500, 25,000 and 36,000 credits. In co-op, the pilot with the highest Regeneration rank heals the team once per interval with their own healing bonus. Full health never banks extra healing.
 
-**Earn extra slots.** Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets each pilot choose a slot to open early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to ten weapons and ten tools. After all four expansions, a rare bounty drops two chests, ten stacks of 25 credits and 500–1,500 bonus XP before bonuses. Rewards carry through later cycles of that run.
+**Earn extra slots.** Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets each pilot choose a slot to open early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to ten weapons and ten tools. After all four expansions, a rare bounty drops two chests, ten stacks of 25 base credits and 500–1,500 base XP. Rewards carry through later cycles of that run.
 
 **Temporary boosts.** Towers and bunkers can drop a blue Armory boost for the whole team. Each pickup grants one random effect for 18 seconds. It can raise damage or weapon radius by 25%, raise movement or attack speed by 20%, or cut damage taken or dash cooldown by 25%. Different boosts stack. Collecting the same boost refreshes its timer.
 
-**Break cover for salvage.** Destroying rocks, walls, towers or bunkers can free a drone that fights alongside the nearest pilot for 10 seconds. Rescue an engineer to cut the team’s Dash cooldown by 12% for the rest of the run. You can also find 50 credits or 100 XP before bonuses, or trigger a field that slows nearby enemies for 5 seconds. Bosses are immune to the field.
+**Break cover for salvage.** Destroying rocks, walls, towers or bunkers can free a drone that fights alongside the nearest pilot for 10 seconds. Rescue an engineer to cut the team’s Dash cooldown by 12% for the rest of the run. Other finds include 50 base credits, 100 base XP or a field that slows nearby enemies for 5 seconds. Bosses are immune to the field.
 
 **Discoveries.** Collect violet stars for up to three slot-free rewards per run. Quantum Stabilizer grants everyone a reroll, Salvage Beacon boosts credits by 15%, and Emergency Reactor restores 30% health once on a lethal hit. These benefits reset on a new run. Coin stacks show their base value above one credit. Common enemies can drop 1–3, tanks 3–5 and elites 10–20.
 
