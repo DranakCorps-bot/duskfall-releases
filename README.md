@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 55 keeps your progress from Builds 47–54.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 56 keeps your progress from Builds 47–55.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
@@ -199,7 +199,7 @@ Look below your health for blue countdowns and above your gear for violet run bo
 
 **Resonance** adds a bonus roll after level-up, gear cache, elite chest and reroll choices are drawn. Each rank adds 10 percentage points, up to a guaranteed bonus roll at rank 10. On a successful roll, an unrelated card can become a missing weapon or tool for a fusion or evolution. If one type of match is already offered, Resonance favors the other. Existing matches, tracked offers and ready evolutions stay in place. Normal unlock and slot limits still apply. Look for **Evolution pair** and **Fusion match** on upgrade cards.
 
-**Gravity wells** act as magnets for loose loot, including other gravity wells. Each well draws up to half the repairs on the ground, rounded up, nearest first. It stops once incoming repairs cover your missing health. At full health, all repairs stay put.
+**Gravity wells** act as magnets for loose loot, including other gravity wells. Each well clears 75% of the repairs on the ground, even at full health. If you need healing, the nearest repairs fly to you first. The well removes the excess and leaves up to a quarter nearby, rounded up. A lone repair stays put at full health.
 
 The defeat screen stays open until you choose **View run report**. Each co-op player can dismiss it independently. The report shows your leading attacks, bosses defeated and discoveries. Release Dash and press again to confirm after a reward or results screen appears.
 
