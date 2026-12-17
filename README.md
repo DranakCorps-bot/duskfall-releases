@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 61 keeps your progress from Builds 47–59.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 62 keeps your progress from Builds 47–61.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
@@ -236,7 +236,13 @@ Look below your health for blue countdowns and above your gear for violet run bo
 
 **Gravity wells** act as magnets for loose loot, including other gravity wells. Each well clears 75% of the repairs on the ground, even at full health. If you need healing, the nearest repairs fly to you first. The well removes the excess and leaves up to a quarter nearby, rounded up. A lone repair stays put at full health.
 
-The defeat screen stays open until you choose **View run report**. Each co-op player can dismiss it independently. The report shows your leading attacks, bosses defeated and discoveries. Release Dash and press again to confirm after a reward or results screen appears.
+The defeat screen stays open until you choose **View run report**. Each co-op player can dismiss it independently. Release Dash and press again to confirm after a reward or results screen appears.
+
+The run report shows damage, DPS and time equipped for every weapon and tool. When you fuse a pair, the two original rows keep their totals. The fused row starts at that moment and includes both attacks and the fusion special. Use the arrows to see every row.
+
+If anyone restores HP, the report also shows healing and HPS. Select **Healing** to rank sources by HP restored. Overkill and excess healing don’t count. Support tools leave credit with the attacks they improve. Survivor abilities, repairs, regeneration and other pickups use the full run time.
+
+In co-op, select **Team** to cycle through players. At a Titan victory, the host can open **Combat stats** before deciding whether to continue. Continuing keeps the running totals.
 
 In Classic and Endless, the gold **Fusion with** panel on level-up and cache cards shows the icon and name of a weapon or tool you already carry. **Pick to fuse** means the upgrade meets the last requirement. Each co-op player sees matches for their own gear.
 
