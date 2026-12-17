@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 54 keeps your progress from Builds 47–53.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 55 keeps your progress from Builds 47–54.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
@@ -84,6 +84,8 @@ To remove this install’s records, choose Settings → Telemetry → Delete dat
 
 Each player chooses **Co-op**, picks a survivor and opens **Choose sector**. The host’s sector, mode and difficulty apply to everyone. Select **Host or join** and have one player click **Host a party**. Share the code privately with up to three friends. Guests enter the code and click **Join**. When the right players appear, the host selects **Launch team**.
 
+**Play again together.** Select **Return to lobby** on your run report to keep the same party and room code. Each player can change survivors or buy Armory upgrades between runs. The host can change the sector, mode and difficulty. **Launch team** becomes available when everyone returns and qualifies for the selected sector and mode. A guest can choose **Leave party**. The host can choose **End party** to close the room.
+
 Everyone shares health, XP and loot. Each pilot uses their own Armory ranks and chooses their own upgrades, rerolls, bonus slots and fusions. The game waits for every connected pilot without a countdown. **Auto Select** repeats only the supplies you choose. A disconnected pilot follows the team.
 
 When defenses overlap, a ready Eclipse Blade gets priority on incoming bolts, followed by Ysa’s Dark Feast. A bolt can only be intercepted once. Each Eclipse Blade sweep that deflects one or more bolts heals the team for 3 HP before bonuses, up to the missing health. The green **PARRY** number shows the amount restored.
@@ -154,7 +156,7 @@ New creatures stop arriving when the commanders appear. Clear the Titan and its 
 
 **Sector Titans.** Defeat the commanders to awaken a different three-phase Titan in each of the ten sectors. Clear the Titan and its allies to win. Check **Field guide → Bosses** for each Titan’s attack pattern and dodge tips. Classic and Unbound victories show your rewards and any new recruits before the run report. Endless displays a brief victory banner during play.
 
-In **Classic** and **Unbound**, each victory banks your rewards. Choose **Continue** to keep your loadout, refill health and refresh rerolls. In co-op the host decides whether to continue or end the party and open the report. A guest can leave with banked rewards. **Endless** starts the next cycle with remaining health and no break. After 10:00, all modes increase enemy durability and mark stationary pilots for increasingly dangerous strikes. Move clear of the warning circles.
+In **Classic** and **Unbound**, each victory banks your rewards. Choose **Continue** to keep your loadout, refill health and refresh rerolls. In co-op the host can continue the current run or end it and keep the party together. Guests can read their own reports while the host decides. **Endless** starts the next cycle with remaining health and no break. After 10:00, all modes increase enemy durability and mark stationary pilots for increasingly dangerous strikes. Move clear of the warning circles.
 
 **Secret Titans.** Recruit all 20 original survivors, defeat a sector’s Titan in Classic or Unbound, then continue. Follow the **?** on screen to a distant recruit. The signal stays off the minimap. There is one playable Titan in each sector. When an eligible pilot finds it, everyone in the party who qualifies earns it. Titan powers take the first weapon and tool slots, carry a drawback and include automatic attacks. Use **E**, **X / Square** or the ability button above Dash to unleash the special when ready.
 
