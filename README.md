@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 56 keeps your progress from Builds 47–55.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 57 keeps your progress from Builds 47–56.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
@@ -43,7 +43,9 @@ Open **Difficulty** on the star chart, choose **Easy**, **Normal**, **Hard** or 
 
 **Credits (gold) and XP** scale from every source, including bonus loot. Coins and gems show base values on the ground. The difficulty rate multiplies your existing bonuses. On Hard, the 15% Salvage Beacon bonus turns two 100-credit pickups into 299 credits total. Both credits and XP carry fractions forward during the run.
 
-In co-op, the host’s rates apply once to each shared gain. Difficulty leaves recruit and mode unlock requirements unchanged.
+In co-op, the host’s difficulty applies to the whole team. The rates apply once to each shared gain.
+
+**Boss recruitment.** Recruit playable Titans and Harbingers on Easy, Normal or Hard in Classic or Unbound. Custom still awards Cycle 1 and Cycle 2 survivors and records your victories. You keep all other progression and can play any boss you already recruited.
 
 ## Unbound
 
@@ -51,7 +53,7 @@ Recruit **10 of the 20 original survivors** to unlock Unbound. Your free first p
 
 Select **Unbound** on the star chart for Classic rewards with a free choice of fusion partners. Classic and Endless keep the 15 standard recipes. Unbound offers **885 possible pairs**, including those 15. You can combine any two of the 30 regular weapons or pair one with your playable boss’s signature.
 
-1. Reach level 12 and evolve each rank 5 weapon with its matching tool. Boss signatures start Ascended.
+1. Evolve each rank 5 weapon with its matching tool at any survivor level. Boss signatures start Ascended.
 2. Pick an unused Ascended weapon, then a partner. Preview the attack and elemental reaction. Choose **Change pair**, **Later** or **Fuse weapons**. Fusing keeps both attacks and frees one weapon slot.
 3. If both weapons have matching tools, raise the tools to rank 3 and select **Fuse tools**. This frees a tool slot and empowers the fusion. Harbinger signatures have no matching tool.
 
@@ -158,13 +160,13 @@ New creatures stop arriving when the commanders appear. Clear the Titan and its 
 
 In **Classic** and **Unbound**, each victory banks your rewards. Choose **Continue** to keep your loadout, refill health and refresh rerolls. In co-op the host can continue the current run or end it and keep the party together. Guests can read their own reports while the host decides. **Endless** starts the next cycle with remaining health and no break. After 10:00, all modes increase enemy durability and mark stationary pilots for increasingly dangerous strikes. Move clear of the warning circles.
 
-**Secret Titans.** Recruit all 20 original survivors, defeat a sector’s Titan in Classic or Unbound, then continue. Follow the **?** on screen to a distant recruit. The signal stays off the minimap. There is one playable Titan in each sector. When an eligible pilot finds it, everyone in the party who qualifies earns it. Titan powers take the first weapon and tool slots, carry a drawback and include automatic attacks. Use **E**, **X / Square** or the ability button above Dash to unleash the special when ready.
+**Secret Titans.** Recruit all 20 original survivors, defeat a sector’s Titan in Classic or Unbound on Easy, Normal or Hard, then continue. Follow the **?** on screen to a distant recruit. The signal stays off the minimap. There is one playable Titan in each sector. When an eligible pilot finds it, everyone in the party who qualifies earns it. Titan powers take the first weapon and tool slots, carry a drawback and include automatic attacks. Use **E**, **X / Square** or the ability button above Dash to unleash the special when ready.
 
 **Boss charges** track you until launch. Watch the brackets close around your pilot, then dodge across the lane as the rush begins. Once moving, the boss goes straight.
 
 **Cycle 2 and beyond.** Bosses move faster, hit harder and recover sooner. Watch for strikes ahead of you, even when circling. Once the ground lights up, change direction or cut across the circle.
 
-**Harbingers.** Survive to **30:00** in Classic or Unbound to face one of five random Harbingers. It replaces any unfinished boss encounter. Invest in movement, vitality, damage and attack speed in the Armory. Long fights give the Harbinger time to speed up and mark your route more often. Save a dash for its rushes. Defeat it to end the run and recruit it. Its Ascended weapon uses no slots. Fusing it in Unbound frees the other weapon’s slot, and the fusion stays free. Harbingers never interrupt Endless.
+**Harbingers.** Survive to **30:00** in Classic or Unbound to face one of five random Harbingers. It replaces any unfinished boss encounter. Invest in movement, vitality, damage and attack speed in the Armory. Long fights give the Harbinger time to speed up and mark your route more often. Save a dash for its rushes. Defeat it to end the run. On Easy, Normal or Hard, you also recruit it. Its Ascended weapon uses no slots. Fusing it in Unbound frees the other weapon’s slot, and the fusion stays free. Harbingers never interrupt Endless.
 
 Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one Sector Map owner enables drop and boss markers for the entire team. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. Red crowns track living bosses and Swarm Captains. Other markers show repairs, gravity wells, Armory boosts, discharges, discoveries, Sector Maps and both kinds of dropped caches. Coins, XP gems, ordinary enemies and loot inside buildings stay hidden.
 
@@ -205,7 +207,7 @@ The defeat screen stays open until you choose **View run report**. Each co-op pl
 
 In Classic and Endless, the gold **Fusion with** panel on level-up and cache cards shows the icon and name of a weapon or tool you already carry. **Pick to fuse** means the upgrade meets the last requirement. Each co-op player sees matches for their own gear.
 
-Defeat a rare bounty within 100 seconds to expand your loadout. Rare appearances become more likely as you level. Open **Run setup → Fusions** to track a recipe once both weapons and their matching tools are unlocked. Evolve both weapons from rank 5 with their matching tools at survivor level 12 or higher. Fuse the weapons to gain a special attack and free a weapon slot. Once both paired tools reach rank 3, fuse them to strengthen that attack and free a tool slot. Both rank 3 bonuses stay active. Choose **Later** to return to the decision from Pause or the guest party menu.
+Defeat a rare bounty within 100 seconds to expand your loadout. Rare appearances become more likely as you level. Open **Run setup → Fusions** to track a recipe once both weapons and their matching tools are unlocked. Evolve both rank 5 weapons with their matching tools at any survivor level. Fuse the weapons to gain a special attack and free a weapon slot. Once both paired tools reach rank 3, fuse them to strengthen that attack and free a tool slot. Both rank 3 bonuses stay active. Choose **Later** to return to the decision from Pause or the guest party menu.
 
 When only supplies remain, choose **Auto Select this** under a reward to repeat it for this run. New upgrades still prompt you. Each player can stop Auto Select in Pause or the guest party menu.
 
