@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 64 keeps your progress from Builds 47–63.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 65 keeps your progress from Builds 47–64.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
@@ -95,6 +95,14 @@ Each player chooses **Co-op**, picks a survivor and opens **Choose sector**. The
 **Play again together.** Select **Return to lobby** on your run report to keep the same party and room code. Each player can change survivors or buy Armory upgrades between runs. The host can change the sector, mode and difficulty. **Launch team** becomes available when everyone returns and qualifies for the selected sector and mode. A guest can choose **Leave party**. The host can choose **End party** to close the room.
 
 Everyone shares health, XP and loot. Each pilot uses their own Armory ranks and chooses their own upgrades, rerolls, bonus slots and fusions. The game waits for every connected pilot without a countdown. **Auto Select** repeats only the supplies you choose. A disconnected pilot follows the team.
+
+**Playing a healer.** Iona Pell and Mourne each have a Lifeline reserve. Excess healing from your abilities, weapons and tools fills it, up to 15 HP per player in the party. That gives each healer 15 HP solo or 60 HP in a party of four. Regeneration, repairs and pickups cannot fill it. Press E, X / Square or the Lifeline button above Dash to spend only what the team needs.
+
+**Iona Pell.** Vital Rhythm heals 2 HP, then 2 HP, then 6 HP. Aurora Burst echoes count as pulses. Iona keeps pulsing while the team needs healing, even away from enemies. Take Flux Reactor to pulse more often.
+
+**Mourne.** Stay close to enemies. Every 1.5 seconds, Tithe damages all foes inside the ring and heals 1 HP if it hits anything. Dealing 60 damage also heals 3 HP, with a 2-second cooldown. Phase Lens widens the ring. Marrow Tap heals 1, 2, 3, 4 or 5 HP by rank on every fourth cast against enemies. Spirit Feast keeps the 5 HP heal. Blood Vial adds 1 HP on the second cast of each four.
+
+**Healing the party.** Root Vial and Field Medicine strengthen even small heals over time. Each heal reaches the shared health bar once at any distance. With combat numbers on, look below your dash meter for team heals. The Healing tab credits the caster when HP is restored, including a separate row for Lifeline.
 
 When defenses overlap, a ready Eclipse Blade paired with Phase Lens gets priority on incoming bolts, followed by Ysa’s Dark Feast. A bolt can only be intercepted once. Each Eclipse Blade sweep that deflects one or more bolts heals the team for 3 HP before bonuses, up to the missing health. The green **PARRY** number shows the amount restored.
 
