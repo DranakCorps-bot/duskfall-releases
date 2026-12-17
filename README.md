@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 67 keeps your progress from Builds 47–66.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 68 keeps your progress from Builds 47–67.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
@@ -61,7 +61,7 @@ Select **Unbound** on the star chart for Classic rewards with a free choice of f
 2. Pick an unused Ascended weapon, then a partner. Preview the attack and elemental reaction. Choose **Change pair**, **Later** or **Fuse weapons**. Fusing keeps both attacks and frees one weapon slot.
 3. Choose two rank 3 tools to free a tool slot, even before you have the weapons. Fuse the same pair on both rows for the set bonus. Harbinger signatures have no matching tool.
 
-**Read the cards.** Unbound shows the next rank change, the Ascended attack and a possible fusion. Highlight a partner to see what the fusion does. Weapon previews explain the special attack and elemental reaction. Tool previews show the rank 3 effects you keep and any extra set bonus.
+**Read the cards.** Unbound shows the next rank change, the Ascended attack and a possible fusion. After picking your first weapon, highlight a partner to watch the fusion in combat. Move to another partner to compare attacks and elemental reactions. You can pause and resume the preview without committing to a pair. Tool previews show the rank 3 effects you keep and any extra set bonus.
 
 **Set match.** Once you fuse two weapons, look for the mint badge on their tools. The card names the other tool, its rank and the set bonus. When both tools reach rank 3, you can empower the weapons. Unbound only prompts you to fuse tools automatically for an existing weapon fusion.
 
@@ -258,9 +258,9 @@ Look below your health for blue countdowns and above your gear for violet run bo
 
 The defeat screen stays open until you choose **View run report**. Each co-op player can dismiss it independently. Release Dash and press again to confirm after a reward or results screen appears.
 
-The run report shows damage, DPS and time equipped for every weapon and tool. When you fuse a pair, the two original rows keep their totals. The fused row starts at that moment and includes both attacks and the fusion special. Use the arrows to see every row.
+The run report shows damage, DPS and time equipped for every weapon and tool. When you fuse a pair, the two original rows keep their totals. The fused row starts at that moment and includes both attacks and the fusion special. Select a column heading to sort across all pages. Select it again to reverse the order. The gold arrow shows the current direction.
 
-If anyone restores HP, the report also shows healing and HPS. Select **Healing** to rank sources by HP restored. Overkill and excess healing don’t count. Support tools leave credit with the attacks they improve. Survivor abilities, repairs, regeneration and other pickups use the full run time.
+If anyone restores HP, the report also shows healing and HPS. Select **Healing** to see only sources that restored HP. Overkill and excess healing don’t count. Support tools leave credit with the attacks they improve. Survivor abilities, repairs, regeneration and other pickups use the full run time.
 
 In co-op, select **Team** to cycle through players. At a Titan victory, the host can open **Combat stats** before deciding whether to continue. Continuing keeps the running totals.
 
