@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 59 keeps your progress from Builds 47–58.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 61 keeps your progress from Builds 47–59.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
@@ -245,7 +245,7 @@ Defeat a rare bounty within 100 seconds to expand your loadout. Rare appearances
 - Fuse two Ascended weapons to keep both attacks, add a special attack and free a weapon slot. Neither tool is required.
 - Fuse the two rank 3 tools to keep both bonuses and free a tool slot. Neither weapon is required.
 
-Complete the set by fusing the matching weapons and tools in either order. Both original weapons deal 20% more damage, the fusion attack recharges 15% faster and the fused tool unlocks its unique effect. For example, Twilight Seal adds a third execution cut to Dawn Requiem. Choose **Later** to return to the decision from Pause or the guest party menu.
+Complete the set by fusing the matching weapons and tools in either order. Both original weapons deal 20% more damage and the fused tool unlocks its unique effect. **+15% Fusion Attack Speed** makes the fusion’s special attack recharge 15% faster. For example, Twilight Seal adds a third execution cut to Dawn Requiem. Choose **Later** to return to the decision from Pause or the guest party menu.
 
 Dividend appears as a fourth supply when you have no weapon or tool upgrades available. Each pick adds 5% to future credits you earn this run. Three picks give +15%. The bonus carries through cycles, and you can check it on the HUD or in Pause. In co-op each pilot chooses independently. Bonus credits go into the shared total.
 
