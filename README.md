@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 62 keeps your progress from Builds 47–61.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 63 keeps your progress from Builds 47–62.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
@@ -65,7 +65,11 @@ Every weapon fusion in Unbound triggers one of **28 reactions** across seven ele
 
 ## Lifetime stats
 
-Select **Lifetime stats** on the main menu. **Overview** ranks your top three heroes by runs played and shows the weapon, tool and matching pair you carry most often. Pick a hero under **Heroes** to filter **Creatures** and **Arsenal**. Each item and matching weapon–tool pair counts once per run, even if you upgrade, fuse or continue. In co-op, eliminations belong to the team and gear belongs to your pilot.
+Select **Lifetime stats** on the main menu. **Overview** ranks your top three heroes by runs played and shows the weapon, tool and matching pair you carry most often.
+
+**Heroes** shows each hero’s share of tracked runs. Select any column heading to sort, then select it again to reverse the order. Choose a hero to filter **Creatures** and **Arsenal**.
+
+**Arsenal** shows a run count and percentage for each weapon, tool and matching pair. With a hero selected, percentages use only that hero’s runs. Hover over an item or highlight it with your controller or keyboard to see its effects and pairing details. Each item and pair counts once per run, even if you upgrade, fuse or continue. In co-op, eliminations belong to the team and gear belongs to your pilot.
 
 Select **Deadliest creature** or **Deadliest boss** on **Overview** to see who has ended the most runs. Under **Creatures**, switch between **Kills** and **Deaths** for all heroes or your selected hero. In co-op, the same final hit counts for each player. Build 53 starts tracking attackers. Earlier deaths and environmental hazards still count toward total deaths.
 
