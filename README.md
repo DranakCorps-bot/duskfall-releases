@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 57 keeps your progress from Builds 47–56.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 58 keeps your progress from Builds 47–57.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
@@ -174,23 +174,48 @@ Stronger foes drop larger clusters. Each cluster appears as one gem. Cyan gems g
 
 Enemies arrive more frequently and get tougher as the first two bounties approach. Leave space to dodge and keep upgrading after your first fusion.
 
-**Armory.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to thirteen. Weapon Racks and Tool Bays each have four ranks costing 600, 1,400, 2,800 and 4,800 credits. Start with four weapon slots and four tool slots. Each rank adds one slot to its own row, up to eight of each at the start of a run. Each pilot brings their own ranks.
+**Armory specialties**
+
+Choose Core, Specialties or Supplies in the Armory. The eight Specialties add 61 permanent ranks and cost 767,000 credits to max out. Each pilot brings their own purchases into co-op.
+
+| Specialty | Ranks | Per rank | 30-second team boost |
+|---|---:|---|---|
+| Chain reaction | 5 | +1 jump to another enemy | +2 jumps |
+| Salvo | 3 | +1 shot at half damage in supported volleys | +1 half-damage shot |
+| Penetration | 3 | Pierce 1 more enemy | Pierce 2 more enemies |
+| Field medicine | 10 | +3% healing | +50% healing |
+| Close combat | 10 | +4% damage and knockback within 160 units | +35% to both |
+| Longshot | 10 | +1 percentage point of critical chance beyond 235 units | +20 points at range |
+| Shatter | 10 | +5% damage to slowed or frozen enemies | +50% against those enemies |
+| Calibration | 10 | +1% weapon damage per rank of its matching tool | +10% per matching tool rank |
+
+**Chain reaction.** Try Rift Storm, Spore Bloom or Briar Swarm. Dynamo-3’s rods arc to targets outside the grid. Twin Pulsars switch from piercing to chaining when they ascend.
+
+**Salvo and Penetration.** Both work on Twin Pulsars before ascension, Frost Spire and Shard Fan. Salvo also adds shots to Starfall, Comet Disc, Wisp Flock and Dune Scarabs. Extra shots deal half damage, including their secondary hits.
+
+**Field medicine.** Repairs, regeneration, lifesteal and other heals benefit. Fractions carry over while hurt, so even repeated 1 HP heals improve. At rank 10 a 10 HP repair restores 13 HP, or 18 with the blue boost.
+
+**Calibration.** For example, rank 5 with a rank 3 Phase Lens gives Arc Blade +15% damage.
+
+**Prices.** Chain reaction costs 1,500, 4,500, 10,500, 22,500 and 42,000 credits. Salvo costs 7,500, 24,000 and 60,000. Penetration costs 2,500, 10,000 and 30,000. The other five use the standard ten-rank prices.
+
+**Supplies.** Tactical Array expands drafts from three cards to four and then five. Second Wind increases starting rerolls from three to thirteen. Weapon Racks and Tool Bays each have four ranks costing 600, 1,400, 2,800 and 4,800 credits. Start with four weapon slots and four tool slots. Each rank adds one slot to its own row, up to eight of each at the start of a run. Each pilot brings their own ranks.
 
 **Cryo Cell and dash protection.** Each Cryo Cell rank adds 0.15 seconds of protection after a hit and 0.06 seconds after a dash. Dash refunds leave at least 0.15 seconds between dash protection windows. Vix Ren’s extra half second applies only to the dash. A longer shield keeps its own timer.
 
-**New Armory upgrades.** Each rank of Dash Drive cuts dash cooldown by 2%. Damage Reduction reduces damage taken by 1.5% per rank. Area of Effect increases weapon radius by 2.5% per rank.
+**Core upgrades.** Each rank of Dash Drive cuts dash cooldown by 2%. Damage Reduction reduces damage taken by 1.5% per rank. Area of Effect increases weapon radius by 2.5% per rank.
 
 **Bounty windows** open at 03:00 and 06:30 and last 100 seconds each.
 
 **Swarms** arrive at 01:50, 05:20 and 08:50. Four waves surround the party over 15 seconds. Find the gap and watch for the gold-marked Swarm Captain. The Captain takes fresh aim between charges. Dodge across the second rush and use the 0.4-second recovery to pull away. Defeat it for a chest.
 
-**Regeneration** restores 1 HP per rank every 10 seconds of active play. All 13 standard upgrades have ten ranks. Ranks 1–5 still cost 300, 900, 1,800, 3,200 and 5,500 credits. Ranks 6–10 cost 8,200, 12,000, 17,500, 25,000 and 36,000 credits. In co-op, the pilot with the highest Regeneration rank heals the team once per interval with their own healing bonus. Full health never banks extra healing.
+**Regeneration** restores 1 HP per rank every 10 seconds of active play. Eighteen upgrades have ten ranks. Ranks 1–5 cost 300, 900, 1,800, 3,200 and 5,500 credits. Ranks 6–10 cost 8,200, 12,000, 17,500, 25,000 and 36,000 credits. In co-op, the pilot with the highest Regeneration rank heals the team once per interval with their own healing bonus. Full health never banks extra healing.
 
 **Earn extra slots.** Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets each pilot choose a slot to open early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to ten weapons and ten tools, plus a Harbinger’s free signature. After all four expansions, a rare bounty drops two chests, ten stacks of 25 base credits and 500–1,500 base XP. Rewards carry through later cycles of that run.
 
 **Building rewards.** Every tower or bunker you help destroy drops XP and can also drop credits. Each building rolls twice, even in a chain explosion. You can get both rewards at once. The whole party shares the effects and the two guarantees across cycles.
 
-- **5% chance of a timed boost.** You’ll see a blue boost by the 50th building since the last one. Each lasts 30 seconds of play. You can get double credits, double XP, +2 HP per second, +25% damage or weapon radius, +20% attack rate or move speed, or −25% damage taken or Dash cooldown. Different effects stack. Another copy refreshes the timer.
+- **5% chance of a timed boost.** You’ll see a blue boost by the 50th building since the last one. Each lasts 30 seconds of play and benefits the team. There are 23 possible effects. Double credits is a bonus alongside 22 Armory effects, including double XP for Insight. Weapon Racks and Tool Bays are permanent only. Different effects stack. Another copy refreshes the timer. Pause to check active boosts. Look for +40 max HP per pilot, +75% pickup range, double bonus loot chance, an extra choice (up to six), free rerolls or a guaranteed Resonance roll when eligible. The Armory shows the blue drop for each upgrade.
 - **1% chance of a run bonus.** You’ll see a violet star by the 150th building since the last building star. Find −12% Dash cooldown, +15% XP, +30% pickup range, +10% attack rate or −8% damage taken. Once all five are active or on the ground, each additional Power Core adds 5% weapon damage for the rest of the run.
 
 Look below your health for blue countdowns and above your gear for violet run bonuses. Pause to review both lists.
