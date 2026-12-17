@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 63 keeps your progress from Builds 47–62.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 64 keeps your progress from Builds 47–63.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
@@ -69,7 +69,7 @@ Select **Lifetime stats** on the main menu. **Overview** ranks your top three he
 
 **Heroes** shows each hero’s share of tracked runs. Select any column heading to sort, then select it again to reverse the order. Choose a hero to filter **Creatures** and **Arsenal**.
 
-**Arsenal** shows a run count and percentage for each weapon, tool and matching pair. With a hero selected, percentages use only that hero’s runs. Hover over an item or highlight it with your controller or keyboard to see its effects and pairing details. Each item and pair counts once per run, even if you upgrade, fuse or continue. In co-op, eliminations belong to the team and gear belongs to your pilot.
+**Arsenal** shows a run count and percentage for each weapon, tool and matching pair. Select **Name** for alphabetical order or **Usage** for the most frequent items first. Select the same heading again to reverse the order. With a hero selected, percentages use only that hero’s runs. Hover over an item or highlight it with your controller or keyboard to see its effects and pairing details. Each item and pair counts once per run, even if you upgrade, fuse or continue. In co-op, eliminations belong to the team and gear belongs to your pilot.
 
 Select **Deadliest creature** or **Deadliest boss** on **Overview** to see who has ended the most runs. Under **Creatures**, switch between **Kills** and **Deaths** for all heroes or your selected hero. In co-op, the same final hit counts for each player. Build 53 starts tracking attackers. Earlier deaths and environmental hazards still count toward total deaths.
 
@@ -96,7 +96,7 @@ Each player chooses **Co-op**, picks a survivor and opens **Choose sector**. The
 
 Everyone shares health, XP and loot. Each pilot uses their own Armory ranks and chooses their own upgrades, rerolls, bonus slots and fusions. The game waits for every connected pilot without a countdown. **Auto Select** repeats only the supplies you choose. A disconnected pilot follows the team.
 
-When defenses overlap, a ready Eclipse Blade gets priority on incoming bolts, followed by Ysa’s Dark Feast. A bolt can only be intercepted once. Each Eclipse Blade sweep that deflects one or more bolts heals the team for 3 HP before bonuses, up to the missing health. The green **PARRY** number shows the amount restored.
+When defenses overlap, a ready Eclipse Blade paired with Phase Lens gets priority on incoming bolts, followed by Ysa’s Dark Feast. A bolt can only be intercepted once. Each Eclipse Blade sweep that deflects one or more bolts heals the team for 3 HP before bonuses, up to the missing health. The green **PARRY** number shows the amount restored.
 
 Co-op needs an internet connection and uses PeerJS and WebRTC. Your pilot stays centered with no overhead name. Teammates have color-coded names such as Player 2 and Player 3. You can roam freely in the same sector. The minimap tracks connected teammates from the start. Expand it with **Tab**, **View / Select** or a click to see each pilot’s direction and distance. Guests draw the battlefield locally. If a view falls out of sync, the host streams a separate game view centered on that guest's pilot. Guests can check the graphics mode and round-trip time in the party menu during play. Network filtering can prevent connections. Solo works offline.
 
@@ -255,7 +255,9 @@ Defeat a rare bounty within 100 seconds to expand your loadout. Rare appearances
 - Fuse two Ascended weapons to keep both attacks, add a special attack and free a weapon slot. Neither tool is required.
 - Fuse the two rank 3 tools to keep both bonuses and free a tool slot. Neither weapon is required.
 
-Complete the set by fusing the matching weapons and tools in either order. Both original weapons deal 20% more damage and the fused tool unlocks its unique effect. **+15% Fusion Attack Speed** makes the fusion’s special attack recharge 15% faster. For example, Twilight Seal adds a third execution cut to Dawn Requiem. Choose **Later** to return to the decision from Pause or the guest party menu.
+Tool upgrades show the total bonus at the offered rank. For example, rank 2 Phase Lens gives 18% weapon radius in total. One-time benefits like repairs and rerolls apply once per pick.
+
+Complete the set by fusing the matching weapons and tools in either order. Both original weapons deal 20% more damage and the fused tool unlocks its unique effect. **+15% Fusion Attack Speed** makes the fusion’s special attack recharge 15% faster. For example, Twilight Seal adds a third execution cut to Dawn Requiem. In Unbound, a matching set also increases elemental reaction damage by 25%. Choose **Later** to return to the decision from Pause or the guest party menu.
 
 Dividend appears as a fourth supply when you have no weapon or tool upgrades available. Each pick adds 5% to future credits you earn this run. Three picks give +15%. The bonus carries through cycles, and you can check it on the HUD or in Pause. In co-op each pilot chooses independently. Bonus credits go into the shared total.
 
