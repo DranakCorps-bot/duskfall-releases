@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 58 keeps your progress from Builds 47–57.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 59 keeps your progress from Builds 47–58.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
@@ -53,13 +53,15 @@ Recruit **10 of the 20 original survivors** to unlock Unbound. Your free first p
 
 Select **Unbound** on the star chart for Classic rewards with a free choice of fusion partners. Classic and Endless keep the 15 standard recipes. Unbound offers **885 possible pairs**, including those 15. You can combine any two of the 30 regular weapons or pair one with your playable boss’s signature.
 
-1. Evolve each rank 5 weapon with its matching tool at any survivor level. Boss signatures start Ascended.
+1. At rank 5, ascend with the matching tool or any other unfused weapon in Unbound. Boss signatures start Ascended.
 2. Pick an unused Ascended weapon, then a partner. Preview the attack and elemental reaction. Choose **Change pair**, **Later** or **Fuse weapons**. Fusing keeps both attacks and frees one weapon slot.
-3. If both weapons have matching tools, raise the tools to rank 3 and select **Fuse tools**. This frees a tool slot and empowers the fusion. Harbinger signatures have no matching tool.
+3. Choose two rank 3 tools to free a tool slot, even before you have the weapons. Fuse the same pair on both rows for the set bonus. Harbinger signatures have no matching tool.
 
-Every fusion in Unbound triggers one of **28 reactions** across seven elements. Try pairing two Frost weapons, Frost Spire and Rime Drill, for **Absolute Zero**. It freezes the pack and fires explosive shards that can hit bosses.
+In Unbound you can also choose any two unfused rank 3 tools. Check the preview before committing. A different pairing still frees a slot, but the mismatched set cannot become empowered this run. Only weapon fusions add discoveries to the Field Guide.
 
-**Field guide → Fusions → Unbound** records only the pairs you fuse in this mode. Use **Filter by weapon** to find a favorite, then **Track fusion** to aim for it again. **Standard** lists the 15 fixed recipes.
+Every weapon fusion in Unbound triggers one of **28 reactions** across seven elements. Try pairing two Frost weapons, Frost Spire and Rime Drill, for **Absolute Zero**. It freezes the pack and fires explosive shards that can hit bosses.
+
+**Field guide → Fusions → Unbound** records only the weapon pairs you fuse in this mode. Use **Filter by weapon** to find a favorite, then **Track fusion** to aim for it again. **Standard** lists the 15 fixed recipes.
 
 ## Lifetime stats
 
@@ -92,7 +94,7 @@ Everyone shares health, XP and loot. Each pilot uses their own Armory ranks and 
 
 When defenses overlap, a ready Eclipse Blade gets priority on incoming bolts, followed by Ysa’s Dark Feast. A bolt can only be intercepted once. Each Eclipse Blade sweep that deflects one or more bolts heals the team for 3 HP before bonuses, up to the missing health. The green **PARRY** number shows the amount restored.
 
-Co-op needs an internet connection and uses PeerJS and WebRTC. Each player sees their own pilot centered and marked **YOU**. You can roam freely in the same sector. The minimap tracks connected teammates from the start. Expand it with **Tab**, **View / Select** or a click to see each pilot’s direction and distance. Guests draw the battlefield locally. If a view falls out of sync, the host streams a separate game view centered on that guest's pilot. Guests can check the graphics mode and round-trip time in the party menu during play. Network filtering can prevent connections. Solo works offline.
+Co-op needs an internet connection and uses PeerJS and WebRTC. Your pilot stays centered with no overhead name. Teammates have color-coded names such as Player 2 and Player 3. You can roam freely in the same sector. The minimap tracks connected teammates from the start. Expand it with **Tab**, **View / Select** or a click to see each pilot’s direction and distance. Guests draw the battlefield locally. If a view falls out of sync, the host streams a separate game view centered on that guest's pilot. Guests can check the graphics mode and round-trip time in the party menu during play. Network filtering can prevent connections. Solo works offline.
 
 ## Start a run
 
@@ -176,7 +178,7 @@ Enemies arrive more frequently and get tougher as the first two bounties approac
 
 **Armory specialties**
 
-Choose Core, Specialties or Supplies in the Armory. The eight Specialties add 61 permanent ranks and cost 767,000 credits to max out. Each pilot brings their own purchases into co-op.
+Choose Core, Specialties or Supplies in the Armory. The eight Specialties add 61 permanent ranks and cost 767,000 credits to max out. Each pilot brings their own purchases into co-op. Highlight a specialty to see affected weapons, Ascended forms, abilities and conditions. You can inspect maxed upgrades too. On touchscreens, tap a specialty to inspect it and tap its price to buy.
 
 | Specialty | Ranks | Per rank | 30-second team boost |
 |---|---:|---|---|
@@ -189,9 +191,11 @@ Choose Core, Specialties or Supplies in the Armory. The eight Specialties add 61
 | Shatter | 10 | +5% damage to slowed or frozen enemies | +50% against those enemies |
 | Calibration | 10 | +1% weapon damage per rank of its matching tool | +10% per matching tool rank |
 
-**Chain reaction.** Try Rift Storm, Spore Bloom or Briar Swarm. Dynamo-3’s rods arc to targets outside the grid. Twin Pulsars switch from piercing to chaining when they ascend.
+**Chain reaction.** Rift Storm, Lightning Rods, Spore Bloom, Thorn Lash, Chainstorm and Briar Swarm gain jumps. Warden Pod needs Link Relay. Twin Pulsars chain only after ascending to Helios Battery. Regrowth, Split Spectrum, Conductive Ice, Overload and Heartstarter also benefit.
 
-**Salvo and Penetration.** Both work on Twin Pulsars before ascension, Frost Spire and Shard Fan. Salvo also adds shots to Starfall, Comet Disc, Wisp Flock and Dune Scarabs. Extra shots deal half damage, including their secondary hits.
+**Salvo.** Twin Pulsars, Starfall, Comet Disc, Frost Spire, Shard Fan, Wisp Flock and Dune Scarabs gain shots. Running Fire and Spiral Step also benefit. Extra shots deal half damage, including secondary hits.
+
+**Penetration.** Use Twin Pulsars before ascension, Frost Spire, Shard Fan or Echo Twins. The extra hits also apply to Running Fire, Spiral Step and False Trail.
 
 **Field medicine.** Repairs, regeneration, lifesteal and other heals benefit. Fractions carry over while hurt, so even repeated 1 HP heals improve. At rank 10 a 10 HP repair restores 13 HP, or 18 with the blue boost.
 
@@ -204,6 +208,10 @@ Choose Core, Specialties or Supplies in the Armory. The eight Specialties add 61
 **Cryo Cell and dash protection.** Each Cryo Cell rank adds 0.15 seconds of protection after a hit and 0.06 seconds after a dash. Dash refunds leave at least 0.15 seconds between dash protection windows. Vix Ren’s extra half second applies only to the dash. A longer shield keeps its own timer.
 
 **Core upgrades.** Each rank of Dash Drive cuts dash cooldown by 2%. Damage Reduction reduces damage taken by 1.5% per rank. Area of Effect increases weapon radius by 2.5% per rank.
+
+The main clock shows total run time. The line below counts down to the next scheduled event. During an untimed boss fight it names the fight until the next arrival has a fixed time.
+
+DPS and HPS beside your health show your own damage and healing per second over the last 10 seconds of play. Pauses and upgrade screens freeze both averages. Overkill, damage to buildings and healing beyond full health don’t count.
 
 **Bounty windows** open at 03:00 and 06:30 and last 100 seconds each.
 
@@ -232,7 +240,14 @@ The defeat screen stays open until you choose **View run report**. Each co-op pl
 
 In Classic and Endless, the gold **Fusion with** panel on level-up and cache cards shows the icon and name of a weapon or tool you already carry. **Pick to fuse** means the upgrade meets the last requirement. Each co-op player sees matches for their own gear.
 
-Defeat a rare bounty within 100 seconds to expand your loadout. Rare appearances become more likely as you level. Open **Run setup → Fusions** to track a recipe once both weapons and their matching tools are unlocked. Evolve both rank 5 weapons with their matching tools at any survivor level. Fuse the weapons to gain a special attack and free a weapon slot. Once both paired tools reach rank 3, fuse them to strengthen that attack and free a tool slot. Both rank 3 bonuses stay active. Choose **Later** to return to the decision from Pause or the guest party menu.
+Defeat a rare bounty within 100 seconds to expand your loadout. Rare appearances become more likely as you level. Open **Run setup → Fusions** to track a recipe once both weapons and their matching tools are unlocked. At rank 5, a weapon can ascend with its matching tool or its unfused partner weapon at any rank. In Unbound, any other unfused weapon works as the partner.
+
+- Fuse two Ascended weapons to keep both attacks, add a special attack and free a weapon slot. Neither tool is required.
+- Fuse the two rank 3 tools to keep both bonuses and free a tool slot. Neither weapon is required.
+
+Complete the set by fusing the matching weapons and tools in either order. Both original weapons deal 20% more damage, the fusion attack recharges 15% faster and the fused tool unlocks its unique effect. For example, Twilight Seal adds a third execution cut to Dawn Requiem. Choose **Later** to return to the decision from Pause or the guest party menu.
+
+Dividend appears as a fourth supply when you have no weapon or tool upgrades available. Each pick adds 5% to future credits you earn this run. Three picks give +15%. The bonus carries through cycles, and you can check it on the HUD or in Pause. In co-op each pilot chooses independently. Bonus credits go into the shared total.
 
 When only supplies remain, choose **Auto Select this** under a reward to repeat it for this run. New upgrades still prompt you. Each player can stop Auto Select in Pause or the guest party menu.
 
