@@ -4,9 +4,9 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 75 keeps your progress from Builds 47–74.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 76 keeps your progress from Builds 47–75.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
-**New in Build 75.** Credit Cores add 5% to the team’s future credits per pickup. The five violet building bonuses now stack, too. Repeats add half the first bonus. Open Pause to check ranks and totals.
+**New in Build 76.** Choose Classic or Endless on the star chart, then switch **Unbound** on or off. Crowds grow after the first three minutes. Endless adds enemies faster and keeps building pressure across Titan fights.
 
 **Kael Vorr and Mourne** keep running as they attack. On supported graphics hardware, their new 3D models appear in both combat previews and runs. Kael carries his blade forward and up. Marrow Tap follows Mourne's casting hand. Turn on **Reduced effects** for the original character art.
 
@@ -53,13 +53,13 @@ Open **Difficulty** on the star chart, choose **Easy**, **Normal**, **Hard** or 
 
 In co-op, the host’s difficulty applies to the whole team. The rates apply once to each shared gain.
 
-**Boss recruitment.** Recruit playable Titans and Harbingers on Easy, Normal or Hard in Classic or Unbound. Custom still awards Cycle 1 and Cycle 2 survivors and records your victories. You keep all other progression and can play any boss you already recruited.
+**Boss recruitment.** Recruit playable Titans and Harbingers on Easy, Normal or Hard in Classic. Custom still awards Cycle 1 and Cycle 2 survivors and records your victories. You keep all other progression and can play any boss you already recruited.
 
 ## Unbound
 
 Recruit **10 of the 20 original survivors** to unlock Unbound. Your free first pick counts. Cycle 2 recruits and playable bosses do not count. In co-op, every pilot must unlock Unbound.
 
-Select **Unbound** on the star chart for Classic rewards with a free choice of fusion partners. Classic and Endless keep the 15 standard recipes. Unbound offers **885 possible pairs**, including those 15. You can combine any two of the 30 regular weapons or pair one with your playable boss’s signature.
+Choose **Classic** or **Endless** on the star chart. Turn on **Unbound** to fuse any two Ascended weapons or any two rank 3 tools. Your choice stays on when you switch modes. With Unbound off, you have 15 standard recipes. With it on, you have **885 possible pairs**, including those 15. You can combine any two of the 30 regular weapons or pair one with your playable boss’s signature.
 
 1. At rank 5, ascend with the matching tool or any other unfused weapon in Unbound. Boss signatures start Ascended.
 2. Pick an unused Ascended weapon, then a partner. Preview the attack and elemental reaction. Choose **Change pair**, **Later** or **Fuse weapons**. Fusing keeps both attacks and frees one weapon slot.
@@ -73,7 +73,7 @@ Select **Unbound** on the star chart for Classic rewards with a free choice of f
 
 Every weapon fusion in Unbound triggers one of **28 reactions** across seven elements. Try pairing two Frost weapons, Frost Spire and Rime Drill, for **Absolute Zero**. It freezes the pack and fires explosive shards that can hit bosses.
 
-**Field guide → Fusions → Unbound** records only the weapon pairs you fuse in this mode. Use **Filter by weapon** to find a favorite, then **Track fusion** to aim for it again. **Standard** lists the 15 fixed recipes.
+**Field guide → Fusions → Unbound** records only the weapon pairs you fuse with Unbound on. Use **Filter by weapon** to find a favorite, then **Track fusion** to aim for it again. **Standard** lists the 15 fixed recipes.
 
 ## Lifetime stats
 
@@ -126,7 +126,7 @@ Choose your first survivor for free from the 20 originals. Once you confirm your
 
 **Preview a survivor.** Click a portrait or move the highlight with the D-pad. Switch between **Base**, **Ascended** and **Fusion** with **Q / E**, **LB / RB** or the tabs under the preview. Select **Fusion partner** to see the other survivor’s gear. Boss previews appear once you recruit them.
 
-**Review unlocks.** Select a new recruit’s card after a Classic or Unbound victory to see their gear in action. You can also reopen previews from **Unlocked** in the run report.
+**Review unlocks.** Select a new recruit’s card after a Classic victory to see their gear in action. You can also reopen previews from **Unlocked** in the run report.
 
 **Ember Reach and Rime Station are open from the start.** Win in Rime Station to open The Crucible, even if you have yet to beat Ember Reach. From there, each victory opens the next sector. Every co-op player needs access to the selected sector.
 
@@ -147,9 +147,9 @@ Defeat the commanders at 10:00, then beat the sector’s Titan and its allies in
 | Abyssal Vault | Lantern Maw | Ysa Venn and Iona Pell | Tidal Collapse |
 | Crown of Ash | Ashen Sovereign | Rook Mar and Astrid Rei | Riftquake |
 
-### Cycle 2 in Classic and Unbound
+### Cycle 2 in Classic
 
-After the first victory, choose **Continue**. Defeat the commanders at **20:00**, then the second Titan and its allies to earn that sector’s third recruit. Endless victories still earn both original recruits. Classic and Unbound award the third.
+After the first victory, choose **Continue**. Defeat the commanders at **20:00**, then the second Titan and its allies to earn that sector’s third recruit. Endless victories still earn both original recruits. The third requires Classic, with or without Unbound.
 
 The **Survivors** tab shows all 30 survivors, including the 10 Cycle 2 recruits. Select any portrait to preview their gear and fusion partner. The **Bosses** tab tracks the 15 playable bosses separately. Recruit both survivors in a pair to unlock their full recipe. Each survivor brings a weapon and unlocks a matching tool for upgrades.
 
@@ -172,7 +172,7 @@ The **Survivors** tab shows all 30 survivors, including the 10 Cycle 2 recruits.
 
 **Sahra Veil and Nym Orr** combine Sun Swarm and Hollow Star for **Eclipse Swarm**. Shadow scarabs burst and send out two widening waves of darkness. Scarab Seal adds a third wave.
 
-**Choose sector** opens the star chart. Each world tracks Cycle 1, Cycle 2 and Harbinger victories separately. Classic and Unbound share these marks.
+**Choose sector** opens the star chart. Each world tracks Cycle 1, Cycle 2 and Harbinger victories separately. These marks apply whether Unbound is on or off.
 
 **Compare upgrades.** Hover over a card or highlight it with the keyboard or controller. Weapons show a silent preview of the offered rank. Tools compare their current and next bonuses. The forge previews the fusion. Browsing does not choose the card.
 
@@ -182,17 +182,19 @@ The run clock sets the schedule for every difficulty. Swarms and bounty windows 
 
 New creatures stop arriving when the commanders appear. Clear the Titan and its escorts to resume regular waves in the next cycle. The Harbinger also stops new arrivals. Creatures already on the field keep fighting, and timed bounties still have crowds.
 
-**Sector Titans.** Defeat the commanders to awaken a different three-phase Titan in each of the ten sectors. Clear the Titan and its allies to win. Check **Field guide → Bosses** for each Titan’s attack pattern and dodge tips. Classic and Unbound victories show your rewards and any new recruits before the run report. Endless displays a brief victory banner during play.
+**Sector Titans.** Defeat the commanders to awaken a different three-phase Titan in each of the ten sectors. Clear the Titan and its allies to win. Check **Field guide → Bosses** for each Titan’s attack pattern and dodge tips. Classic victories show your rewards and any new recruits before the run report. Endless displays a brief victory banner during play.
 
-In **Classic** and **Unbound**, each victory banks your rewards. Choose **Continue** to keep your loadout, refill health and refresh rerolls. In co-op the host can continue the current run or end it and keep the party together. Guests can read their own reports while the host decides. **Endless** starts the next cycle with remaining health and no break. After 10:00, all modes increase enemy durability and mark stationary pilots for increasingly dangerous strikes. Move clear of the warning circles.
+In **Classic**, each victory banks your rewards. Choose **Continue** to keep your loadout, refill health and refresh rerolls. In co-op the host can continue the current run or end it and keep the party together. Guests can read their own reports while the host decides. **Endless** starts the next cycle with remaining health and no break. Unbound keeps the selected mode’s checkpoints, rewards and boss rules. After 10:00, both modes increase enemy durability and mark stationary pilots for increasingly dangerous strikes. Move clear of the warning circles.
 
-**Secret Titans.** Recruit all 20 original survivors, defeat a sector’s Titan in Classic or Unbound on Easy, Normal or Hard, then continue. Follow the **?** on screen to a distant recruit. The signal stays off the minimap. There is one playable Titan in each sector. When an eligible pilot finds it, everyone in the party who qualifies earns it. Titan powers take the first weapon and tool slots, carry a drawback and include automatic attacks. Use **E**, **X / Square** or the ability button above Dash to unleash the special when ready.
+**Growing crowds.** After 3:00, more enemies arrive between fights and the largest packs get bigger. After a Titan falls, the spawn rate picks up where the run clock left off. Endless keeps adding pressure past 30:00, with a limit on the number of enemies alive at once. Commanders, Titans and Harbingers still pause new arrivals.
+
+**Secret Titans.** Recruit all 20 original survivors, defeat a sector’s Titan in Classic on Easy, Normal or Hard, then continue. Follow the **?** on screen to a distant recruit. The signal stays off the minimap. There is one playable Titan in each sector. When an eligible pilot finds it, everyone in the party who qualifies earns it. Titan powers take the first weapon and tool slots, carry a drawback and include automatic attacks. Use **E**, **X / Square** or the ability button above Dash to unleash the special when ready.
 
 **Boss charges** track you until launch. Watch the brackets close around your pilot, then dodge across the lane as the rush begins. Once moving, the boss goes straight.
 
 **Cycle 2 and beyond.** Bosses move faster, hit harder and recover sooner. Watch for strikes ahead of you, even when circling. Once the ground lights up, change direction or cut across the circle.
 
-**Harbingers.** Survive to **30:00** in Classic or Unbound to face one of five random Harbingers. It replaces any unfinished boss encounter. Invest in movement, vitality, damage and attack speed in the Armory. Long fights give the Harbinger time to speed up and mark your route more often. Save a dash for its rushes. Defeat it to end the run. On Easy, Normal or Hard, you also recruit it. Its Ascended weapon uses no slots. Fusing it in Unbound frees the other weapon’s slot, and the fusion stays free. Harbingers never interrupt Endless.
+**Harbingers.** Survive to **30:00** in Classic to face one of five random Harbingers. It replaces any unfinished boss encounter. Invest in movement, vitality, damage and attack speed in the Armory. Long fights give the Harbinger time to speed up and mark your route more often. Save a dash for its rushes. Defeat it to end the run. On Easy, Normal or Hard, you also recruit it. Its Ascended weapon uses no slots. Fusing it in Unbound frees the other weapon’s slot, and the fusion stays free. Harbingers never interrupt Endless.
 
 Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one Sector Map owner enables drop and boss markers for the entire team. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. Red crowns track living bosses and Swarm Captains. Other markers show repairs, gravity wells, Armory boosts, discharges, discoveries, Sector Maps and both kinds of dropped caches. Coins, XP gems, ordinary enemies and loot inside buildings stay hidden.
 
@@ -286,7 +288,7 @@ If anyone restores HP, the report also shows healing and HPS. Select **Healing**
 
 In co-op, select **Team** to cycle through players. At a Titan victory, the host can open **Combat stats** before deciding whether to continue. Continuing keeps the running totals.
 
-In Classic and Endless, the gold **Fusion with** panel on level-up and cache cards shows the icon and name of a weapon or tool you already carry. **Pick to fuse** means the upgrade meets the last requirement. Each co-op player sees matches for their own gear.
+With Unbound off, the gold **Fusion with** panel on level-up and cache cards shows the icon and name of a weapon or tool you already carry. **Pick to fuse** means the upgrade meets the last requirement. Each co-op player sees matches for their own gear.
 
 Defeat a rare bounty within 100 seconds to expand your loadout. Rare appearances become more likely as you level. Open **Run setup → Fusions** to track a recipe once both weapons and their matching tools are unlocked. At rank 5, a weapon can ascend with its matching tool or its unfused partner weapon at any rank. In Unbound, any other unfused weapon works as the partner.
 
