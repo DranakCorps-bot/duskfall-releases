@@ -4,7 +4,9 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 74 keeps your progress from Builds 47–73.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 75 keeps your progress from Builds 47–74.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+
+**New in Build 75.** Credit Cores add 5% to the team’s future credits per pickup. The five violet building bonuses now stack, too. Repeats add half the first bonus. Open Pause to check ranks and totals.
 
 **Kael Vorr and Mourne** keep running as they attack. On supported graphics hardware, their new 3D models appear in both combat previews and runs. Kael carries his blade forward and up. Marrow Tap follows Mourne's casting hand. Turn on **Reduced effects** for the original character art.
 
@@ -249,10 +251,22 @@ All ten sectors have raised terrain on supported graphics hardware. Watch for tr
 
 All cover breaks. Fragments scatter in the direction of impact and stay where they land for the rest of the run. You can walk over them. Ordinary creatures recoil when hit. Bosses and Swarm Captains hold their ground during attacks.
 
-**Building rewards.** Every tower or bunker you help destroy drops XP and can also drop credits. Each tower and bunker rolls twice, even in a chain explosion. You can get both rewards at once. The whole party shares the effects and the two guarantees across cycles.
+**Building rewards.** Every tower or bunker you help destroy drops XP and can also drop credits. Timed boosts and violet stars roll independently, even in a chain explosion. The whole party shares their effects and progress toward each guaranteed drop across cycles.
 
 - **5% chance of a timed boost.** You’ll see a blue boost by the 50th tower or bunker since the last one. Each lasts 30 seconds of play and benefits the team. There are 23 possible effects. Double credits is a bonus alongside 22 Armory effects, including double XP for Insight. Weapon Racks and Tool Bays are permanent only. Different effects stack. Another copy refreshes the timer. Pause to check active boosts. Look for +40 max HP per pilot, +75% pickup range, double bonus loot chance, an extra choice (up to six), free rerolls or a guaranteed Resonance roll when eligible. The Armory shows the blue drop for each upgrade.
-- **1% chance of a run bonus.** You’ll see a violet star by the 150th building since the last building star. Find −12% Dash cooldown, +15% XP, +30% pickup range, +10% attack rate or −8% damage taken. Once all five are active or on the ground, each additional Power Core adds 5% weapon damage for the rest of the run.
+- **Violet stars.** Each building has a 1% chance to drop a star, guaranteed by the 150th building. The first five bonuses are different. Each starts at full strength, and repeats add half the original amount. Pause to see the team’s ranks and totals.
+
+| Building bonus | First pickup | Each repeat |
+|---|---:|---:|
+| Rescued Engineer | −12% Dash cooldown | −6% |
+| Data Archive | +15% XP | +7.5% |
+| Gravity Relay | +30% pickup range | +15% |
+| Rapid Loader | +10% attack rate | +5% |
+| Reactive Weave | −8% damage taken | −4% |
+
+Once all five bonuses are active or on the ground, each building rolls separately for a core and a repeat star. Each has its own 1% chance and 150-building guarantee. You can get both from one building. A core is equally likely to be a **Power Core** (+5% weapon damage) or **Credit Core** (+5% future credits). Each core adds the full 5% to its own bonus every time. Credit Cores multiply each pilot’s Dividend bonus. Two of each turn 100 base credits into 121.
+
+Ranks carry through cycles and reset on a new run. Dash cooldown and damage taken reductions from stars stop at 96%. Dash always leaves a brief gap after its protection ends. Once a bonus reaches its limit, repeat stars roll from the remaining bonuses.
 
 Look below your health for blue countdowns and above your gear for violet run bonuses. Pause to review both lists.
 
