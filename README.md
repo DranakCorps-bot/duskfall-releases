@@ -4,11 +4,13 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 77 keeps your progress from Builds 47–76.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 78 keeps your progress from Builds 47–77.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
-**New in Build 77.** Switch on **Fast Mode 2×** beside Unbound on the star chart to reach 30:00 in 15 minutes of active play. It works from your first run in Classic or Endless, with or without Unbound.
+**New in Build 78.** All 45 playable characters, 31 bosses and 18 other enemies now move and attack in 3D on supported hardware. Watch a Harbinger attack in the Field Guide, then try the same model as a recruit. Keep moving while you attack. The new animations leave your speed unchanged.
 
-**Kael Vorr and Mourne** keep running as they attack. On supported graphics hardware, their new 3D models appear in both combat previews and runs. Kael carries his blade forward and up. Marrow Tap follows Mourne's casting hand. Turn on **Reduced effects** for the original character art.
+Switch on **Fast Mode 2×** beside Unbound on the star chart to reach 30:00 in 15 minutes of active play. It works from your first run in Classic or Endless, with or without Unbound.
+
+Solo play, co-op, character cards and combat previews share the same animated models. Turn on **Reduced effects** for the original character art. Devices without hardware WebGL 2 use that artwork automatically.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
