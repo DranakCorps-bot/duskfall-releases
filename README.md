@@ -4,9 +4,11 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 82 keeps your progress from Builds 47–81.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 83 keeps your progress from Builds 47–82.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
-**New in Build 82.** In 3D, each character carries their signature weapon and equips their paired tool when you pick it up. Khar swings a long-handled scythe, Nyra fires both pistols, and Dynamo throws spear-shaped lightning rods. Watch for Minn’s winged Wardens and Kestrel Prime’s diving attacks.
+**New in Build 83.** Tor tips a sloshing crucible with both hands. Pyre, Sahra and Oren throw overhand, and Jax hurls his Photon Lance like a javelin. Rook, Iskra, Zeph and Sira turn into their attacks. Minn points out a target for the Wardens. Aar runs empty-handed inside his Solar Array. Astrid’s gates now open into swirling black holes.
+
+Choose 3D in Settings to see the new character animations in combat and previews. Pick up a paired tool to see it on your character. Khar swings a long-handled scythe, Nyra fires both pistols, and Dynamo throws spear-shaped lightning rods. Watch for Minn’s winged Wardens and Kestrel Prime’s diving attacks.
 
 **Rescue an ally.** Break cover for a chance to bring another character into battle for 30 seconds with a fully ascended weapon. The game picks a character you haven’t recruited yet, or a random reserve if everyone is unlocked. The rescue is temporary. In co-op, the ally follows the nearest player and uses that player’s unlocks. Everyone should reopen the game online before joining a party.
 
