@@ -4,9 +4,14 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 84 keeps your progress from Builds 47–83.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 85 keeps your progress from Builds 47–84.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
-**New in Build 84.** All 45 playable characters now face their targets for directed attacks. Jax draws a long Photon Lance back over his shoulder and throws it like a javelin. Astrid opens swirling rifts in the ground with stars and clouds of light inside.
+**New in Build 85**
+
+- Every sector, Titan and Harbinger has its own score. Each of the three Captain waves has a different theme arranged for the current sector. Defeat a Captain or finish a Titan encounter to resume the zone score. Harbinger fights lead straight into the end music.
+- Repeat a Classic cycle and keep playing through the “Cycle Complete!” notice. You still bank rewards and recover health. The victory screen stays for a first clear on that map, including a teammate’s first clear, and after a Harbinger fight.
+- Look for different symbols on the ground and the Sector Map. Circles mark timed boosts and diamonds mark bonuses for the rest of the run. Pickup notices show what you gained and who you rescued.
+- Hills and valleys stand out more in all ten sectors. Bosses and survivors have more detailed 3D armor, faces and silhouettes based on the original artwork. Minn runs with both hands free while his Wardens attack.
 
 **Armory bonuses** are on by default. Switch **Armory** off on the sector screen to try a run without purchased upgrades. Your purchases stay saved and you can still collect buffs during the run. The host sets this for the whole party. The setting stays locked during play and carries over to your next run until you change it.
 
