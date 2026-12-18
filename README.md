@@ -4,9 +4,11 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 83 keeps your progress from Builds 47–82.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 84 keeps your progress from Builds 47–83.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
-**New in Build 83.** Tor tips a sloshing crucible with both hands. Pyre, Sahra and Oren throw overhand, and Jax hurls his Photon Lance like a javelin. Rook, Iskra, Zeph and Sira turn into their attacks. Minn points out a target for the Wardens. Aar runs empty-handed inside his Solar Array. Astrid’s gates now open into swirling black holes.
+**New in Build 84.** All 45 playable characters now face their targets for directed attacks. Jax draws a long Photon Lance back over his shoulder and throws it like a javelin. Astrid opens swirling rifts in the ground with stars and clouds of light inside.
+
+**Armory bonuses** are on by default. Switch **Armory** off on the sector screen to try a run without purchased upgrades. Your purchases stay saved and you can still collect buffs during the run. The host sets this for the whole party. The setting stays locked during play and carries over to your next run until you change it.
 
 Choose 3D in Settings to see the new character animations in combat and previews. Pick up a paired tool to see it on your character. Khar swings a long-handled scythe, Nyra fires both pistols, and Dynamo throws spear-shaped lightning rods. Watch for Minn’s winged Wardens and Kestrel Prime’s diving attacks.
 
