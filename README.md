@@ -4,13 +4,13 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 78 keeps your progress from Builds 47–77.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 79 keeps your progress from Builds 47–78.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
-**New in Build 78.** All 45 playable characters, 31 bosses and 18 other enemies now move and attack in 3D on supported hardware. Watch a Harbinger attack in the Field Guide, then try the same model as a recruit. Keep moving while you attack. The new animations leave your speed unchanged.
+**New in Build 79.** All ten sectors have gentle hills and valleys, from rolling sand dunes to shallow slopes on metal decks. On supported hardware, **Reduced effects** now keeps the terrain and 3D models in runs and combat previews. Movement speed, attack range and hit detection stay the same on slopes.
 
 Switch on **Fast Mode 2×** beside Unbound on the star chart to reach 30:00 in 15 minutes of active play. It works from your first run in Classic or Endless, with or without Unbound.
 
-Solo play, co-op, character cards and combat previews share the same animated models. Turn on **Reduced effects** for the original character art. Devices without hardware WebGL 2 use that artwork automatically.
+Solo play, co-op, character cards and combat previews share the same animated models. Devices without hardware WebGL 2 use the original character art and flat ground.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
@@ -255,7 +255,7 @@ DPS and HPS beside your health show your own damage and healing per second over 
 
 **Earn extra slots.** Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets each pilot choose a slot to open early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to ten weapons and ten tools, plus a Harbinger’s free signature. After all four expansions, a rare bounty drops two chests, ten stacks of 25 base credits and 500–1,500 base XP. Rewards carry through later cycles of that run.
 
-All ten sectors have raised terrain on supported graphics hardware. Watch for tracks in sand and snow, reflections on wet pavement and shadows that start at the base of each structure. In the Crucible, follow the flowing metal to a foundry. In Crown of Ash, look for firelight and drifting embers. Damaged engines can catch fire. On supported hardware, a sword sweep or nearby blast lights up the curved surfaces of survivors, enemies and escort drones. Character cards, upgrade choices, fusion previews and the Field Guide show the same animated models you see in a run. Turn on **Reduced effects** in Settings for flat terrain, still scenery, simpler character lighting and debris that settles immediately.
+All ten sectors have raised terrain on supported graphics hardware. Watch for tracks in sand and snow, reflections on wet pavement and shadows that start at the base of each structure. In the Crucible, follow the flowing metal to a foundry. In Crown of Ash, look for firelight and drifting embers. Damaged engines can catch fire. On supported hardware, a sword sweep or nearby blast lights up the curved surfaces of survivors, enemies and escort drones. Character cards, upgrade choices, fusion previews and the Field Guide show the same animated models you see in a run. Turn on **Reduced effects** in Settings for fewer particles, still scenery, simpler lighting and debris that settles immediately. This also limits terrain resolution to reduce the load on your graphics card.
 
 **Landmarks.** Dash through a crashed ship, a ruined shrine or another large landmark to break it in one hit. You can also wear it down with weapons. Even if a boss destroys it, look for 10 base credits, 10 base XP and a 30-second team boost. The guaranteed boost leaves your progress toward the next tower or bunker boost intact.
 
