@@ -4,11 +4,13 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 80 keeps your progress from Builds 47–79.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 81 keeps your progress from Builds 47–80.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
-**New in Build 80.** Pick **2D** or **3D** in **Settings → Graphics**, even while paused. Use 2D for better performance on older PCs. The game remembers your choice on this device. **Reduced effects** works with either setting.
+**New in Build 81.** When a fight gets crowded, friendly attacks, loot and floating numbers fade close to your survivor. Incoming shots stay bright, and ground warnings show through nearby enemies. This happens automatically in 2D and 3D, with or without **Reduced effects**. Each co-op camera follows its own player.
 
-Run a little faster downhill and a little slower uphill in all ten sectors. The steepest slopes change your speed by up to 8%. Dashes keep their usual speed and range. In co-op, everyone should update to Build 80 to use the same movement rules. Each player can choose their own graphics.
+Pick **2D** or **3D** in **Settings → Graphics**, even while paused. Use 2D for better performance on older PCs. The game remembers your choice on this device. **Reduced effects** works with either setting.
+
+Run a little faster downhill and a little slower uphill in all ten sectors. The steepest slopes change your speed by up to 8%. Dashes keep their usual speed and range. In co-op, everyone should use the latest build for the same movement rules. Each player can choose their own graphics.
 
 Switch on **Fast Mode 2×** beside Unbound on the star chart to reach 30:00 in 15 minutes of active play. It works from your first run in Classic or Endless, with or without Unbound.
 
