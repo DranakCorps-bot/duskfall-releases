@@ -4,13 +4,15 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 79 keeps your progress from Builds 47–78.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 80 keeps your progress from Builds 47–79.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
-**New in Build 79.** All ten sectors have gentle hills and valleys, from rolling sand dunes to shallow slopes on metal decks. On supported hardware, **Reduced effects** now keeps the terrain and 3D models in runs and combat previews. Movement speed, attack range and hit detection stay the same on slopes.
+**New in Build 80.** Pick **2D** or **3D** in **Settings → Graphics**, even while paused. Use 2D for better performance on older PCs. The game remembers your choice on this device. **Reduced effects** works with either setting.
+
+Run a little faster downhill and a little slower uphill in all ten sectors. The steepest slopes change your speed by up to 8%. Dashes keep their usual speed and range. In co-op, everyone should update to Build 80 to use the same movement rules. Each player can choose their own graphics.
 
 Switch on **Fast Mode 2×** beside Unbound on the star chart to reach 30:00 in 15 minutes of active play. It works from your first run in Classic or Endless, with or without Unbound.
 
-Solo play, co-op, character cards and combat previews share the same animated models. Devices without hardware WebGL 2 use the original character art and flat ground.
+Solo play, co-op, character cards and combat previews share the same animated models. 3D is the default on supported hardware. In 2D, the original sprites and shaded ground show the same hills and valleys. Devices without hardware WebGL 2 use 2D automatically.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
@@ -245,7 +247,7 @@ Choose Core, Specialties or Supplies in the Armory. The eight Specialties add 61
 
 The main clock shows total run time. The line below counts down to the next scheduled event. During an untimed boss fight it names the fight until the next arrival has a fixed time.
 
-DPS and HPS beside your health show your own damage and healing per second over the last 10 seconds of play. Pauses and upgrade screens freeze both averages. Overkill, damage to buildings and healing beyond full health don’t count.
+DPS and HPS beside your health show your personal averages over the last 10 seconds on the run clock. At 2× speed, that covers five seconds of active play. Pauses and upgrade screens freeze both averages. Overkill, damage to buildings and healing beyond full health don’t count.
 
 **Bounty windows** open at 03:00 and 06:30 and last 100 seconds each.
 
@@ -255,7 +257,7 @@ DPS and HPS beside your health show your own damage and healing per second over 
 
 **Earn extra slots.** Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets each pilot choose a slot to open early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to ten weapons and ten tools, plus a Harbinger’s free signature. After all four expansions, a rare bounty drops two chests, ten stacks of 25 base credits and 500–1,500 base XP. Rewards carry through later cycles of that run.
 
-All ten sectors have raised terrain on supported graphics hardware. Watch for tracks in sand and snow, reflections on wet pavement and shadows that start at the base of each structure. In the Crucible, follow the flowing metal to a foundry. In Crown of Ash, look for firelight and drifting embers. Damaged engines can catch fire. On supported hardware, a sword sweep or nearby blast lights up the curved surfaces of survivors, enemies and escort drones. Character cards, upgrade choices, fusion previews and the Field Guide show the same animated models you see in a run. Turn on **Reduced effects** in Settings for fewer particles, still scenery, simpler lighting and debris that settles immediately. This also limits terrain resolution to reduce the load on your graphics card.
+In 3D, all ten sectors have raised terrain. Watch for tracks in sand and snow, reflections on wet pavement and shadows that start at the base of each structure. In the Crucible, follow the flowing metal to a foundry. In Crown of Ash, look for firelight and drifting embers. Damaged engines can catch fire. In 3D, a sword sweep or nearby blast lights up the curved surfaces of survivors, enemies and escort drones. Character cards, upgrade choices, fusion previews and the Field Guide show the same animated models you see in a run. Turn on **Reduced effects** in Settings for fewer particles, still scenery, simpler lighting and debris that settles immediately. In 3D, this also limits terrain resolution to reduce the load on your graphics card.
 
 **Landmarks.** Dash through a crashed ship, a ruined shrine or another large landmark to break it in one hit. You can also wear it down with weapons. Even if a boss destroys it, look for 10 base credits, 10 base XP and a 30-second team boost. The guaranteed boost leaves your progress toward the next tower or bunker boost intact.
 
@@ -290,7 +292,7 @@ Look below your health for blue countdowns and above your gear for violet run bo
 
 The defeat screen stays open until you choose **View run report**. Each co-op player can dismiss it independently. Release Dash and press again to confirm after a reward or results screen appears.
 
-The run report shows damage, DPS and time equipped for every weapon and tool. When you fuse a pair, the two original rows keep their totals. The fused row starts at that moment and includes both attacks and the fusion special. Select a column heading to sort across all pages. Select it again to reverse the order. The gold arrow shows the current direction.
+The run report shows damage, DPS and time equipped for every weapon and tool. Each item’s DPS and HPS use the time it was equipped on the run clock. When you fuse a pair, the two original rows keep their totals. The fused row starts at that moment and includes both attacks and the fusion special. Select a column heading to sort across all pages. Select it again to reverse the order. The gold arrow shows the current direction.
 
 If anyone restores HP, the report also shows healing and HPS. Select **Healing** to see only sources that restored HP. Overkill and excess healing don’t count. Support tools leave credit with the attacks they improve. Survivor abilities, repairs, regeneration and other pickups use the full run time.
 
