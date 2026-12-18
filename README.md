@@ -4,9 +4,13 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 81 keeps your progress from Builds 47–80.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 82 keeps your progress from Builds 47–81.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
-**New in Build 81.** When a fight gets crowded, friendly attacks, loot and floating numbers fade close to your survivor. Incoming shots stay bright, and ground warnings show through nearby enemies. This happens automatically in 2D and 3D, with or without **Reduced effects**. Each co-op camera follows its own player.
+**New in Build 82.** In 3D, each character carries their signature weapon and equips their paired tool when you pick it up. Khar swings a long-handled scythe, Nyra fires both pistols, and Dynamo throws spear-shaped lightning rods. Watch for Minn’s winged Wardens and Kestrel Prime’s diving attacks.
+
+**Rescue an ally.** Break cover for a chance to bring another character into battle for 30 seconds with a fully ascended weapon. The game picks a character you haven’t recruited yet, or a random reserve if everyone is unlocked. The rescue is temporary. In co-op, the ally follows the nearest player and uses that player’s unlocks. Everyone should reopen the game online before joining a party.
+
+When a fight gets crowded, friendly attacks, loot and floating numbers fade close to your survivor. Incoming shots stay bright, and ground warnings show through nearby enemies. This happens automatically in 2D and 3D, with or without **Reduced effects**. Each co-op camera follows its own player.
 
 Pick **2D** or **3D** in **Settings → Graphics**, even while paused. Use 2D for better performance on older PCs. The game remembers your choice on this device. **Reduced effects** works with either setting.
 
@@ -259,7 +263,7 @@ DPS and HPS beside your health show your personal averages over the last 10 seco
 
 **Earn extra slots.** Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets each pilot choose a slot to open early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to ten weapons and ten tools, plus a Harbinger’s free signature. After all four expansions, a rare bounty drops two chests, ten stacks of 25 base credits and 500–1,500 base XP. Rewards carry through later cycles of that run.
 
-In 3D, all ten sectors have raised terrain. Watch for tracks in sand and snow, reflections on wet pavement and shadows that start at the base of each structure. In the Crucible, follow the flowing metal to a foundry. In Crown of Ash, look for firelight and drifting embers. Damaged engines can catch fire. In 3D, a sword sweep or nearby blast lights up the curved surfaces of survivors, enemies and escort drones. Character cards, upgrade choices, fusion previews and the Field Guide show the same animated models you see in a run. Turn on **Reduced effects** in Settings for fewer particles, still scenery, simpler lighting and debris that settles immediately. In 3D, this also limits terrain resolution to reduce the load on your graphics card.
+In 3D, all ten sectors have raised terrain. Watch for tracks in sand and snow, reflections on wet pavement and shadows that start at the base of each structure. In the Crucible, follow the flowing metal to a foundry. In Crown of Ash, look for firelight and drifting embers. Damaged engines can catch fire. In 3D, a sword sweep or nearby blast lights up the curved surfaces of survivors, enemies and Warden Pods. Character cards, upgrade choices, fusion previews and the Field Guide show the same animated models you see in a run. Turn on **Reduced effects** in Settings for fewer particles, still scenery, simpler lighting and debris that settles immediately. In 3D, this also limits terrain resolution to reduce the load on your graphics card.
 
 **Landmarks.** Dash through a crashed ship, a ruined shrine or another large landmark to break it in one hit. You can also wear it down with weapons. Even if a boss destroys it, look for 10 base credits, 10 base XP and a 30-second team boost. The guaranteed boost leaves your progress toward the next tower or bunker boost intact.
 
@@ -284,7 +288,7 @@ Ranks carry through cycles and reset on a new run. Dash cooldown and damage take
 
 Look below your health for blue countdowns and above your gear for violet run bonuses. Pause to review both lists.
 
-**Break cover for salvage.** Destroying rocks, walls, towers or bunkers can free a drone that fights alongside the nearest pilot for 10 seconds. Rescue an engineer to cut the team’s Dash cooldown by 12% for the rest of the run. Other finds include 50 base credits, 100 base XP or a field that slows nearby enemies for 5 seconds. Bosses are immune to the field.
+**Break cover for salvage.** Destroying rocks, walls, towers or bunkers can rescue an ally who fights alongside the nearest pilot for 30 seconds. Rescue an engineer to cut the team’s Dash cooldown by 12% for the rest of the run. Other finds include 50 base credits, 100 base XP or a field that slows nearby enemies for 5 seconds. Bosses are immune to the field.
 
 **Discoveries.** Three other violet stars can appear while you explore. Quantum Stabilizer grants everyone a reroll, Salvage Beacon boosts credits by 15%, and Emergency Reactor restores 30% health once on a lethal hit. These benefits reset on a new run. Coin stacks show their base value above one credit. Common enemies can drop 1–3, tanks 3–5 and elites 10–20.
 
