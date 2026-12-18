@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 68 keeps your progress from Builds 47–67.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 69 keeps your progress from Builds 47–68.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 **Main menu.** Kael Vorr greets new players. After your first recruit, the main menu shows a new scene every 15 seconds. Each unlocked survivor, Titan and Harbinger appears once before the order reshuffles. The game remembers where you left off on this device. The artwork never changes your selected character.
 
@@ -241,9 +241,15 @@ DPS and HPS beside your health show your own damage and healing per second over 
 
 **Earn extra slots.** Level 15 unlocks one bonus weapon slot and one bonus tool slot. Level 25 unlocks a second of each. The first rare bounty you defeat in each encounter lets each pilot choose a slot to open early. Each milestone adds only the slots still missing. With a fully upgraded Armory you can carry up to ten weapons and ten tools, plus a Harbinger’s free signature. After all four expansions, a rare bounty drops two chests, ten stacks of 25 base credits and 500–1,500 base XP. Rewards carry through later cycles of that run.
 
-**Building rewards.** Every tower or bunker you help destroy drops XP and can also drop credits. Each building rolls twice, even in a chain explosion. You can get both rewards at once. The whole party shares the effects and the two guarantees across cycles.
+All ten sectors have raised terrain on supported graphics hardware. Look for tracks in sand and snow, reflections on wet pavement and shadows under flying creatures. Turn on **Reduced effects** in Settings for flat terrain and debris that settles immediately.
 
-- **5% chance of a timed boost.** You’ll see a blue boost by the 50th building since the last one. Each lasts 30 seconds of play and benefits the team. There are 23 possible effects. Double credits is a bonus alongside 22 Armory effects, including double XP for Insight. Weapon Racks and Tool Bays are permanent only. Different effects stack. Another copy refreshes the timer. Pause to check active boosts. Look for +40 max HP per pilot, +75% pickup range, double bonus loot chance, an extra choice (up to six), free rerolls or a guaranteed Resonance roll when eligible. The Armory shows the blue drop for each upgrade.
+**Landmarks.** Dash through a crashed ship, a ruined shrine or another large landmark to break it in one hit. You can also wear it down with weapons. Even if a boss destroys it, look for 10 base credits, 10 base XP and a 30-second team boost. The guaranteed boost leaves your progress toward the next tower or bunker boost intact.
+
+All cover breaks. Fragments scatter in the direction of impact and stay where they land for the rest of the run. You can walk over them. Ordinary creatures recoil when hit. Bosses and Swarm Captains hold their ground during attacks.
+
+**Building rewards.** Every tower or bunker you help destroy drops XP and can also drop credits. Each tower and bunker rolls twice, even in a chain explosion. You can get both rewards at once. The whole party shares the effects and the two guarantees across cycles.
+
+- **5% chance of a timed boost.** You’ll see a blue boost by the 50th tower or bunker since the last one. Each lasts 30 seconds of play and benefits the team. There are 23 possible effects. Double credits is a bonus alongside 22 Armory effects, including double XP for Insight. Weapon Racks and Tool Bays are permanent only. Different effects stack. Another copy refreshes the timer. Pause to check active boosts. Look for +40 max HP per pilot, +75% pickup range, double bonus loot chance, an extra choice (up to six), free rerolls or a guaranteed Resonance roll when eligible. The Armory shows the blue drop for each upgrade.
 - **1% chance of a run bonus.** You’ll see a violet star by the 150th building since the last building star. Find −12% Dash cooldown, +15% XP, +30% pickup range, +10% attack rate or −8% damage taken. Once all five are active or on the ground, each additional Power Core adds 5% weapon damage for the rest of the run.
 
 Look below your health for blue countdowns and above your gear for violet run bonuses. Pause to review both lists.
