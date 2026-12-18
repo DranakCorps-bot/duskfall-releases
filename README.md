@@ -4,9 +4,9 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 76 keeps your progress from Builds 47–75.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Build 77 keeps your progress from Builds 47–76.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
-**New in Build 76.** Choose Classic or Endless on the star chart, then switch **Unbound** on or off. Crowds grow after the first three minutes. Endless adds enemies faster and keeps building pressure across Titan fights.
+**New in Build 77.** Switch on **Fast Mode 2×** beside Unbound on the star chart to reach 30:00 in 15 minutes of active play. It works from your first run in Classic or Endless, with or without Unbound.
 
 **Kael Vorr and Mourne** keep running as they attack. On supported graphics hardware, their new 3D models appear in both combat previews and runs. Kael carries his blade forward and up. Marrow Tap follows Mourne's casting hand. Turn on **Reduced effects** for the original character art.
 
@@ -54,6 +54,12 @@ Open **Difficulty** on the star chart, choose **Easy**, **Normal**, **Hard** or 
 In co-op, the host’s difficulty applies to the whole team. The rates apply once to each shared gain.
 
 **Boss recruitment.** Recruit playable Titans and Harbingers on Easy, Normal or Hard in Classic. Custom still awards Cycle 1 and Cycle 2 survivors and records your victories. You keep all other progression and can play any boss you already recruited.
+
+## Fast Mode
+
+Fast Mode starts off. Choose your speed before launch. The game remembers it for the next run. In co-op, the host sets the speed for everyone.
+
+Look for **2×** beside the run clock. Movement, spawns, attacks and cooldowns all speed up together. The commanders arrive after 5 and 10 minutes of active play, when the clock reads 10:00 and 20:00. The Classic Harbinger arrives at 30:00. Pauses and upgrade screens stop the clock. Rewards and unlock requirements stay the same.
 
 ## Unbound
 
