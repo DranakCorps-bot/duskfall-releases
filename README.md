@@ -72,7 +72,7 @@ Open **Difficulty** on the star chart, choose **Easy**, **Normal**, **Hard** or 
 
 In co-op, the host’s difficulty applies to the whole team. The rates apply once to each shared gain.
 
-**Boss recruitment.** Recruit playable Titans and Harbingers on Easy, Normal or Hard in Classic. Custom still awards Cycle 1 and Cycle 2 survivors and records your victories. You keep all other progression and can play any boss you already recruited.
+**Boss recruitment.** Classic allows Titan and Harbinger recruitment on all presets. Custom also qualifies when every slider meets or exceeds its own Easy value. A higher setting cannot offset one below Easy. The host sets the difficulty for the whole party. You keep all other progression, including Cycle 1 and Cycle 2 survivors, victory records and previously recruited bosses.
 
 ## Fast Mode
 
@@ -213,13 +213,13 @@ In **Classic**, each victory banks your rewards. Choose **Continue** to keep you
 
 **Growing crowds.** After 3:00, more enemies arrive between fights and the largest packs get bigger. After a Titan falls, the spawn rate picks up where the run clock left off. Endless keeps adding pressure past 30:00, with a limit on the number of enemies alive at once. Commanders, Titans and Harbingers still pause new arrivals.
 
-**Secret Titans.** Recruit all 20 original survivors, defeat a sector’s Titan in Classic on Easy, Normal or Hard, then continue. Follow the **?** on screen to a distant recruit. The signal stays off the minimap. There is one playable Titan in each sector. When an eligible pilot finds it, everyone in the party who qualifies earns it. Titan powers take the first weapon and tool slots, carry a drawback and include automatic attacks. Use **E**, **X / Square** or the ability button above Dash to unleash the special when ready.
+**Secret Titans.** Recruit all 20 original survivors, defeat a sector’s Titan in Classic with boss recruitment enabled, then continue. Follow the **?** on screen to a distant recruit. The signal stays off the minimap. There is one playable Titan in each sector. When an eligible pilot finds it, everyone in the party who qualifies earns it. Titan powers take the first weapon and tool slots, carry a drawback and include automatic attacks. Use **E**, **X / Square** or the ability button above Dash to unleash the special when ready.
 
 **Boss charges** track you until launch. Watch the brackets close around your pilot, then dodge across the lane as the rush begins. Once moving, the boss goes straight.
 
 **Cycle 2 and beyond.** Bosses move faster, hit harder and recover sooner. Watch for strikes ahead of you, even when circling. Once the ground lights up, change direction or cut across the circle.
 
-**Harbingers.** Survive to **30:00** in Classic to face one of five random Harbingers. It replaces any unfinished boss encounter. Invest in movement, vitality, damage and attack speed in the Armory. Long fights give the Harbinger time to speed up and mark your route more often. Save a dash for its rushes. Defeat it to end the run. On Easy, Normal or Hard, you also recruit it. Its Ascended weapon uses no slots. Fusing it in Unbound frees the other weapon’s slot, and the fusion stays free. Harbingers never interrupt Endless.
+**Harbingers.** Survive to **30:00** in Classic to face one of five random Harbingers. It replaces any unfinished boss encounter. Invest in movement, vitality, damage and attack speed in the Armory. Long fights give the Harbinger time to speed up and mark your route more often. Save a dash for its rushes. Defeat it to end the run. With boss recruitment enabled, you also recruit it. Its Ascended weapon uses no slots. Fusing it in Unbound frees the other weapon’s slot, and the fusion stays free. Harbingers never interrupt Endless.
 
 Pick up a **Sector Map** once to unlock it on your profile for every sector and mode. A full reset clears it. In co-op, one Sector Map owner enables drop and boss markers for the entire team. If anyone still needs the unlock, a map can appear on the ground. Picking it up unlocks it for every connected player. Click the minimap or press **Tab** or **View / Select** to expand it. Red crowns track living bosses and Swarm Captains. Other markers show repairs, gravity wells, Armory boosts, discharges, discoveries, Sector Maps and both kinds of dropped caches. Coins, XP gems, ordinary enemies and loot inside buildings stay hidden.
 
