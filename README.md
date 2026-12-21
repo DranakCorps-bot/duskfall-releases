@@ -215,7 +215,7 @@ In **Classic**, each victory banks your rewards. Choose **Continue** to keep you
 
 **Secret Titans.** Recruit all 20 original survivors and defeat the 20:00 Titan in Classic with boss recruitment enabled. Continue past Cycle 2 and follow the distant **?** on screen. It stays off the minimap. Reaching the signal summons that sector’s Awakened Titan once the current fight ends. Defeat it before the Harbinger arrives at 30:00 to unlock it for every eligible pilot. Titan powers take the first weapon and tool slots, carry a drawback and include automatic attacks. Use **E**, **X / Square** or the ability button above Dash to unleash the special when ready.
 
-Playable Titans and Harbingers stand halfway between a survivor and their full boss size. Your hitbox and dodge timing stay the same.
+Playable Titans and Harbingers stand halfway between a survivor and their full boss size. The camera starts close, then pulls back over the opening three seconds to show 22% more ground in each direction. Your hitbox and dodge timing stay the same. Each co-op camera follows its own pilot, so survivors keep their usual view.
 
 On a Titan’s card, switch between **Auto attack** and **Core special** to see what fires on its own and what you trigger. Ashen Sovereign’s four firebirds orbit continuously, firing piercing rays in alternating pairs. Activate Cinder Court to unfurl the phoenix wings and fire 13 additional four-bird volleys over six seconds. Watch the counter and remaining time above Dash. Each Titan has a distinct activation sound.
 
