@@ -64,7 +64,7 @@ strong{color:white}
 video{display:block;width:100%;height:auto;border-radius:6px;aspect-ratio:16/9;background:black}
 #caption,details,footer{font-size:14px;color:#bcc7d4;margin-top:12px}
 #windows>p{max-width:none;text-wrap:balance}
-#unsigned{font-size:15px}
+#publisher{font-size:15px}
 .guide code{overflow-wrap:anywhere}
 h2,.guide h1{font-size:clamp(35px,4vw,60px);letter-spacing:-.044em;margin:14px 0 22px}
 h3{font-size:26px;letter-spacing:-.03em}
