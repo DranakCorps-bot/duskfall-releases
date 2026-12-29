@@ -4,7 +4,7 @@
 
 Steer through the swarm while your weapons fire. Play solo or with up to three friends. Fight 31 bosses across ten sectors and recruit 45 playable characters, including three mechs, ten sector Titans and five Harbingers.
 
-**Build 85 keeps your progress from Builds 47–84.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
+**Updates keep your progress from Build 47 onward.** Updating from Build 46 or earlier starts a fresh campaign with no automatic backup. Audio, accessibility and telemetry settings stay on this device. You can import saves exported from Build 47 or later.
 
 **New in Build 85**
 
@@ -35,9 +35,9 @@ Choose your [difficulty](#difficulty) before launch. Recruit 10 of the 20 origin
 
 **First time playing?** Extract the entire ZIP and open **Duskfall.exe** while online. The launcher downloads the latest game automatically. You can play solo offline after the update. You do not need to download Duskfall.game or Duskfall.txt separately.
 
-The ZIP includes the **Build 18 playtest launcher** with one-click Exit. It is **unsigned** and can trigger a Windows publisher warning. The [release notes](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest) identify which launcher is included. Keep Windows protections enabled and leave any blocked file quarantined. The launcher needs Windows 10 or 11 x64, Microsoft Edge WebView2 Runtime and .NET Framework 4.8.
+Before opening the EXE, right-click it and check **Properties → Digital Signatures** for a valid **Dranak Corps** signature. Keep Windows protections enabled and leave any blocked file quarantined. The launcher needs Windows 10 or 11 x64, Microsoft Edge WebView2 Runtime and .NET Framework 4.8.
 
-**Still seeing an Alt + F4 prompt when you choose Exit?** Close the old launcher with **Alt + F4**. Download the latest ZIP once, extract it to a new folder and open the new **Duskfall.exe** online. Update your shortcuts to point to that copy.
+**Replacing the Build 8 or Build 18 launcher?** Close the old game with **Exit** or **Alt + F4**. Extract the new ZIP once to a new folder. Open the new **Duskfall.exe** online using the same Windows account to keep your campaign. Update your shortcuts to point to that copy. Optional telemetry is on by default in the new launcher. You can switch it off in **Settings → Telemetry** before or after switching launchers.
 
 **Routine updates** — Close the game and reopen **Duskfall.exe** while online. Compare the game build in the window title with the [latest release](https://github.com/DranakCorps-bot/duskfall-releases/releases/latest). Gameplay updates leave the launcher unchanged. If an update fails, you can still play the last installed version.
 
