@@ -3,7 +3,6 @@ on:
   push:
     branches: [main]
     paths: [release/Duskfall.txt]
-  workflow_dispatch:
 permissions:
   contents: read
 concurrency:
@@ -11,26 +10,41 @@ concurrency:
   cancel-in-progress: false
 jobs:
   verify:
-    if: github.ref == 'refs/heads/main' && github.repository == 'DranakCorps-bot/duskfall-releases'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'DranakCorps-bot/duskfall-releases' && github.run_attempt == '1' && !github.event.forced
     runs-on: windows-latest
     timeout-minutes: 6
     outputs:
       package: ${{ steps.bundle.outputs.package }}
-      launcher: ${{ steps.launcher.outputs.source }}
+      game_sha256: ${{ steps.bundle.outputs.game_sha256 }}
+      manifest_sha256: ${{ steps.bundle.outputs.manifest_sha256 }}
       zip_sha256: ${{ steps.launcher.outputs.sha256 }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        env:
+          GIT_CONFIG_COUNT: '1'
+          GIT_CONFIG_KEY_0: core.autocrlf
+          GIT_CONFIG_VALUE_0: 'false'
         with:
           persist-credentials: false
+          fetch-depth: 2
       - name: Verify the manifest and game against launcher limits
         id: bundle
         shell: pwsh
+        env:
+          BEFORE: ${{ github.event.before }}
         run: |
           $ErrorActionPreference = 'Stop'
           $kind = (Get-Content -Raw -LiteralPath release/package-type.txt).Trim()
           if ($kind -cnotin 'game','windows') { throw 'Unexpected package type' }
-          $expected = @('package-type.txt','Duskfall.txt','Duskfall.game')
-          if ($kind -ceq 'windows') { $expected += 'Duskfall-Windows.zip' }
+          $parent = git rev-parse HEAD^
+          if ($LASTEXITCODE -ne 0 -or $parent -cne $env:BEFORE) { throw 'Expected a single staged commit on main' }
+          # The last signed ZIP and its pin remain in Git even if a release is withdrawn.
+          # Gameplay commits may neither replace them nor bootstrap a missing baseline.
+          if ($kind -ceq 'game') {
+            git diff --quiet $parent HEAD -- release/Duskfall-Windows.zip release/launcher.sha256
+            if ($LASTEXITCODE -ne 0) { throw 'A gameplay update must reuse the signed launcher unchanged' }
+          }
+          $expected = @('package-type.txt','Duskfall.txt','Duskfall.game','Duskfall-Windows.zip','launcher.sha256')
           $files = Get-ChildItem -LiteralPath release -Force
           if ($files.Count -ne $expected.Count) { throw 'Unexpected release contents' }
           foreach ($entry in $files) {
@@ -39,8 +53,13 @@ jobs:
           $manifest = Get-Item -LiteralPath release/Duskfall.txt
           if ($manifest.Length -gt 256) { throw 'Manifest exceeds the launcher limit' }
           $info = [IO.File]::ReadAllText($manifest.FullName, [Text.Encoding]::ASCII)
-          if ($info -cnotmatch '\A[1-9][0-9]{0,15} ([0-9a-f]{64})\r?\n\z') { throw 'Invalid manifest' }
-          $expectedHash = $Matches[1]
+          if ($info -cnotmatch '\A([1-9][0-9]{0,15}) ([0-9a-f]{64})\r?\n\z') { throw 'Invalid manifest' }
+          $number = [long]$Matches[1]
+          $expectedHash = $Matches[2]
+          $previous = git show "$($parent):release/Duskfall.txt"
+          if ($LASTEXITCODE -ne 0 -or $previous -cnotmatch '^([1-9][0-9]{0,15}) [0-9a-f]{64}$' -or $number -le [long]$Matches[1]) {
+            throw 'Build number must advance beyond the last staged manifest'
+          }
           $file = Get-Item -LiteralPath release/Duskfall.game
           if ($file.Length -gt 48MB -or (Get-FileHash -LiteralPath $file.FullName -Algorithm SHA256).Hash -ine $expectedHash) {
             throw 'Invalid game size or checksum'
@@ -62,53 +81,24 @@ jobs:
             } finally { $gzip.Dispose() }
           } finally { $inputStream.Dispose() }
           "package=$kind" >> $env:GITHUB_OUTPUT
-      - name: Select and verify the Windows launcher
+          "game_sha256=$expectedHash" >> $env:GITHUB_OUTPUT
+          "manifest_sha256=$((Get-FileHash -LiteralPath $manifest.FullName -Algorithm SHA256).Hash.ToLowerInvariant())" >> $env:GITHUB_OUTPUT
+      - name: Verify the pinned ZIP and signed Windows launcher
         id: launcher
         shell: pwsh
-        env:
-          GH_TOKEN: ${{ github.token }}
-          PACKAGE_TYPE: ${{ steps.bundle.outputs.package }}
         run: |
           $ErrorActionPreference = 'Stop'
-          $source = 'staged'
           $archive = 'release/Duskfall-Windows.zip'
-          if ($env:PACKAGE_TYPE -ceq 'game') {
-            # Builds 28–44 used the original Build 8 ZIP. Keep that hash only
-            # for history. Build 18 is the one permitted unsigned download now.
-            $legacy = '4a7bf89b5467372d41b72e60bbf6c730b30732ddef2d74e0c45289037f12786a'
-            $pinned = 'e09a4a4392c3f07156b3097b1d5486c99bdd09990d07addd6036c998b13476ac'
-            $source = 'pinned-18'
-            $expected = $pinned
-            $query = '.[] | select(.draft == false and .prerelease == false and (.tag_name | test("^build-[1-9][0-9]{0,15}$"))) | {build: (.tag_name[6:] | tonumber), zip: [.assets[] | select(.name=="Duskfall-Windows.zip") | .digest]}'
-            $history = gh api --paginate "repos/$env:GITHUB_REPOSITORY/releases?per_page=100" --jq $query
-            if ($LASTEXITCODE -ne 0 -or !$history) { throw 'Cannot establish launcher history' }
-            foreach ($release in ($history | ConvertFrom-Json | Sort-Object build)) {
-              if ($release.build -lt 28) { continue }
-              if ($release.zip.Count -ne 1 -or $release.zip[0] -cnotmatch '^sha256:([0-9a-f]{64})$') {
-                throw "Missing or invalid Windows ZIP metadata for build $($release.build)"
-              }
-              $hash = $Matches[1]
-              if ($release.build -le 44) {
-                if ($hash -cne $legacy) { throw "Unexpected historical ZIP for build $($release.build)" }
-                continue
-              }
-              if ($hash -ceq $legacy) { throw 'Refusing a return to Build 8' }
-              if ($hash -ceq $pinned) {
-                if ($source -cne 'pinned-18') { throw 'Refusing an unsigned launcher after signing' }
-                continue
-              }
-              $source = "build-$($release.build)"
-              $expected = $hash
-            }
-            if ($source -ceq 'pinned-18') {
-              $archive = 'launcher/Duskfall-Windows.zip'
-            } else {
-              gh release download $source --repo $env:GITHUB_REPOSITORY --pattern Duskfall-Windows.zip --dir release
-              if ($LASTEXITCODE -ne 0) { throw "Could not fetch launcher from $source" }
-            }
-          }
+          $pin = [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes('release/launcher.sha256'))
+          if ($pin -cnotmatch '\A([0-9a-f]{64})\n\z') { throw 'Invalid signed ZIP pin' }
+          $expected = $Matches[1]
           $digest = (Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash.ToLowerInvariant()
-          if ($source -cne 'staged' -and $digest -cne $expected) { throw 'Windows ZIP checksum mismatch' }
+          if ($digest -cne $expected) { throw 'Windows ZIP checksum mismatch' }
+          # Historical Build 8 and 18 pins are rejection checks only.
+          if ($digest -in '4a7bf89b5467372d41b72e60bbf6c730b30732ddef2d74e0c45289037f12786a',
+                          'e09a4a4392c3f07156b3097b1d5486c99bdd09990d07addd6036c998b13476ac') {
+            throw 'Refusing an unsigned legacy launcher'
+          }
           $path = Join-Path $env:RUNNER_TEMP 'Duskfall.exe'
           $zip = [IO.Compression.ZipFile]::OpenRead((Resolve-Path -LiteralPath $archive).Path)
           try {
@@ -119,25 +109,28 @@ jobs:
             }
             [IO.Compression.ZipFileExtensions]::ExtractToFile($zip.GetEntry('Duskfall.exe'), $path)
           } finally { $zip.Dispose() }
-          if ($source -ceq 'pinned-18') {
-            if ((Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash -ine 'c950542f8585c7ca2cd994f4c0c2841b8c180cdb4b66226fef712133d7fd35f3') {
-              throw 'Unexpected Build 18 executable'
-            }
-            Write-Host 'Verified the pinned unsigned Build 18 ZIP and executable by SHA-256'
-          } else {
-            $sig = Get-AuthenticodeSignature -LiteralPath $path
-            if ($sig.Status -ne 'Valid' -or $sig.SignatureType -ne 'Authenticode' -or !$sig.TimeStamperCertificate) {
-              throw "Expected a trusted, timestamped Windows signature. Status $($sig.Status)"
-            }
-            $name = $sig.SignerCertificate.GetNameInfo([System.Security.Cryptography.X509Certificates.X509NameType]::SimpleName, $false)
-            if ($name -cne 'Dranak Corps') { throw 'Unrecognized Windows publisher' }
-            Write-Host "Verified $($sig.SignerCertificate.Subject)"
+          $exeHash = (Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($exeHash -ceq 'c950542f8585c7ca2cd994f4c0c2841b8c180cdb4b66226fef712133d7fd35f3') {
+            throw 'Refusing the unsigned Build 18 executable'
           }
-          "source=$source" >> $env:GITHUB_OUTPUT
+          $sig = Get-AuthenticodeSignature -LiteralPath $path
+          if ($sig.Status -ne 'Valid' -or $sig.SignatureType -ne 'Authenticode' -or !$sig.TimeStamperCertificate) {
+            throw "Expected a trusted, timestamped Windows signature. Status $($sig.Status)"
+          }
+          $name = $sig.SignerCertificate.GetNameInfo([System.Security.Cryptography.X509Certificates.X509NameType]::SimpleName, $false)
+          if ($name -cne 'Dranak Corps') { throw 'Unrecognized Windows publisher' }
+          $tool = Get-ChildItem -Path "${env:ProgramFiles(x86)}\Windows Kits\10\bin\*\x64\signtool.exe" -File |
+            Sort-Object { [version]$_.Directory.Parent.Name } -Descending | Select-Object -First 1
+          if (!$tool) { throw 'Windows SDK SignTool is required' }
+          $report = & $tool.FullName verify /pa /all /tw /v $path
+          if ($LASTEXITCODE -ne 0 -or !($report -match '^Hash of file \(sha256\): [0-9a-f]{64}$')) {
+            throw 'SignTool could not verify the SHA-256 signature and timestamp'
+          }
+          Write-Host "Verified $($sig.SignerCertificate.Subject), EXE sha256:$exeHash, ZIP sha256:$digest"
           "sha256=$digest" >> $env:GITHUB_OUTPUT
   publish:
     needs: verify
-    if: needs.verify.result == 'success' && (needs.verify.outputs.package == 'game' || needs.verify.outputs.package == 'windows')
+    if: github.run_attempt == '1' && needs.verify.result == 'success' && (needs.verify.outputs.package == 'game' || needs.verify.outputs.package == 'windows')
     permissions:
       contents: write
     runs-on: ubuntu-latest
@@ -150,8 +143,8 @@ jobs:
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
-          PACKAGE_TYPE: ${{ needs.verify.outputs.package }}
-          LAUNCHER: ${{ needs.verify.outputs.launcher }}
+          GAME_SHA256: ${{ needs.verify.outputs.game_sha256 }}
+          MANIFEST_SHA256: ${{ needs.verify.outputs.manifest_sha256 }}
           ZIP_SHA256: ${{ needs.verify.outputs.zip_sha256 }}
         run: |
           set -euo pipefail
@@ -164,38 +157,38 @@ jobs:
           gzip -t Duskfall.game
           assets=(Duskfall.game Duskfall.txt Duskfall-Windows.zip)
           [[ "$ZIP_SHA256" =~ ^[0-9a-f]{64}$ ]]
-          case "$PACKAGE_TYPE" in
-            game)
-              test ! -e Duskfall-Windows.zip
-              if [[ "$LAUNCHER" == pinned-18 ]]; then
-                cp ../launcher/Duskfall-Windows.zip .
-              else
-                [[ "$LAUNCHER" =~ ^build-[1-9][0-9]{0,15}$ ]]
-                gh release download "$LAUNCHER" --repo "$GITHUB_REPOSITORY" --pattern Duskfall-Windows.zip
-              fi
-              ;;
-            windows)
-              [[ "$LAUNCHER" == staged ]]
-              ;;
-            *) exit 1 ;;
-          esac
-          # Upload only the exact bytes verified on Windows, including on a second download.
+          # The Windows verifier and the release job must agree on all three files.
+          [[ "$GAME_SHA256" == "$checksum" && "$MANIFEST_SHA256" =~ ^[0-9a-f]{64}$ ]]
+          [[ "$(cat launcher.sha256)" == "$ZIP_SHA256" ]]
+          echo "$MANIFEST_SHA256  Duskfall.txt" | sha256sum -c -
           echo "$ZIP_SHA256  Duskfall-Windows.zip" | sha256sum -c -
           unzip -tq Duskfall-Windows.zip
-          if [[ "$LAUNCHER" == pinned-18 ]]; then
-            launcher_note="The **Build 18 launcher** closes the window when you select **Exit**. It is unsigned, so Windows may show a publisher warning."
-          else
-            launcher_note="This launcher is signed by Dranak Corps. Install the ZIP once to replace an older launcher."
-          fi
-          notes="[Download Duskfall-Windows.zip](https://github.com/$GITHUB_REPOSITORY/releases/download/build-$number/Duskfall-Windows.zip)
+          tag="build-$number"
+          notes="[Download Duskfall-Windows.zip](https://github.com/$GITHUB_REPOSITORY/releases/download/$tag/Duskfall-Windows.zip)
 
-          Extract the ZIP and open **Duskfall.exe** while online the first time to download the latest game. $launcher_note
+          Extract the ZIP into a new folder. Check **Duskfall.exe → Properties → Digital Signatures** for **Dranak Corps** and a valid signature. Open the new EXE online. It checks for game updates at startup.
 
-          **Upgrading from the Build 8 launcher?** Close the game with **Alt + F4**, extract this ZIP to a new folder and run the new **Duskfall.exe** online. Update any shortcuts to point to it. Your save stays on this PC.
+          **Replacing the Build 8 or 18 launcher?** Close the old game first (Alt + F4 works). Install this ZIP once on the same Windows profile to keep your save. Update any shortcuts. In Task Manager, use **Open file location** to confirm the new path and check the game build in the window title. Future gameplay updates leave the EXE unchanged.
 
-          Gameplay updates download automatically on launch. They leave the launcher unchanged."
-          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA" || exit 0
-          latest="$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(.draft == false and .prerelease == false) | .tag_name | select(test("^build-[0-9]+$")) | ltrimstr("build-") | tonumber] | max // 0' | sort -nr | sed -n '1p')"
-          [[ "$latest" =~ ^[0-9]+$ ]]
-          if (( number <= latest )); then echo "Build $latest is already published."; exit 0; fi
-          gh release create "build-$number" "${assets[@]}" --latest --target "$GITHUB_SHA" --title "Duskfall Survivors · Build $number" --notes "$notes"
+          This launcher supports optional telemetry. It's on by default. Use **Settings → Telemetry** to opt out, including before switching launchers. This preference stays on your PC."
+          api="repos/$GITHUB_REPOSITORY"
+          check_tip() {
+            [[ "$(gh api "$api/commits/main" --jq .sha)" == "$GITHUB_SHA" ]] || { echo 'Stale release commit'; exit 1; }
+          }
+          check_tip
+          latest="$(gh api --paginate "$api/releases?per_page=100" --jq '[.[] | select(.draft == false and .prerelease == false) | .tag_name | select(test("^build-[0-9]+$")) | ltrimstr("build-") | tonumber] | max // 0' | sort -nr | sed -n '1p')"
+          [[ "$latest" =~ ^[0-9]+$ && "$number" -gt "$latest" ]]
+          tag_ref="$(git ls-remote --tags origin "refs/tags/$tag")"
+          [[ -z "$tag_ref" ]]
+          gh release create "$tag" "${assets[@]}" --draft --target "$GITHUB_SHA" --title "Duskfall Survivors · Build $number" --notes "$notes"
+          id="$(gh release view "$tag" --json databaseId --jq .databaseId)"
+          [[ "$id" =~ ^[1-9][0-9]*$ ]]
+          # Leave a failed draft unpublished. Never replace assets or reuse an old tag.
+          gh api "$api/releases/$id" | jq -e --arg tag "$tag" --arg sha "$GITHUB_SHA" \
+            --arg game "sha256:$GAME_SHA256" --arg manifest "sha256:$MANIFEST_SHA256" --arg zip "sha256:$ZIP_SHA256" '
+              .draft and .tag_name == $tag and .target_commitish == $sha and
+              (.assets | length == 3) and
+              (.assets | map(select(.state == "uploaded") | {key:.name,value:.digest}) | from_entries) ==
+                {"Duskfall.game":$game, "Duskfall.txt":$manifest, "Duskfall-Windows.zip":$zip}'
+          check_tip
+          gh api --method PATCH "$api/releases/$id" -F draft=false -f make_latest=true --jq .html_url
